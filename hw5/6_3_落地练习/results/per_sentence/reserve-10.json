@@ -1,0 +1,111 @@
+{
+ "id": "reserve-10",
+ "src": "This annex presents some of the information specified by the TEI Guidelines (see Reference $[31]$ , version 4.7.0 and later) concerning the use of “datcat” attributes (specifically, on the att.datcat class (see Reference $[25]$ ), used to handle references to externally defined data category repositories.",
+ "ref": "本附录介绍TEI指南4.7.0及以后版本中有关“datcat”属性的部分规定，见参考文献[31]。具体而言，这些属性由`att.datcat`类提供，用于引用外部定义的数据类别库，见参考文献[25]。",
+ "n_cand": 3,
+ "baseline": {
+  "out": "本附录介绍了TEI指南（参见参考文献$[31]$，版本4.7.0及以后）中关于“datcat”属性使用的一些信息（具体而言，关于att.datcat类（参见参考文献$[25]$），用于处理对外部定义的数据类别库的引用。",
+  "delivered": true
+ },
+ "system": {
+  "candidates": [
+   "本附录介绍了TEI指南（参见参考文献$[31]$，版本4.7.0及以后）中规定的部分信息，涉及“datcat”属性的使用（具体而言，关于att.datcat类（参见参考文献$[25]$），用于处理对外部定义的数据类别仓库的引用。",
+   "本附录介绍了TEI指南（参见参考文献$[31]$，版本4.7.0及以后）中规定的部分信息，涉及“datcat”属性的使用（具体而言，是关于att.datcat类（参见参考文献$[25]$），用于处理对外部定义的数据类别仓库的引用）。",
+   "本附录介绍了TEI指南（参见参考文献$[31]$，版本4.7.0及以后）中关于“datcat”属性使用的一些信息（具体而言，涉及att.datcat类（参见参考文献$[25]$），该类用于处理对外部定义的数据类别仓库的引用。"
+  ],
+  "rule_flags": [
+   [],
+   [],
+   []
+  ],
+  "rule_warnings": [
+   [
+    "英文残留:datcat,datcat"
+   ],
+   [
+    "英文残留:datcat,datcat"
+   ],
+   [
+    "英文残留:datcat,datcat"
+   ]
+  ],
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "fail",
+    "issues": [
+     "括号不匹配：末尾缺少右括号",
+     "漏译“some of the information”中的“some”（部分）"
+    ]
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "fail",
+    "issues": [
+     "括号不匹配：末尾缺少右括号",
+     "漏译“specified by the TEI Guidelines”（TEI指南中规定的）",
+     "增译“该类”"
+    ]
+   }
+  ],
+  "selected_idx": 2,
+  "no_pass": false,
+  "delivered": true,
+  "out": "本附录介绍了TEI指南（参见参考文献$[31]$，版本4.7.0及以后）中规定的部分信息，涉及“datcat”属性的使用（具体而言，是关于att.datcat类（参见参考文献$[25]$），用于处理对外部定义的数据类别仓库的引用）。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"base\", \"verdict\": \"pass\", \"reason\": \"完整传达源句信息，术语与引用均正确，仅括号未闭合但不影响语义。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"完整传达源句信息，术语与引用正确，括号未闭合不影响语义。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"完整传达源句信息，术语与引用正确，表达通顺。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"完整传达源句信息，术语与引用正确，语义无缺失。\"},\n  {\"id\": \"sys\", \"verdict\": \"pass\", \"reason\": \"完整传达源句信息，术语与引用正确，表达通顺。\"}\n]",
+  "parsed": [
+   {
+    "id": "base",
+    "verdict": "pass",
+    "reason": "完整传达源句信息，术语与引用均正确，仅括号未闭合但不影响语义。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "完整传达源句信息，术语与引用正确，括号未闭合不影响语义。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "完整传达源句信息，术语与引用正确，表达通顺。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "完整传达源句信息，术语与引用正确，语义无缺失。"
+   },
+   {
+    "id": "sys",
+    "verdict": "pass",
+    "reason": "完整传达源句信息，术语与引用正确，表达通顺。"
+   }
+  ]
+ },
+ "cost": {
+  "baseline": {
+   "calls": 1,
+   "tokens_in": 164,
+   "tokens_out": 61,
+   "latency_ms": 1014
+  },
+  "system": {
+   "calls": 4,
+   "tokens_in": 850,
+   "tokens_out": 307,
+   "latency_ms": 4847
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 635,
+   "tokens_out": 182,
+   "latency_ms": 1237
+  }
+ }
+}

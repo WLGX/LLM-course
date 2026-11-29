@@ -1,0 +1,100 @@
+{
+ "id": "reserve-15",
+ "src": "In linguistics, coercion occurs when the grammatical context causes the language-user to reinterpret all or parts of the semantic and/or formal features of a lexeme that appear in that context.",
+ "ref": "在语言学中，“强制”指语法语境促使语言使用者重新解释该语境中某个词位的全部或部分语义特征和／或形式特征的现象。",
+ "n_cand": 3,
+ "baseline": {
+  "out": "在语言学中，当语法语境导致语言使用者重新解释出现在该语境中的词位的全部或部分语义和/或形式特征时，就发生了强制。",
+  "delivered": true
+ },
+ "system": {
+  "candidates": [
+   "在语言学中，当语法语境导致语言使用者重新解释出现在该语境中的词位的全部或部分语义特征和/或形式特征时，就发生了强迫。",
+   "在语言学中，当语法语境促使语言使用者重新解释出现在该语境中的词位的全部或部分语义特征和/或形式特征时，就发生了强制。",
+   "在语言学中，当语法语境导致语言使用者重新解释出现在该语境中的词位的全部或部分语义特征和/或形式特征时，就发生了强制。"
+  ],
+  "rule_flags": [
+   [],
+   [],
+   []
+  ],
+  "rule_warnings": [
+   [],
+   [],
+   []
+  ],
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "fail",
+    "issues": [
+     "术语 coercion 译为“强迫”不准确，语言学中通常译为“强制”"
+    ]
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 2,
+  "no_pass": false,
+  "delivered": true,
+  "out": "在语言学中，当语法语境促使语言使用者重新解释出现在该语境中的词位的全部或部分语义特征和/或形式特征时，就发生了强制。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"base\", \"verdict\": \"pass\", \"reason\": \"忠实完整传达源句语义，术语与逻辑关系正确。\"},\n  {\"id\": \"c1\", \"verdict\": \"fail\", \"reason\": \"将术语 coercion 误译为“强迫”，术语错误。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"语义完整，术语“强制”正确，表达通顺。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"语义完整，术语“强制”正确，忠实传达源句。\"},\n  {\"id\": \"sys\", \"verdict\": \"pass\", \"reason\": \"语义完整，术语“强制”正确，忠实传达源句。\"}\n]",
+  "parsed": [
+   {
+    "id": "base",
+    "verdict": "pass",
+    "reason": "忠实完整传达源句语义，术语与逻辑关系正确。"
+   },
+   {
+    "id": "c1",
+    "verdict": "fail",
+    "reason": "将术语 coercion 误译为“强迫”，术语错误。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "语义完整，术语“强制”正确，表达通顺。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "语义完整，术语“强制”正确，忠实传达源句。"
+   },
+   {
+    "id": "sys",
+    "verdict": "pass",
+    "reason": "语义完整，术语“强制”正确，忠实传达源句。"
+   }
+  ]
+ },
+ "cost": {
+  "baseline": {
+   "calls": 1,
+   "tokens_in": 130,
+   "tokens_out": 33,
+   "latency_ms": 885
+  },
+  "system": {
+   "calls": 4,
+   "tokens_in": 628,
+   "tokens_out": 175,
+   "latency_ms": 3895
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 434,
+   "tokens_out": 166,
+   "latency_ms": 1337
+  }
+ }
+}

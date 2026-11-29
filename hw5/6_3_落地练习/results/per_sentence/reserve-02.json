@@ -1,0 +1,98 @@
+{
+ "id": "reserve-02",
+ "src": "In addition, if a text corpus resource consists of previously published texts and corresponding metadata are available, these texts and their parts can, if appropriate, also be referenced using customary conventions for indirect citation.",
+ "ref": "此外，如果文本语料库由先前出版的文本组成，且有相应元数据，那么在适当情况下，也可按间接引用的通常惯例引用这些文本及其组件。",
+ "n_cand": 3,
+ "baseline": {
+  "out": "此外，若文本语料资源由先前出版的文本组成且相应元数据可得，这些文本及其部分在适当情况下也可采用惯用的间接引用惯例进行引用。",
+  "delivered": true
+ },
+ "system": {
+  "candidates": [
+   "此外，如果文本语料库资源由先前出版的文本组成，且相应的元数据可获得，则在适当情况下，这些文本及其部分也可采用惯用的间接引用惯例进行引用。",
+   "此外，如果文本语料资源由先前已出版的文本组成，且相应的元数据可获得，则在适当情况下，这些文本及其部分也可采用惯用的间接引用惯例进行引用。",
+   "此外，如果文本语料库资源由先前出版的文本组成，并且相应的元数据可用，则在适当情况下，这些文本及其部分也可采用间接引用的惯用惯例进行引用。"
+  ],
+  "rule_flags": [
+   [],
+   [],
+   []
+  ],
+  "rule_warnings": [
+   [],
+   [],
+   []
+  ],
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "delivered": true,
+  "out": "此外，如果文本语料库资源由先前出版的文本组成，且相应的元数据可获得，则在适当情况下，这些文本及其部分也可采用惯用的间接引用惯例进行引用。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"base\", \"verdict\": \"pass\", \"reason\": \"忠实完整传达源句全部关键约束，条件、情态与术语均正确。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"语义与源句一致，条件、情态及术语表达准确。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"虽用“已出版”略增时态意味，但整体忠实完整，无关键约束丢失。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，仅语序略异，不影响合格。\"},\n  {\"id\": \"sys\", \"verdict\": \"pass\", \"reason\": \"与源句语义一致，关键约束与情态均正确传达。\"}\n]",
+  "parsed": [
+   {
+    "id": "base",
+    "verdict": "pass",
+    "reason": "忠实完整传达源句全部关键约束，条件、情态与术语均正确。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "语义与源句一致，条件、情态及术语表达准确。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "虽用“已出版”略增时态意味，但整体忠实完整，无关键约束丢失。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "语义完整准确，仅语序略异，不影响合格。"
+   },
+   {
+    "id": "sys",
+    "verdict": "pass",
+    "reason": "与源句语义一致，关键约束与情态均正确传达。"
+   }
+  ]
+ },
+ "cost": {
+  "baseline": {
+   "calls": 1,
+   "tokens_in": 134,
+   "tokens_out": 35,
+   "latency_ms": 963
+  },
+  "system": {
+   "calls": 4,
+   "tokens_in": 657,
+   "tokens_out": 174,
+   "latency_ms": 4137
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 460,
+   "tokens_out": 183,
+   "latency_ms": 1364
+  }
+ }
+}

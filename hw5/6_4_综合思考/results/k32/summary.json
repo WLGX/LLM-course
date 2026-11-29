@@ -1,0 +1,53 @@
+{
+ "n": 8,
+ "coverage": {
+  "k4": 0.875,
+  "k32": 1.0
+ },
+ "agg": {
+  "k4_pass": 0.875,
+  "k32_pass": 0.875
+ },
+ "select": {
+  "k4_pass": 0.875,
+  "k32_pass": 1.0
+ },
+ "trunc_pass": 0.375,
+ "sel32_idx_dist": {
+  "1": 6,
+  "2": 1,
+  "14": 1
+ },
+ "k4_calibration": {
+  "vfail_issues1": {
+   "jpass_rate": 1.0,
+   "n": 2
+  },
+  "vfail_issues2": {
+   "jpass_rate": 0.0,
+   "n": 1
+  },
+  "vpass_issues0": {
+   "jpass_rate": 0.862,
+   "n": 29
+  }
+ },
+ "k4_verifier_n": 32,
+ "k4_verifier_precision": 0.844,
+ "k32_calibration": {
+  "vfail_issues1": {
+   "jpass_rate": 0.418,
+   "n": 55
+  },
+  "vfail_issues2": {
+   "jpass_rate": 0.0,
+   "n": 3
+  },
+  "vpass_issues0": {
+   "jpass_rate": 0.985,
+   "n": 198
+  }
+ },
+ "k32_verifier_n": 256,
+ "k32_verifier_precision": 0.852
+}

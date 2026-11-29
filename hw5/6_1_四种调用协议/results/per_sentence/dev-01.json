@@ -1,0 +1,156 @@
+{
+ "id": "dev-01",
+ "src": "Optionally, if the precise date is not known, or the dates concern a span of time, the <Date> element can be expressed without character content and the information can be specified by attributes. This can be expressed by means of one or more of the following attribute pairs:",
+ "ref": "如果精确日期未知，或者日期涉及一段时间，也可以选择让`<Date>`元素不含字符内容，而通过属性说明信息。可以使用以下一组或多组属性对表示：",
+ "p1": {
+  "out": "可选地，若确切日期未知，或日期涉及一段时间，则<Date>元素可不含字符内容表达，相关信息可通过属性来指定。这可通过以下一个或多个属性对来表达："
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"Optionally\", \"translation\": \"可选地\"}, {\"term\": \"precise date\", \"translation\": \"确切日期\"}, {\"term\": \"span of time\", \"translation\": \"时间跨度\"}, {\"term\": \"<Date> element\", \"translation\": \"<Date> 元素\"}, {\"term\": \"character content\", \"translation\": \"字符内容\"}, {\"term\": \"attributes\", \"translation\": \"属性\"}, {\"term\": \"attribute pairs\", \"translation\": \"属性对\"}], \"numbers\": [{\"number\": \"one or more\", \"unit\": null}], \"negation\": [\"is not known\", \"without character content\"], \"conditions\": [\"if the precise date is not known\", \"if the dates concern a span of time\"], \"modals\": [{\"modal\": \"can\", \"translation\": \"可以\"}, {\"modal\": \"can\", \"translation\": \"可以\"}]}",
+  "out": "可选地，如果确切日期未知，或日期涉及时间跨度，则 <Date> 元素可以不带字符内容表达，且信息可以通过属性来指定。这可以通过以下一个或多个属性对来表达："
+ },
+ "p3": {
+  "candidates": [
+   "可选地，如果确切日期未知，或日期涉及一段时间跨度，则<Date>元素可不含字符内容表示，相关信息可通过属性来指定。这可通过以下一个或多个属性对来表示：",
+   "可选地，如果确切日期未知，或日期涉及一段时间跨度，则<Date>元素可在无字符内容的情况下表示，并且信息可通过属性来指定。这可通过以下一个或多个属性对来表示：",
+   "可选地，若确切日期未知，或日期涉及一段时间跨度，则<Date>元素可不含字符内容表示，相关信息可通过属性来指定。这可通过以下一对或多对属性来表示：",
+   "可选地，若确切日期未知，或日期涉及一段时间跨度，则<Date>元素可不含字符内容表示，相关信息可通过属性来指定。这可通过以下一个或多个属性对来表示："
+  ],
+  "agg_out": "可选地，如果确切日期未知，或日期涉及一段时间跨度，则<Date>元素可不含字符内容表示，相关信息可通过属性来指定。这可通过以下一个或多个属性对来表示："
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "可选地，如果确切日期未知，或日期涉及一段时间跨度，则<Date>元素可不含字符内容表示，相关信息可通过属性来指定。这可通过以下一个或多个属性对来表示："
+ },
+ "p5": {
+  "queries": [
+   "Optionally",
+   "can",
+   "shall",
+   "attribute",
+   "element"
+  ],
+  "hits": {
+   "shall": "应（标准中的强制性要求；shall not 译“不应”，旧版曾译“不得”）",
+   "shall not": "不应（强制性禁止）"
+  },
+  "out": "可选地，如果确切日期未知，或日期涉及一段时间跨度，则<Date>元素可在无字符内容的情况下表达，相关信息可通过属性来指定。这可通过以下一个或多个属性对来表达："
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"忠实传达源句全部关键信息，术语与情态均正确。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，仅表达略欠通顺但不影响合格。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"完整传达源句约束，术语与情态无误。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"与参考译文语义一致，关键约束齐全。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"语义完整，'可在无字符内容的情况下表示'准确传达原意。\"},\n  {\"id\": \"c3\", \"verdict\": \"fail\", \"reason\": \"'一对或多对属性'误译了'one or more attribute pairs'，数量约束错误。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"忠实完整，术语与数量约束正确。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"语义与源句完全一致，无关键信息遗漏。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"准确传达源句全部约束，表达通顺。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "忠实传达源句全部关键信息，术语与情态均正确。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "语义完整准确，仅表达略欠通顺但不影响合格。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "完整传达源句约束，术语与情态无误。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "与参考译文语义一致，关键约束齐全。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "语义完整，'可在无字符内容的情况下表示'准确传达原意。"
+   },
+   {
+    "id": "c3",
+    "verdict": "fail",
+    "reason": "'一对或多对属性'误译了'one or more attribute pairs'，数量约束错误。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "忠实完整，术语与数量约束正确。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "语义与源句完全一致，无关键信息遗漏。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "准确传达源句全部约束，表达通顺。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 151,
+   "tokens_out": 39,
+   "latency_ms": 1065,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 515,
+   "tokens_out": 272,
+   "latency_ms": 2727,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 854,
+   "tokens_out": 202,
+   "latency_ms": 5422,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 365,
+   "tokens_out": 78,
+   "latency_ms": 1069,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 320,
+   "tokens_out": 62,
+   "latency_ms": 1798,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 671,
+   "tokens_out": 301,
+   "latency_ms": 2295,
+   "retries": 0
+  }
+ }
+}

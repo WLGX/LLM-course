@@ -1,0 +1,153 @@
+{
+ "id": "test-14",
+ "src": "## 3.15\n\n## morphosyntactic tagset\n\ncomprehensive set of morphosyntactic tags (3.14) used for the morphosyntactic description of a language",
+ "ref": "3.15 形态句法标记集\n用于描述某种语言形态句法性质的一套完整的形态句法标记（3.14）。",
+ "p1": {
+  "out": "## 3.15\n\n## 形态句法标记集\n\n用于语言形态句法描述的形态句法标记（3.14）的综合集合"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"morphosyntactic tagset\", \"translation\": \"形态句法标记集\"}, {\"term\": \"morphosyntactic tags\", \"translation\": \"形态句法标记\"}, {\"term\": \"morphosyntactic description\", \"translation\": \"形态句法描述\"}, {\"term\": \"comprehensive set\", \"translation\": \"综合集合\"}, {\"term\": \"language\", \"translation\": \"语言\"}], \"numbers\": [{\"number\": \"3.15\", \"unit\": \"\"}, {\"number\": \"3.14\", \"unit\": \"\"}], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "## 3.15\n\n## 形态句法标记集\n\n用于语言的形态句法描述的综合形态句法标记（3.14）集合"
+ },
+ "p3": {
+  "candidates": [
+   "## 3.15\n\n## 形态句法标记集\n\n用于语言形态句法描述的形态句法标记（3.14）的完整集合",
+   "## 3.15\n\n## 形态句法标记集\n\n用于某种语言形态句法描述的形态句法标记（3.14）的完整集合",
+   "## 3.15\n\n## 形态句法标记集\n\n用于某一语言形态句法描写的形态句法标记（3.14）的完整集合",
+   "## 3.15\n\n## 形态句法标记集\n\n用于语言形态句法描述的形态句法标记（3.14）的完整集合"
+  ],
+  "agg_out": "## 3.15\n\n## 形态句法标记集\n\n用于语言形态句法描述的形态句法标记（3.14）的完整集合"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "## 3.15\n\n## 形态句法标记集\n\n用于语言形态句法描述的形态句法标记（3.14）的完整集合"
+ },
+ "p5": {
+  "queries": [
+   "morphosyntactic tagset",
+   "morphosyntactic tags",
+   "morphosyntactic description",
+   "comprehensive set",
+   "language"
+  ],
+  "hits": {},
+  "out": "## 3.15\n\n## 形态句法标记集\n\n用于语言形态句法描述的形态句法标记（3.14）的完整集合"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"完整传达源句信息，术语与数字准确，仅语序略欠自然但语义无误。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"完整传达源句信息，术语与数字准确，表达略欠通顺但语义正确。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"完整传达源句信息，术语与数字准确，语义无误。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"完整传达源句信息，术语与数字准确，语义无误。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"完整传达源句信息，术语与数字准确，语义无误。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"完整传达源句信息，术语与数字准确，语义无误。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"完整传达源句信息，术语与数字准确，语义无误。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"完整传达源句信息，术语与数字准确，语义无误。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"完整传达源句信息，术语与数字准确，语义无误。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "完整传达源句信息，术语与数字准确，仅语序略欠自然但语义无误。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "完整传达源句信息，术语与数字准确，表达略欠通顺但语义正确。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "完整传达源句信息，术语与数字准确，语义无误。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "完整传达源句信息，术语与数字准确，语义无误。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "完整传达源句信息，术语与数字准确，语义无误。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "完整传达源句信息，术语与数字准确，语义无误。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "完整传达源句信息，术语与数字准确，语义无误。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "完整传达源句信息，术语与数字准确，语义无误。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "完整传达源句信息，术语与数字准确，语义无误。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 134,
+   "tokens_out": 31,
+   "latency_ms": 1007,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 425,
+   "tokens_out": 191,
+   "latency_ms": 2364,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 739,
+   "tokens_out": 163,
+   "latency_ms": 4930,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 318,
+   "tokens_out": 78,
+   "latency_ms": 952,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 252,
+   "tokens_out": 70,
+   "latency_ms": 1615,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 572,
+   "tokens_out": 321,
+   "latency_ms": 1847,
+   "retries": 0
+  }
+ }
+}

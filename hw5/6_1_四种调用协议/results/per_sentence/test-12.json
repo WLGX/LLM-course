@@ -1,0 +1,154 @@
+{
+ "id": "test-12",
+ "src": "For the purposes of this document, the terms and definitions given in ISO 24613-1 and ISO 24613-3 apply.",
+ "ref": "本文件适用ISO 24613-1和ISO 24613-3给出的术语和定义。",
+ "p1": {
+  "out": "就本文件而言，ISO 24613-1和ISO 24613-3中给出的术语和定义适用。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"For the purposes of this document\", \"translation\": \"就本文件而言\"}, {\"term\": \"terms and definitions\", \"translation\": \"术语和定义\"}, {\"term\": \"ISO 24613-1\", \"translation\": \"ISO 24613-1\"}, {\"term\": \"ISO 24613-3\", \"translation\": \"ISO 24613-3\"}, {\"term\": \"apply\", \"translation\": \"适用\"}], \"numbers\": [{\"number\": \"24613\", \"unit\": \"\", \"context\": \"ISO标准编号\"}, {\"number\": \"1\", \"unit\": \"\", \"context\": \"ISO 24613-1中的部分编号\"}, {\"number\": \"3\", \"unit\": \"\", \"context\": \"ISO 24613-3中的部分编号\"}], \"negation\": [], \"conditions\": [{\"condition\": \"For the purposes of this document\", \"translation\": \"就本文件而言\"}], \"modals\": [{\"modal\": \"apply\", \"translation\": \"适用\", \"note\": \"此处为陈述性动词，表示标准条款的效力\"}]}",
+  "out": "就本文件而言，ISO 24613-1和ISO 24613-3中给出的术语和定义适用。"
+ },
+ "p3": {
+  "candidates": [
+   "为本文件之目的，ISO 24613-1和ISO 24613-3中给出的术语和定义适用。",
+   "就本文件而言，ISO 24613-1和ISO 24613-3中给出的术语和定义适用。",
+   "就本文件而言，ISO 24613-1 和 ISO 24613-3 中给出的术语和定义适用。",
+   "为本文档之目的，ISO 24613-1和ISO 24613-3中给出的术语和定义适用。"
+  ],
+  "agg_out": "就本文件而言，ISO 24613-1和ISO 24613-3中给出的术语和定义适用。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "为本文件之目的，ISO 24613-1和ISO 24613-3中给出的术语和定义适用。"
+ },
+ "p5": {
+  "queries": [
+   "terms and definitions",
+   "apply",
+   "For the purposes of",
+   "document"
+  ],
+  "hits": {
+   "terms and definitions": "术语和定义"
+  },
+  "out": "为本文件的目的，ISO 24613-1和ISO 24613-3中给出的术语和定义适用。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"准确传达“就本文件而言”及两个标准中术语定义的适用关系，无遗漏。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"与p1相同，语义完整忠实。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"与p1相同，语义完整忠实。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"“为本文件之目的”对应For the purposes of this document，术语定义适用关系准确。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"准确传达源句全部关键信息，无错误。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"仅空格差异，语义与约束完全正确。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"“本文档”与“本文件”同义，整体忠实完整。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"准确对应源句目的状语及适用关系。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"“为本文件的目的”语义正确，术语定义适用关系无误。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "准确传达“就本文件而言”及两个标准中术语定义的适用关系，无遗漏。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "与p1相同，语义完整忠实。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "与p1相同，语义完整忠实。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "“为本文件之目的”对应For the purposes of this document，术语定义适用关系准确。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "准确传达源句全部关键信息，无错误。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "仅空格差异，语义与约束完全正确。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "“本文档”与“本文件”同义，整体忠实完整。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "准确对应源句目的状语及适用关系。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "“为本文件的目的”语义正确，术语定义适用关系无误。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 123,
+   "tokens_out": 25,
+   "latency_ms": 658,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 499,
+   "tokens_out": 224,
+   "latency_ms": 2860,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 655,
+   "tokens_out": 128,
+   "latency_ms": 4377,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 278,
+   "tokens_out": 73,
+   "latency_ms": 744,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 237,
+   "tokens_out": 46,
+   "latency_ms": 1904,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 490,
+   "tokens_out": 301,
+   "latency_ms": 2297,
+   "retries": 0
+  }
+ }
+}

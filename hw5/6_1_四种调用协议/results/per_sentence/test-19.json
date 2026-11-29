@@ -1,0 +1,165 @@
+{
+ "id": "test-19",
+ "src": "## 3.25\n\n## script conversion\n\nrepresenting graphic characters $(3.20)$ from a source script $(3.26)$ by the graphic characters of a target script, most commonly by romanization $(3.31)$ \n\nNote 1 to entry: The two basic methods of conversion of a system of writing are transliteration (3.24) and transcription (3.23). The use of the terms “source script” and “target script” in transliteration is analogous to the terms “source language” and “target language” in translation. \n\n[SOURCE: ISO 15919:2001, 4.1., modified — “script” used as attribute of the main term.]",
+ "ref": "3.25 文字体系转换\n用目标文字体系的书写字符表示源文字体系（3.26）的书写字符（3.20），最常见的方式是罗马字母转写（3.31）。\n注1：转换书写系统的两种基本方法是转字（3.24）和转写（3.23）。转字中的“源文字体系”和“目标文字体系”，类比翻译中的“源语言”和“目标语言”。\n[来源：ISO 15919:2001，4.1，有修改——在主术语中采用“script”作为修饰语。]",
+ "p1": {
+  "out": "## 3.25\n\n## 文字转换\n\n用目标文字（3.26）的图形字符来表示源文字（3.26）的图形字符（3.20），最常见的方式是通过罗马化（3.31）\n\n条目注释1：书写系统的两种基本转换方法是转写（3.24）和音译（3.23）。在转写中，“源文字”和“目标文字”这两个术语的使用类似于翻译中的“源语言”和“目标语言”。\n\n[来源：ISO 15919:2001, 4.1.，修改——“script”用作主术语的属性。]"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"script conversion\", \"translation\": \"文字转换\"}, {\"term\": \"graphic characters\", \"translation\": \"图形字符\"}, {\"term\": \"source script\", \"translation\": \"源文字\"}, {\"term\": \"target script\", \"translation\": \"目标文字\"}, {\"term\": \"romanization\", \"translation\": \"罗马化\"}, {\"term\": \"transliteration\", \"translation\": \"音译\"}, {\"term\": \"transcription\", \"translation\": \"转写\"}, {\"term\": \"system of writing\", \"translation\": \"书写系统\"}, {\"term\": \"source language\", \"translation\": \"源语言\"}, {\"term\": \"target language\", \"translation\": \"目标语言\"}, {\"term\": \"translation\", \"translation\": \"翻译\"}, {\"term\": \"Note 1 to entry\", \"translation\": \"条目注1\"}], \"numbers\": [{\"number\": \"3.25\", \"unit\": \"\"}, {\"number\": \"3.20\", \"unit\": \"\"}, {\"number\": \"3.26\", \"unit\": \"\"}, {\"number\": \"3.31\", \"unit\": \"\"}, {\"number\": \"3.24\", \"unit\": \"\"}, {\"number\": \"3.23\", \"unit\": \"\"}, {\"number\": \"15919\", \"unit\": \"\"}, {\"number\": \"2001\", \"unit\": \"\"}, {\"number\": \"4.1\", \"unit\": \"\"}], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "## 3.25\n\n## 文字转换\n\n用目标文字的图形字符表示源文字(3.26)的图形字符(3.20)，最常见的方式是罗马化(3.31)\n\n条目注1：书写系统的两种基本转换方法是音译(3.24)和转写(3.23)。在音译中，“源文字”和“目标文字”这两个术语的使用类似于翻译中的“源语言”和“目标语言”这两个术语。\n\n[来源：ISO 15919:2001, 4.1.，修改——“script”用作主术语的属性。]"
+ },
+ "p3": {
+  "candidates": [
+   "## 3.25\n\n## 文字转换\n\n用目标文字（3.26）的图形字符来表示源文字（3.26）中的图形字符（3.20），最常见的方式是通过罗马化（3.31）\n\n条目注释1：书写系统转换的两种基本方法是转写（3.24）和音译（3.23）。在转写中，“源文字”和“目标文字”这两个术语的使用类似于翻译中的“源语言”和“目标语言”。\n\n[来源：ISO 15919:2001, 4.1.，修改——“script”用作主术语的属性。]",
+   "## 3.25\n\n## 文字转换\n\n用目标文字（3.26）的图形字符来表示源文字中的图形字符（3.20），最常见的方式是通过罗马化（3.31）\n\n条目注释1：书写系统转换的两种基本方法是音译（3.24）和转写（3.23）。在音译中，“源文字”和“目标文字”这两个术语的使用类似于翻译中的“源语言”和“目标语言”。\n\n[来源：ISO 15919:2001，4.1.，已修改——“文字”用作主术语的属性。]",
+   "## 3.25\n\n## 文字转换\n\n用目标文字体系的图形字符来表示源文字体系（3.26）中的图形字符（3.20），最常见的方式是通过罗马化（3.31）实现\n\n条目注释1：书写系统的两种基本转换方法是音译（3.24）和转写（3.23）。在音译中，“源文字体系”和“目标文字体系”这两个术语的使用类似于翻译中的“源语言”和“目标语言”。\n\n[来源：ISO 15919:2001, 4.1.，已修改——“script”用作主术语的属性。]",
+   "## 3.25\n\n## 文字转换\n\n用目标文字体系的图形字符来表示源文字体系（3.26）中的图形字符（3.20），最常见的方式是通过罗马化（3.31）\n\n条目注1：书写系统转换的两种基本方法是转写（3.24）和音译（3.23）。在转写中使用术语“源文字体系”和“目标文字体系”，类似于翻译中使用术语“源语言”和“目标语言”。\n\n[来源：ISO 15919:2001, 4.1.，修改——“script”用作主术语的属性。]"
+  ],
+  "agg_out": "## 3.25\n\n## 文字转换\n\n用目标文字体系（3.26）的图形字符来表示源文字体系（3.26）中的图形字符（3.20），最常见的方式是通过罗马化（3.31）\n\n条目注1：书写系统转换的两种基本方法是转写（3.24）和音译（3.23）。在转写中，“源文字体系”和“目标文字体系”这两个术语的使用类似于翻译中的“源语言”和“目标语言”。\n\n[来源：ISO 15919:2001, 4.1.，修改——“script”用作主术语的属性。]"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "fail",
+    "issues": [
+     "源文字后的交叉引用编号错误：源文为(3.26)，译文误作(3.26)标注在目标文字后，源文字处标注为(3.26)但实际应为(3.26)对应源文字，且目标文字处也标(3.26)，交叉引用错位",
+     "术语对应错误：transliteration应为转写(3.24)，transcription应为音译(3.23)，译文将两者颠倒",
+     "注释中“在转写中”对应原文transliteration，但译文术语已颠倒，导致指代错误"
+    ]
+   },
+   {
+    "id": 2,
+    "verdict": "fail",
+    "issues": [
+     "源文字后漏译交叉引用编号(3.26)",
+     "术语对应错误：transliteration应为转写(3.24)，transcription应为音译(3.23)，译文将两者颠倒",
+     "注释中“在音译中”对应原文transliteration，术语颠倒导致指代错误"
+    ]
+   },
+   {
+    "id": 3,
+    "verdict": "fail",
+    "issues": [
+     "术语对应错误：transliteration应为转写(3.24)，transcription应为音译(3.23)，译文将两者颠倒",
+     "注释中“在音译中”对应原文transliteration，术语颠倒导致指代错误",
+     "来源标注中“script”未译出，保留英文，与整体译文风格不一致（可接受但宜统一）"
+    ]
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 4,
+  "no_pass": false,
+  "out": "## 3.25\n\n## 文字转换\n\n用目标文字体系的图形字符来表示源文字体系（3.26）中的图形字符（3.20），最常见的方式是通过罗马化（3.31）\n\n条目注1：书写系统转换的两种基本方法是转写（3.24）和音译（3.23）。在转写中使用术语“源文字体系”和“目标文字体系”，类似于翻译中使用术语“源语言”和“目标语言”。\n\n[来源：ISO 15919:2001, 4.1.，修改——“script”用作主术语的属性。]"
+ },
+ "p5": {
+  "queries": [
+   "script conversion",
+   "graphic characters",
+   "source script",
+   "target script",
+   "romanization"
+  ],
+  "hits": {},
+  "out": "## 3.25\n\n## 文字转换\n\n用目标文字（3.26）的图形字符来表示源文字（3.26）中的图形字符（3.20），最常见的方式是罗马化（3.31）\n\n条目注1：书写系统的两种基本转换方法是转写（3.24）和音译（3.23）。在转写中使用“源文字”和“目标文字”这两个术语，类似于翻译中的“源语言”和“目标语言”。\n\n[来源：ISO 15919:2001, 4.1.，修改——“script”用作主术语的限定词。]"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"fail\", \"reason\": \"将源文字体系误标为（3.26）且目标文字也标（3.26），源文字体系编号应为（3.26）但目标文字不应带编号，且转写/音译术语对应颠倒（transliteration应为转写而非转写？实际p1把transliteration译转写、transcription译音译，与参考相反）。\"},\n  {\"id\": \"p2\", \"verdict\": \"fail\", \"reason\": \"转写与音译术语对应颠倒：transliteration（3.24）应为转写，transcription（3.23）应为音译，p2将二者互换。\"},\n  {\"id\": \"p3\", \"verdict\": \"fail\", \"reason\": \"目标文字体系误标为（3.26），源文字体系也标（3.26），编号归属错误。\"},\n  {\"id\": \"c1\", \"verdict\": \"fail\", \"reason\": \"目标文字误标为（3.26），源文字也标（3.26），编号归属错误。\"},\n  {\"id\": \"c2\", \"verdict\": \"fail\", \"reason\": \"源文字缺少（3.26）编号，且转写与音译术语对应颠倒。\"},\n  {\"id\": \"c3\", \"verdict\": \"fail\", \"reason\": \"转写与音译术语对应颠倒：transliteration（3.24）应为转写，transcription（3.23）应为音译。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"关键术语、编号、转写与音译对应均正确，语义完整。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"关键术语、编号、转写与音译对应均正确，语义完整。\"},\n  {\"id\": \"p5\", \"verdict\": \"fail\", \"reason\": \"目标文字误标为（3.26），源文字也标（3.26），编号归属错误。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "fail",
+    "reason": "将源文字体系误标为（3.26）且目标文字也标（3.26），源文字体系编号应为（3.26）但目标文字不应带编号，且转写/音译术语对应颠倒（transliteration应为转写而非转写？实际p1把transliteration译转写、transcription译音译，与参考相反）。"
+   },
+   {
+    "id": "p2",
+    "verdict": "fail",
+    "reason": "转写与音译术语对应颠倒：transliteration（3.24）应为转写，transcription（3.23）应为音译，p2将二者互换。"
+   },
+   {
+    "id": "p3",
+    "verdict": "fail",
+    "reason": "目标文字体系误标为（3.26），源文字体系也标（3.26），编号归属错误。"
+   },
+   {
+    "id": "c1",
+    "verdict": "fail",
+    "reason": "目标文字误标为（3.26），源文字也标（3.26），编号归属错误。"
+   },
+   {
+    "id": "c2",
+    "verdict": "fail",
+    "reason": "源文字缺少（3.26）编号，且转写与音译术语对应颠倒。"
+   },
+   {
+    "id": "c3",
+    "verdict": "fail",
+    "reason": "转写与音译术语对应颠倒：transliteration（3.24）应为转写，transcription（3.23）应为音译。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "关键术语、编号、转写与音译对应均正确，语义完整。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "关键术语、编号、转写与音译对应均正确，语义完整。"
+   },
+   {
+    "id": "p5",
+    "verdict": "fail",
+    "reason": "目标文字误标为（3.26），源文字也标（3.26），编号归属错误。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 239,
+   "tokens_out": 128,
+   "latency_ms": 1543,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 816,
+   "tokens_out": 480,
+   "latency_ms": 3248,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 1636,
+   "tokens_out": 641,
+   "latency_ms": 7746,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 795,
+   "tokens_out": 386,
+   "latency_ms": 2496,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 462,
+   "tokens_out": 156,
+   "latency_ms": 2531,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 1622,
+   "tokens_out": 457,
+   "latency_ms": 2566,
+   "retries": 0
+  }
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "id": "test-08",
+ "src": "Where applicable, the camel case form should be used in utilizing the features as a value for the attribute type in declaring the process of an Etymology or EtyLink.",
+ "ref": "在适用的情况下，用这些特征作为type属性值来声明Etymology或EtyLink的过程时，宜采用驼峰式形式。",
+ "p1": {
+  "out": "在适用的情况下，当在词源或词源链接的声明过程中将特性用作属性类型的值时，宜采用驼峰式形式。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"camel case form\", \"translation\": \"驼峰式命名形式\"}, {\"term\": \"features\", \"translation\": \"特性\"}, {\"term\": \"attribute type\", \"translation\": \"属性类型\"}, {\"term\": \"declaring\", \"translation\": \"声明\"}, {\"term\": \"process\", \"translation\": \"过程\"}, {\"term\": \"Etymology\", \"translation\": \"词源（Etymology）\"}, {\"term\": \"EtyLink\", \"translation\": \"词源链接（EtyLink）\"}], \"numbers\": [], \"negation\": [], \"conditions\": [{\"condition\": \"Where applicable\", \"translation\": \"在适用的情况下\"}], \"modals\": [{\"modal\": \"should\", \"translation\": \"应\"}]}",
+  "out": "在适用的情况下，在声明词源（Etymology）或词源链接（EtyLink）的过程中，使用特性作为属性类型的值时，应使用驼峰式命名形式。"
+ },
+ "p3": {
+  "candidates": [
+   "在适用的情况下，当利用这些特性作为属性类型的值来声明词源或词源链接的过程时，宜使用驼峰式形式。",
+   "在适用的情况下，当利用这些特性作为属性类型的值来声明词源或词源链接的过程时，宜使用驼峰式形式。",
+   "在适用的情况下，在声明词源或词源链接过程时，宜使用驼峰式形式作为属性类型的值来利用这些特征。",
+   "在适用情况下，当利用这些特性作为属性类型的值来声明词源或词源链接的过程时，宜使用驼峰式形式。"
+  ],
+  "agg_out": "在适用的情况下，当利用这些特性作为属性类型的值来声明词源或词源链接的过程时，宜使用驼峰式形式。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "在适用的情况下，当利用这些特性作为属性类型的值来声明词源或词源链接的过程时，宜使用驼峰式形式。"
+ },
+ "p5": {
+  "queries": [
+   "camel case",
+   "should",
+   "attribute type",
+   "Etymology",
+   "EtyLink"
+  ],
+  "hits": {
+   "should": "宜（表示推荐；should not 译“不宜”）",
+   "should not": "不宜（不推荐）"
+  },
+  "out": "在适用的情况下，在声明词源或词源链接的过程中，将驼峰式形式用作属性类型的值时宜采用该形式。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"忠实传达条件、should的“宜”及全部关键信息，仅术语译法略异但语义正确。\"},\n  {\"id\": \"p2\", \"verdict\": \"fail\", \"reason\": \"将should误译为“应”，丢失了“宜”的推荐情态。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"完整传达条件、should的“宜”及驼峰式用法，语义无误。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"与p3相同，忠实完整且情态正确。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"与p3相同，忠实完整且情态正确。\"},\n  {\"id\": \"c3\", \"verdict\": \"fail\", \"reason\": \"语序重组导致“作为属性类型的值”修饰对象错位，语义关系失真。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"仅省略“的情况下”的“的”，语义与情态完全正确。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"忠实完整传达源句约束，should译为“宜”正确。\"},\n  {\"id\": \"p5\", \"verdict\": \"fail\", \"reason\": \"将“作为属性类型的值”错误前置修饰驼峰式形式，改变了原文的用途关系。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "忠实传达条件、should的“宜”及全部关键信息，仅术语译法略异但语义正确。"
+   },
+   {
+    "id": "p2",
+    "verdict": "fail",
+    "reason": "将should误译为“应”，丢失了“宜”的推荐情态。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "完整传达条件、should的“宜”及驼峰式用法，语义无误。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "与p3相同，忠实完整且情态正确。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "与p3相同，忠实完整且情态正确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "fail",
+    "reason": "语序重组导致“作为属性类型的值”修饰对象错位，语义关系失真。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "仅省略“的情况下”的“的”，语义与情态完全正确。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "忠实完整传达源句约束，should译为“宜”正确。"
+   },
+   {
+    "id": "p5",
+    "verdict": "fail",
+    "reason": "将“作为属性类型的值”错误前置修饰驼峰式形式，改变了原文的用途关系。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 128,
+   "tokens_out": 29,
+   "latency_ms": 1157,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 439,
+   "tokens_out": 227,
+   "latency_ms": 2387,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 697,
+   "tokens_out": 150,
+   "latency_ms": 5324,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 300,
+   "tokens_out": 78,
+   "latency_ms": 819,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 265,
+   "tokens_out": 54,
+   "latency_ms": 2007,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 551,
+   "tokens_out": 335,
+   "latency_ms": 2131,
+   "retries": 0
+  }
+ }
+}

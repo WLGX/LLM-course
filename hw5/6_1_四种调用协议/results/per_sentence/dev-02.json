@@ -1,0 +1,155 @@
+{
+ "id": "dev-02",
+ "src": "a context is required according to the guidelines of the TBX-Basic specification",
+ "ref": "按照TBX-Basic规范的指南，必须提供语境。",
+ "p1": {
+  "out": "根据TBX-Basic规范的指南，需要提供上下文。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"context\", \"translation\": \"上下文\"}, {\"term\": \"guidelines\", \"translation\": \"指南\"}, {\"term\": \"TBX-Basic specification\", \"translation\": \"TBX-Basic规范\"}], \"numbers\": [], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "根据TBX-Basic规范的指南，上下文是必需的。"
+ },
+ "p3": {
+  "candidates": [
+   "根据 TBX-Basic 规范的指南，需要提供上下文。",
+   "根据 TBX-Basic 规范的指南，上下文是必需的。",
+   "根据 TBX-Basic 规范的指南，需要提供上下文。",
+   "根据TBX-Basic规范的指南，需要上下文。"
+  ],
+  "agg_out": "根据 TBX-Basic 规范的指南，需要提供上下文。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "根据 TBX-Basic 规范的指南，需要提供上下文。"
+ },
+ "p5": {
+  "queries": [
+   "context",
+   "required",
+   "according to",
+   "guidelines",
+   "specification"
+  ],
+  "hits": {
+   "is required to": "须/应（表示要求）"
+  },
+  "out": "根据 TBX-Basic 规范的指南，须提供上下文。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"准确传达“required”的必需含义，术语与规范名称完整。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"“上下文是必需的”忠实表达 required，语义完整。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"与 p1 语义一致，仅空格差异，合格。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"准确传达必需含义，无遗漏。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"“上下文是必需的”忠实对应 required。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"语义与约束完整，合格。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"“需要上下文”虽略简，但仍表达必需性，无错误。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"忠实完整，合格。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"“须提供上下文”准确体现强制要求，合格。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "准确传达“required”的必需含义，术语与规范名称完整。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "“上下文是必需的”忠实表达 required，语义完整。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "与 p1 语义一致，仅空格差异，合格。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "准确传达必需含义，无遗漏。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "“上下文是必需的”忠实对应 required。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "语义与约束完整，合格。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "“需要上下文”虽略简，但仍表达必需性，无错误。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "忠实完整，合格。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "“须提供上下文”准确体现强制要求，合格。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 110,
+   "tokens_out": 12,
+   "latency_ms": 1105,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 304,
+   "tokens_out": 73,
+   "latency_ms": 1732,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 538,
+   "tokens_out": 63,
+   "latency_ms": 4785,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 213,
+   "tokens_out": 73,
+   "latency_ms": 946,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 215,
+   "tokens_out": 36,
+   "latency_ms": 1740,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 355,
+   "tokens_out": 279,
+   "latency_ms": 1963,
+   "retries": 0
+  }
+ }
+}

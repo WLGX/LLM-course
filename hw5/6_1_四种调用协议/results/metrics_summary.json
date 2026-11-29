@@ -1,0 +1,184 @@
+{
+ "dev": {
+  "n": 24,
+  "acc": {
+   "p1": {
+    "pass": 22,
+    "n": 24,
+    "acc": 0.917
+   },
+   "p2": {
+    "pass": 22,
+    "n": 24,
+    "acc": 0.917
+   },
+   "p3": {
+    "pass": 22,
+    "n": 24,
+    "acc": 0.917
+   },
+   "p4": {
+    "pass": 23,
+    "n": 24,
+    "acc": 0.958
+   },
+   "p5": {
+    "pass": 22,
+    "n": 24,
+    "acc": 0.917
+   }
+  },
+  "coverage": {
+   "have": 24,
+   "n": 24,
+   "rate": 1.0
+  },
+  "selection": {
+   "p3": {
+    "hit": 22,
+    "n": 24,
+    "rate": 0.917
+   },
+   "p4": {
+    "hit": 23,
+    "n": 24,
+    "rate": 0.958
+   }
+  },
+  "verifier": {
+   "false_reject": 6,
+   "false_accept": 5,
+   "n": 96,
+   "fn_rate": 0.062,
+   "fp_rate": 0.052
+  },
+  "cost": {
+   "p1": {
+    "calls_per_sent": 1.0,
+    "tokens_per_sent": 178.2,
+    "latency_s_per_sent": 0.96,
+    "tokens_in": 3348,
+    "tokens_out": 928
+   },
+   "p2": {
+    "calls_per_sent": 2.0,
+    "tokens_per_sent": 673.7,
+    "latency_s_per_sent": 2.37,
+    "tokens_in": 10931,
+    "tokens_out": 5237
+   },
+   "p3": {
+    "calls_per_sent": 5.0,
+    "tokens_per_sent": 990.9,
+    "latency_s_per_sent": 5.08,
+    "tokens_in": 19022,
+    "tokens_out": 4759
+   },
+   "p4": {
+    "calls_per_sent": 1.0,
+    "tokens_per_sent": 446.8,
+    "latency_s_per_sent": 1.12,
+    "tokens_in": 8390,
+    "tokens_out": 2333
+   },
+   "p5": {
+    "calls_per_sent": 2.0,
+    "tokens_per_sent": 333.4,
+    "latency_s_per_sent": 1.86,
+    "tokens_in": 6463,
+    "tokens_out": 1539
+   }
+  }
+ },
+ "test": {
+  "n": 20,
+  "acc": {
+   "p1": {
+    "pass": 16,
+    "n": 20,
+    "acc": 0.8
+   },
+   "p2": {
+    "pass": 14,
+    "n": 20,
+    "acc": 0.7
+   },
+   "p3": {
+    "pass": 18,
+    "n": 20,
+    "acc": 0.9
+   },
+   "p4": {
+    "pass": 19,
+    "n": 20,
+    "acc": 0.95
+   },
+   "p5": {
+    "pass": 16,
+    "n": 20,
+    "acc": 0.8
+   }
+  },
+  "coverage": {
+   "have": 19,
+   "n": 20,
+   "rate": 0.95
+  },
+  "selection": {
+   "p3": {
+    "hit": 18,
+    "n": 19,
+    "rate": 0.947
+   },
+   "p4": {
+    "hit": 19,
+    "n": 19,
+    "rate": 1.0
+   }
+  },
+  "verifier": {
+   "false_reject": 2,
+   "false_accept": 6,
+   "n": 80,
+   "fn_rate": 0.025,
+   "fp_rate": 0.075
+  },
+  "cost": {
+   "p1": {
+    "calls_per_sent": 1.0,
+    "tokens_per_sent": 181.7,
+    "latency_s_per_sent": 1.02,
+    "tokens_in": 2827,
+    "tokens_out": 806
+   },
+   "p2": {
+    "calls_per_sent": 2.0,
+    "tokens_per_sent": 742.4,
+    "latency_s_per_sent": 2.41,
+    "tokens_in": 9824,
+    "tokens_out": 5024
+   },
+   "p3": {
+    "calls_per_sent": 5.0,
+    "tokens_per_sent": 1016.7,
+    "latency_s_per_sent": 5.48,
+    "tokens_in": 16171,
+    "tokens_out": 4163
+   },
+   "p4": {
+    "calls_per_sent": 1.0,
+    "tokens_per_sent": 456.2,
+    "latency_s_per_sent": 1.1,
+    "tokens_in": 7163,
+    "tokens_out": 1961
+   },
+   "p5": {
+    "calls_per_sent": 2.0,
+    "tokens_per_sent": 347.1,
+    "latency_s_per_sent": 2.16,
+    "tokens_in": 5627,
+    "tokens_out": 1314
+   }
+  }
+ }
+}

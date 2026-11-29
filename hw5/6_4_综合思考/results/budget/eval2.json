@@ -1,0 +1,404 @@
+{
+ "shift-02": {
+  "id": "shift-02",
+  "value": "高",
+  "actions": [
+   "gen1",
+   "gen2",
+   "gen3",
+   "verify"
+  ],
+  "stop": "验证通过",
+  "tok_spent": 677,
+  "lat_ms": 4485,
+  "delivered": "人们宜使用简明、易懂的语言，因为他们的许多同行不擅长英语，并坚持使用自己的语言。",
+  "signals": {
+   "rule_flags": [
+    [],
+    [],
+    []
+   ],
+   "rule_warnings": [
+    [],
+    [],
+    []
+   ],
+   "verdicts": [
+    {
+     "id": 1,
+     "verdict": "pass",
+     "issues": []
+    },
+    {
+     "id": 2,
+     "verdict": "pass",
+     "issues": []
+    },
+    {
+     "id": 3,
+     "verdict": "pass",
+     "issues": []
+    }
+   ]
+  },
+  "cands": [
+   "人们宜使用简明、易懂的语言，因为他们的许多同行不擅长英语，并坚持使用自己的语言。",
+   "人们宜使用简明易懂的语言，因为他们的许多同行不擅长英语，并且坚持使用自己的语言。",
+   "人们宜使用简明易懂的语言，因为他们的许多同行不擅长英语，并且坚持使用自己的语言。"
+  ],
+  "judge": {
+   "1": "pass"
+  },
+  "src_len": 155
+ },
+ "shift-03": {
+  "id": "shift-03",
+  "value": "高",
+  "actions": [
+   "gen1",
+   "gen2",
+   "gen3",
+   "verify"
+  ],
+  "stop": "验证通过",
+  "tok_spent": 779,
+  "lat_ms": 4516,
+  "delivered": "论据的第三个特性是，它们通常被假定为唯一的，并且不期望多个论据承担相同的角色并与谓词具有相同的语义关系。",
+  "signals": {
+   "rule_flags": [
+    [],
+    [],
+    []
+   ],
+   "rule_warnings": [
+    [],
+    [],
+    []
+   ],
+   "verdicts": [
+    {
+     "id": 1,
+     "verdict": "pass",
+     "issues": []
+    },
+    {
+     "id": 2,
+     "verdict": "pass",
+     "issues": []
+    },
+    {
+     "id": 3,
+     "verdict": "pass",
+     "issues": []
+    }
+   ]
+  },
+  "cands": [
+   "论据的第三个特性是，它们通常被假定为唯一的，并且不期望多个论据承担相同的角色并与谓词具有相同的语义关系。",
+   "论据的第三个特性是，它们通常被假定为唯一的，并且预期多个论据不会扮演相同的角色并与谓词具有相同的语义关系。",
+   "论据的第三个特性是，它们通常被假定为唯一的，并且预期多个论据不会充当相同的角色，也不会与谓词具有相同的语义关系。"
+  ],
+  "judge": {
+   "1": "fail"
+  },
+  "src_len": 198
+ },
+ "shift-04": {
+  "id": "shift-04",
+  "value": "高",
+  "actions": [
+   "gen1",
+   "gen2",
+   "gen3",
+   "verify"
+  ],
+  "stop": "验证通过",
+  "tok_spent": 929,
+  "lat_ms": 6703,
+  "delivered": "图1给出了SynSem的类图，其中模块特定类以粉色表示。图2展示了CrossREF的子类（在ISO 24613-1中描述），这些子类在图1的类图中被引用。",
+  "signals": {
+   "rule_flags": [
+    [],
+    [],
+    []
+   ],
+   "rule_warnings": [
+    [
+     "英文残留:SynSem,CrossREF"
+    ],
+    [
+     "英文残留:SynSem,CrossREF"
+    ],
+    [
+     "英文残留:SynSem,CrossREF"
+    ]
+   ],
+   "verdicts": [
+    {
+     "id": 1,
+     "verdict": "pass",
+     "issues": []
+    },
+    {
+     "id": 2,
+     "verdict": "pass",
+     "issues": []
+    },
+    {
+     "id": 3,
+     "verdict": "pass",
+     "issues": []
+    }
+   ]
+  },
+  "cands": [
+   "图1给出了SynSem的类图，其中模块特定类以粉色表示。图2展示了CrossREF的子类（在ISO 24613-1中描述），这些子类在图1的类图中被引用。",
+   "图1给出了SynSem的类图，其中模块特定类以粉色表示。图2展示了CrossREF（在ISO 24613-1中描述）的子类，这些子类在图1的类图中被引用。",
+   "图1给出了SynSem的类图，其中模块特定类以粉色标示。图2展示了CrossREF（在ISO 24613-1中描述）的子类，这些子类在图1的类图中被引用。"
+  ],
+  "judge": {
+   "1": "pass"
+  },
+  "src_len": 208
+ },
+ "shift-00": {
+  "id": "shift-00",
+  "value": "中",
+  "actions": [
+   "gen1",
+   "verify"
+  ],
+  "stop": "验证通过",
+  "tok_spent": 317,
+  "lat_ms": 3265,
+  "delivered": "图25 — 对应于无词典表示形式的单个词形（日期）的标记序列",
+  "signals": {
+   "rule_flags": [
+    []
+   ],
+   "rule_warnings": [
+    []
+   ],
+   "verdicts": [
+    {
+     "id": "1-1",
+     "verdict": "pass",
+     "issues": []
+    }
+   ]
+  },
+  "cands": [
+   "图25 — 对应于无词典表示形式的单个词形（日期）的标记序列"
+  ],
+  "judge": {
+   "1": "fail"
+  },
+  "src_len": 111
+ },
+ "shift-06": {
+  "id": "shift-06",
+  "value": "中",
+  "actions": [
+   "gen1",
+   "verify"
+  ],
+  "stop": "验证通过",
+  "tok_spent": 329,
+  "lat_ms": 3295,
+  "delivered": "方式（Manner）是抽象的，而工具（Instrument）是具体的。后者也将工具与手段和方法区分开来。",
+  "signals": {
+   "rule_flags": [
+    []
+   ],
+   "rule_warnings": [
+    [
+     "英文残留:Manner,Instrument"
+    ]
+   ],
+   "verdicts": [
+    {
+     "id": "1-1",
+     "verdict": "pass",
+     "issues": []
+    }
+   ]
+  },
+  "cands": [
+   "方式（Manner）是抽象的，而工具（Instrument）是具体的。后者也将工具与手段和方法区分开来。"
+  ],
+  "judge": {
+   "1": "pass"
+  },
+  "src_len": 116
+ },
+ "shift-08": {
+  "id": "shift-08",
+  "value": "中",
+  "actions": [
+   "gen1",
+   "verify"
+  ],
+  "stop": "验证通过",
+  "tok_spent": 305,
+  "lat_ms": 1459,
+  "delivered": "它还涉及研究开展这些活动所必需的语言信息以及与主题相关的信息。",
+  "signals": {
+   "rule_flags": [
+    []
+   ],
+   "rule_warnings": [
+    []
+   ],
+   "verdicts": [
+    {
+     "id": 1,
+     "verdict": "pass",
+     "issues": []
+    }
+   ]
+  },
+  "cands": [
+   "它还涉及研究开展这些活动所必需的语言信息以及与主题相关的信息。"
+  ],
+  "judge": {
+   "1": "pass"
+  },
+  "src_len": 131
+ },
+ "shift-09": {
+  "id": "shift-09",
+  "value": "中",
+  "actions": [
+   "gen1",
+   "verify"
+  ],
+  "stop": "验证通过",
+  "tok_spent": 323,
+  "lat_ms": 1571,
+  "delivered": "每个成员团体若对已设立技术委员会的主题感兴趣，均有权在该委员会中有代表。",
+  "signals": {
+   "rule_flags": [
+    []
+   ],
+   "rule_warnings": [
+    []
+   ],
+   "verdicts": [
+    {
+     "id": 1,
+     "verdict": "pass",
+     "issues": []
+    }
+   ]
+  },
+  "cands": [
+   "每个成员团体若对已设立技术委员会的主题感兴趣，均有权在该委员会中有代表。"
+  ],
+  "judge": {
+   "1": "pass"
+  },
+  "src_len": 144
+ },
+ "shift-01": {
+  "id": "shift-01",
+  "value": "低",
+  "actions": [
+   "gen1",
+   "verify"
+  ],
+  "stop": "验证通过",
+  "tok_spent": 277,
+  "lat_ms": 1637,
+  "delivered": "作为成功搜索结果相对于搜索查询的质量",
+  "signals": {
+   "rule_flags": [
+    []
+   ],
+   "rule_warnings": [
+    []
+   ],
+   "verdicts": [
+    {
+     "id": 1,
+     "verdict": "pass",
+     "issues": []
+    }
+   ]
+  },
+  "cands": [
+   "作为成功搜索结果相对于搜索查询的质量"
+  ],
+  "judge": {
+   "1": "fail"
+  },
+  "src_len": 75
+ },
+ "shift-05": {
+  "id": "shift-05",
+  "value": "低",
+  "actions": [
+   "gen1",
+   "verify"
+  ],
+  "stop": "验证通过",
+  "tok_spent": 321,
+  "lat_ms": 1655,
+  "delivered": "(E.18) a. P1：您此时想说点什么吗？[m1]",
+  "signals": {
+   "rule_flags": [
+    []
+   ],
+   "rule_warnings": [
+    []
+   ],
+   "verdicts": [
+    {
+     "id": "1-1",
+     "verdict": "pass",
+     "issues": []
+    }
+   ]
+  },
+  "cands": [
+   "(E.18) a. P1：您此时想说点什么吗？[m1]"
+  ],
+  "judge": {
+   "1": "pass"
+  },
+  "src_len": 65
+ },
+ "shift-07": {
+  "id": "shift-07",
+  "value": "低",
+  "actions": [
+   "gen1",
+   "verify"
+  ],
+  "stop": "验证通过",
+  "tok_spent": 287,
+  "lat_ms": 1799,
+  "delivered": "国际标准的制定工作通常通过ISO技术委员会进行。",
+  "signals": {
+   "rule_flags": [
+    []
+   ],
+   "rule_warnings": [
+    []
+   ],
+   "verdicts": [
+    {
+     "id": 1,
+     "verdict": "pass",
+     "issues": []
+    }
+   ]
+  },
+  "cands": [
+   "国际标准的制定工作通常通过ISO技术委员会进行。"
+  ],
+  "judge": {
+   "1": "pass"
+  },
+  "src_len": 103
+ }
+}

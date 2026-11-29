@@ -1,0 +1,23 @@
+{
+ "n": 16,
+ "delivered": 6,
+ "delivered_pass": 6,
+ "delivered_pass_rate": 1.0,
+ "false_accept": 0,
+ "rejected": 10,
+ "false_reject": 4,
+ "tok": 6652,
+ "lat_s": 36.7,
+ "stops": {
+  "验证通过": 6,
+  "修订后交付": 0,
+  "无合格候选": 2,
+  "规则检查失败": 1,
+  "预算不足": 7,
+  "超时": 0
+ },
+ "budget": {
+  "total": 7000,
+  "used": 6652
+ }
+}

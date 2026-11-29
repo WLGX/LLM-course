@@ -1,0 +1,153 @@
+{
+ "id": "dev-14",
+ "src": "Camel case code: calque \n\nDefinition: A loanword in which only the meaning is borrowed with the term being literally translated into the borrowing language. \n\nSource: Reference [5]. \n\nExample: Spanish rascacielos (rasca 'scratch', 'scrape' + cielos 'sky') from English skyscraper \n\nAlternate term: loan translation, semantic loan",
+ "ref": "驼峰式代码：calque\n\n定义：一种只借入意义、通过将原词语直译成借入语而形成的借词。\n\n来源：参考文献[5]。\n\n示例：西班牙语rascacielos（rasca“抓、刮”+ cielos“天空”）来自英语skyscraper。\n\n其他术语：借译、语义借用",
+ "p1": {
+  "out": "驼峰式代码：仿译\n\n定义：一种借词，其中仅借用意义，而术语被逐字翻译成借入语言。\n\n来源：参考文献[5]。\n\n示例：西班牙语 rascacielos（rasca“刮、擦” + cielos“天空”）来自英语 skyscraper\n\n别称：借译，语义借词"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"Camel case code\", \"translation\": \"驼峰式代码\"}, {\"term\": \"calque\", \"translation\": \"仿译词\"}, {\"term\": \"loanword\", \"translation\": \"借词\"}, {\"term\": \"borrowed\", \"translation\": \"借用\"}, {\"term\": \"literally translated\", \"translation\": \"直译\"}, {\"term\": \"borrowing language\", \"translation\": \"借入语言\"}, {\"term\": \"Reference [5]\", \"translation\": \"参考文献[5]\"}, {\"term\": \"rascacielos\", \"translation\": \"rascacielos（西班牙语，意为摩天大楼）\"}, {\"term\": \"rasca\", \"translation\": \"rasca（刮、擦）\"}, {\"term\": \"cielos\", \"translation\": \"cielos（天空）\"}, {\"term\": \"skyscraper\", \"translation\": \"摩天大楼\"}, {\"term\": \"loan translation\", \"translation\": \"借译\"}, {\"term\": \"semantic loan\", \"translation\": \"语义借词\"}], \"numbers\": [{\"number\": \"5\", \"unit\": \"\"}], \"negation\": [], \"conditions\": [{\"condition\": \"in which only the meaning is borrowed\", \"translation\": \"其中仅意义被借用\"}, {\"condition\": \"with the term being literally translated into the borrowing language\", \"translation\": \"而词语被直译成借入语言\"}], \"modals\": []}",
+  "out": "驼峰式代码：仿译词\n\n定义：一种借词，其中仅意义被借用，而词语被直译成借入语言。\n\n来源：参考文献[5]。\n\n示例：西班牙语 rascacielos（rasca（刮、擦）+ cielos（天空））源自英语 skyscraper（摩天大楼）\n\n替代术语：借译、语义借词"
+ },
+ "p3": {
+  "candidates": [
+   "驼峰式代码：仿造词\n\n定义：一种外来词，仅借用其含义，而该词项被逐字翻译成借入语言。\n\n来源：参考文献[5]。\n\n示例：西班牙语 rascacielos（rasca“刮、擦”+ cielos“天空”）源自英语 skyscraper\n\n替代术语：借译，语义借词",
+   "驼峰式代码：仿造词\n\n定义：一种外来词，仅借用了词义，而词语本身被直译成借用语言。\n\n来源：参考文献[5]。\n\n示例：西班牙语 rascacielos（rasca 意为“刮、擦”，cielos 意为“天空”）源自英语 skyscraper\n\n别称：借译、语义借词",
+   "驼峰式代码：仿造词\n\n定义：一种借词，其中仅借用意义，而术语被逐字翻译成借用语言。\n\n来源：参考文献[5]。\n\n示例：西班牙语 rascacielos（rasca“刮、擦” + cielos“天空”）来自英语 skyscraper\n\n备用术语：借译，语义借词",
+   "驼峰式代码：仿造词\n\n定义：一种借词，其中仅借用意义，而词语被逐字翻译成借入语言。\n\n来源：参考文献[5]。\n\n示例：西班牙语 rascacielos（rasca“刮、擦”+ cielos“天空”）源自英语 skyscraper\n\n替代术语：借译，语义借词"
+  ],
+  "agg_out": "驼峰式代码：仿造词\n\n定义：一种借词，仅借用其含义，而该词项被逐字翻译成借入语言。\n\n来源：参考文献[5]。\n\n示例：西班牙语 rascacielos（rasca“刮、擦”+ cielos“天空”）源自英语 skyscraper\n\n替代术语：借译，语义借词"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "驼峰式代码：仿造词\n\n定义：一种外来词，仅借用其含义，而该词项被逐字翻译成借入语言。\n\n来源：参考文献[5]。\n\n示例：西班牙语 rascacielos（rasca“刮、擦”+ cielos“天空”）源自英语 skyscraper\n\n替代术语：借译，语义借词"
+ },
+ "p5": {
+  "queries": [
+   "calque",
+   "loanword",
+   "literally translated",
+   "loan translation",
+   "semantic loan"
+  ],
+  "hits": {},
+  "out": "驼峰式代码：仿译词\n\n定义：一种借词，其中仅借用意义，而词语被逐字翻译成借入语言。\n\n来源：参考文献[5]。\n\n示例：西班牙语 rascacielos（rasca“刮、擦” + cielos“天空”）源自英语 skyscraper\n\n替代术语：借译、语义借词"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"定义与示例语义完整准确，仅术语译名略有差异，不影响合格。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"关键信息完整，示例补充skyscraper中文释义不构成错误。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"忠实传达定义与示例，术语译法可接受。\"},\n  {\"id\": \"c1\", \"verdict\": \"fail\", \"reason\": \"将loanword误译为“外来词”，与“借词”定义不符，属术语错误。\"},\n  {\"id\": \"c2\", \"verdict\": \"fail\", \"reason\": \"同样将loanword误译为“外来词”，关键术语不准确。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，仅“借用语言”措辞略异，不影响合格。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"定义、示例与术语均忠实传达，表达通顺。\"},\n  {\"id\": \"p4\", \"verdict\": \"fail\", \"reason\": \"将loanword误译为“外来词”，关键术语错误。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，术语译名差异不影响合格。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "定义与示例语义完整准确，仅术语译名略有差异，不影响合格。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "关键信息完整，示例补充skyscraper中文释义不构成错误。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "忠实传达定义与示例，术语译法可接受。"
+   },
+   {
+    "id": "c1",
+    "verdict": "fail",
+    "reason": "将loanword误译为“外来词”，与“借词”定义不符，属术语错误。"
+   },
+   {
+    "id": "c2",
+    "verdict": "fail",
+    "reason": "同样将loanword误译为“外来词”，关键术语不准确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "语义完整准确，仅“借用语言”措辞略异，不影响合格。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "定义、示例与术语均忠实传达，表达通顺。"
+   },
+   {
+    "id": "p4",
+    "verdict": "fail",
+    "reason": "将loanword误译为“外来词”，关键术语错误。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "语义完整准确，术语译名差异不影响合格。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 175,
+   "tokens_out": 75,
+   "latency_ms": 1079,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 684,
+   "tokens_out": 427,
+   "latency_ms": 2967,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 1125,
+   "tokens_out": 386,
+   "latency_ms": 6426,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 540,
+   "tokens_out": 78,
+   "latency_ms": 1201,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 334,
+   "tokens_out": 102,
+   "latency_ms": 2123,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 1074,
+   "tokens_out": 317,
+   "latency_ms": 2048,
+   "retries": 0
+  }
+ }
+}

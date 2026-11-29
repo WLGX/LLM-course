@@ -1,0 +1,150 @@
+{
+ "id": "dev-22",
+ "src": "— ISO Online browsing platform: available at https://www.iso.org/obp",
+ "ref": "— ISO在线浏览平台：https://www.iso.org/obp。",
+ "p1": {
+  "out": "— ISO 在线浏览平台：可从 https://www.iso.org/obp 获取"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"ISO Online browsing platform\", \"translation\": \"ISO在线浏览平台\"}, {\"term\": \"available at\", \"translation\": \"可在以下网址获取\"}], \"numbers\": [], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "— ISO在线浏览平台：可在以下网址获取 https://www.iso.org/obp"
+ },
+ "p3": {
+  "candidates": [
+   "— ISO在线浏览平台：可从 https://www.iso.org/obp 获取",
+   "— ISO 在线浏览平台：可从 https://www.iso.org/obp 获取",
+   "— ISO在线浏览平台：可从 https://www.iso.org/obp 获取",
+   "— ISO在线浏览平台：可从https://www.iso.org/obp获取"
+  ],
+  "agg_out": "— ISO在线浏览平台：可从 https://www.iso.org/obp 获取"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "— ISO在线浏览平台：可从 https://www.iso.org/obp 获取"
+ },
+ "p5": {
+  "queries": [
+   "ISO Online browsing platform",
+   "available at"
+  ],
+  "hits": {},
+  "out": "— ISO 在线浏览平台：可从 https://www.iso.org/obp 获取"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"完整传达平台名称与网址，语义与参考一致。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"网址与平台信息完整，'可在以下网址获取'忠实表达available at。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，与参考译文一致。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"完整传达平台名称与网址，无遗漏。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"语义与网址完整，空格差异不影响合格。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"忠实完整，与参考译文一致。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"仅空格差异，语义与网址完全正确。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"完整准确传达源句信息。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"语义完整，网址正确，空格差异不影响。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "完整传达平台名称与网址，语义与参考一致。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "网址与平台信息完整，'可在以下网址获取'忠实表达available at。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "语义完整准确，与参考译文一致。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "完整传达平台名称与网址，无遗漏。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "语义与网址完整，空格差异不影响合格。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "忠实完整，与参考译文一致。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "仅空格差异，语义与网址完全正确。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "完整准确传达源句信息。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "语义完整，网址正确，空格差异不影响。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 112,
+   "tokens_out": 19,
+   "latency_ms": 788,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 296,
+   "tokens_out": 88,
+   "latency_ms": 2261,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 570,
+   "tokens_out": 90,
+   "latency_ms": 4749,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 237,
+   "tokens_out": 73,
+   "latency_ms": 727,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 208,
+   "tokens_out": 34,
+   "latency_ms": 1659,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 413,
+   "tokens_out": 275,
+   "latency_ms": 1965,
+   "retries": 0
+  }
+ }
+}

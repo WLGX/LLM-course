@@ -1,0 +1,102 @@
+{
+ "id": "reserve-12",
+ "src": "set of concepts structured according to the relations among them",
+ "ref": "按概念之间的关系组织起来的概念集合",
+ "n_cand": 3,
+ "baseline": {
+  "out": "按概念间关系构建的概念集",
+  "delivered": true
+ },
+ "system": {
+  "candidates": [
+   "按概念间关系构建的概念集",
+   "按概念间关系组织起来的概念集合",
+   "按概念间关系构建的概念集"
+  ],
+  "rule_flags": [
+   [],
+   [],
+   []
+  ],
+  "rule_warnings": [
+   [
+    "长度异常"
+   ],
+   [],
+   [
+    "长度异常"
+   ]
+  ],
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "delivered": true,
+  "out": "按概念间关系构建的概念集"
+ },
+ "judge": {
+  "raw": "[{\"id\": \"base\", \"verdict\": \"pass\", \"reason\": \"准确传达“按概念间关系构建的概念集”，语义完整无误。\"}, {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"与base相同，忠实完整表达源句含义。\"}, {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"“组织起来的概念集合”准确对应structured，语义完整。\"}, {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"与base相同，语义正确无遗漏。\"}, {\"id\": \"sys\", \"verdict\": \"pass\", \"reason\": \"与base相同，忠实传达源句全部关键信息。\"}]",
+  "parsed": [
+   {
+    "id": "base",
+    "verdict": "pass",
+    "reason": "准确传达“按概念间关系构建的概念集”，语义完整无误。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "与base相同，忠实完整表达源句含义。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "“组织起来的概念集合”准确对应structured，语义完整。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "与base相同，语义正确无遗漏。"
+   },
+   {
+    "id": "sys",
+    "verdict": "pass",
+    "reason": "与base相同，忠实传达源句全部关键信息。"
+   }
+  ]
+ },
+ "cost": {
+  "baseline": {
+   "calls": 1,
+   "tokens_in": 105,
+   "tokens_out": 7,
+   "latency_ms": 769
+  },
+  "system": {
+   "calls": 4,
+   "tokens_in": 452,
+   "tokens_out": 77,
+   "latency_ms": 3759
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 258,
+   "tokens_out": 154,
+   "latency_ms": 1218
+  }
+ }
+}

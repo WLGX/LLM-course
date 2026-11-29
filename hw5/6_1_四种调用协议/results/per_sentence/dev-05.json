@@ -1,0 +1,155 @@
+{
+ "id": "dev-05",
+ "src": "No: The type of data shown in the screen can differ depending on the sort of data you select in the display.",
+ "ref": "不推荐写法：屏幕中显示的数据类型可能有所不同，具体取决于您在显示界面中选择的数据种类。",
+ "p1": {
+  "out": "否：屏幕上显示的数据类型可能因你在显示中选择的数据种类而异。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"type of data\", \"translation\": \"数据类型\"}, {\"term\": \"screen\", \"translation\": \"屏幕\"}, {\"term\": \"sort of data\", \"translation\": \"数据种类\"}, {\"term\": \"display\", \"translation\": \"显示\"}], \"numbers\": [], \"negation\": [\"No\"], \"conditions\": [{\"condition\": \"depending on the sort of data you select in the display\", \"translation\": \"取决于你在显示中选择的数据种类\"}], \"modals\": [{\"modal\": \"can\", \"translation\": \"可能\"}]}",
+  "out": "否：屏幕上显示的数据类型可能不同，取决于你在显示中选择的数据种类。"
+ },
+ "p3": {
+  "candidates": [
+   "编号：屏幕上显示的数据类型可能因您在显示中选择的数据种类而异。",
+   "否：屏幕上显示的数据类型可能有所不同，具体取决于您在显示中选择的数据种类。",
+   "否：屏幕上显示的数据类型可因你在显示中选择的数据种类不同而有所差异。",
+   "否：屏幕上显示的数据类型可因您在显示中选择的数据种类不同而有所差异。"
+  ],
+  "agg_out": "否：屏幕上显示的数据类型可能因您在显示中选择的数据种类而异。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "fail",
+    "issues": [
+     "“No:”被误译为“编号：”，应为“否：”"
+    ]
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 2,
+  "no_pass": false,
+  "out": "否：屏幕上显示的数据类型可能有所不同，具体取决于您在显示中选择的数据种类。"
+ },
+ "p5": {
+  "queries": [
+   "type of data",
+   "differ",
+   "sort of data",
+   "select",
+   "display"
+  ],
+  "hits": {},
+  "out": "否：屏幕上显示的数据类型可能因在显示中选择的数据种类而异。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"准确传达“No”及“可能因……而异”的语义，无关键约束丢失。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"语义完整，条件关系表达正确。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"语义完整，用“您”与参考一致，无错误。\"},\n  {\"id\": \"c1\", \"verdict\": \"fail\", \"reason\": \"将“No”误译为“编号”，丢失原文否定/标注含义。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"与参考译文语义一致，完整准确。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"“可因……而有所差异”准确表达可能性，语义完整。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"语义完整，情态与条件关系正确。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"与参考译文完全一致，合格。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"省略主语但语义可理解，关键约束完整。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "准确传达“No”及“可能因……而异”的语义，无关键约束丢失。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "语义完整，条件关系表达正确。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "语义完整，用“您”与参考一致，无错误。"
+   },
+   {
+    "id": "c1",
+    "verdict": "fail",
+    "reason": "将“No”误译为“编号”，丢失原文否定/标注含义。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "与参考译文语义一致，完整准确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "“可因……而有所差异”准确表达可能性，语义完整。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "语义完整，情态与条件关系正确。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "与参考译文完全一致，合格。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "省略主语但语义可理解，关键约束完整。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 119,
+   "tokens_out": 15,
+   "latency_ms": 1131,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 376,
+   "tokens_out": 157,
+   "latency_ms": 2288,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 600,
+   "tokens_out": 83,
+   "latency_ms": 5157,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 239,
+   "tokens_out": 95,
+   "latency_ms": 1033,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 222,
+   "tokens_out": 40,
+   "latency_ms": 1897,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 405,
+   "tokens_out": 293,
+   "latency_ms": 1846,
+   "retries": 0
+  }
+ }
+}

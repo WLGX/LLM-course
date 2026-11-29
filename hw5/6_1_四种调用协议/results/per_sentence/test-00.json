@@ -1,0 +1,156 @@
+{
+ "id": "test-00",
+ "src": "The <Lang> element shall be used to encode the explicit descriptive reference to the language associated with an etymon. A @norm attribute can be used to point to a standard representation of the corresponding language or language family in compliance with BCP 47.",
+ "ref": "应使用`<Lang>`元素，编码用于明确指称源词所属语言的描述信息。可以用`@norm`属性指向相应语言或语族的规范表示，该表示符合BCP 47。",
+ "p1": {
+  "out": "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"<Lang> element\", \"translation\": \"<Lang> 元素\"}, {\"term\": \"encode\", \"translation\": \"编码\"}, {\"term\": \"explicit descriptive reference\", \"translation\": \"显式描述性引用\"}, {\"term\": \"language\", \"translation\": \"语言\"}, {\"term\": \"etymon\", \"translation\": \"词源\"}, {\"term\": \"@norm attribute\", \"translation\": \"@norm 属性\"}, {\"term\": \"point to\", \"translation\": \"指向\"}, {\"term\": \"standard representation\", \"translation\": \"标准表示\"}, {\"term\": \"language family\", \"translation\": \"语系\"}, {\"term\": \"in compliance with\", \"translation\": \"符合\"}, {\"term\": \"BCP 47\", \"translation\": \"BCP 47\"}], \"numbers\": [{\"number\": \"47\", \"unit\": \"\"}], \"negation\": [], \"conditions\": [{\"condition\": \"in compliance with BCP 47\", \"translation\": \"符合 BCP 47\"}], \"modals\": [{\"modal\": \"shall\", \"translation\": \"应\"}, {\"modal\": \"can\", \"translation\": \"可\"}]}",
+  "out": "<Lang> 元素应用于编码对与词源相关联语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示。"
+ },
+ "p3": {
+  "candidates": [
+   "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+   "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+   "<Lang> 元素应用于编码与词源相关的语言的明确描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示。",
+   "<Lang> 元素应用于编码与词源相关的语言的明确描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。"
+  ],
+  "agg_out": "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。"
+ },
+ "p5": {
+  "queries": [
+   "shall",
+   "etymon",
+   "language family",
+   "BCP 47",
+   "standard representation"
+  ],
+  "hits": {
+   "shall": "应（标准中的强制性要求；shall not 译“不应”，旧版曾译“不得”）",
+   "shall not": "不应（强制性禁止）"
+  },
+  "out": "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"fail\", \"reason\": \"shall 的强制意味丢失，译成“应用于”而非“应使用”。\"},\n  {\"id\": \"p2\", \"verdict\": \"fail\", \"reason\": \"shall 的强制意味丢失，译成“应用于”而非“应使用”。\"},\n  {\"id\": \"p3\", \"verdict\": \"fail\", \"reason\": \"shall 的强制意味丢失，译成“应用于”而非“应使用”。\"},\n  {\"id\": \"c1\", \"verdict\": \"fail\", \"reason\": \"shall 的强制意味丢失，译成“应用于”而非“应使用”。\"},\n  {\"id\": \"c2\", \"verdict\": \"fail\", \"reason\": \"shall 的强制意味丢失，译成“应用于”而非“应使用”。\"},\n  {\"id\": \"c3\", \"verdict\": \"fail\", \"reason\": \"shall 的强制意味丢失，译成“应用于”而非“应使用”。\"},\n  {\"id\": \"c4\", \"verdict\": \"fail\", \"reason\": \"shall 的强制意味丢失，译成“应用于”而非“应使用”。\"},\n  {\"id\": \"p4\", \"verdict\": \"fail\", \"reason\": \"shall 的强制意味丢失，译成“应用于”而非“应使用”。\"},\n  {\"id\": \"p5\", \"verdict\": \"fail\", \"reason\": \"shall 的强制意味丢失，译成“应用于”而非“应使用”。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "fail",
+    "reason": "shall 的强制意味丢失，译成“应用于”而非“应使用”。"
+   },
+   {
+    "id": "p2",
+    "verdict": "fail",
+    "reason": "shall 的强制意味丢失，译成“应用于”而非“应使用”。"
+   },
+   {
+    "id": "p3",
+    "verdict": "fail",
+    "reason": "shall 的强制意味丢失，译成“应用于”而非“应使用”。"
+   },
+   {
+    "id": "c1",
+    "verdict": "fail",
+    "reason": "shall 的强制意味丢失，译成“应用于”而非“应使用”。"
+   },
+   {
+    "id": "c2",
+    "verdict": "fail",
+    "reason": "shall 的强制意味丢失，译成“应用于”而非“应使用”。"
+   },
+   {
+    "id": "c3",
+    "verdict": "fail",
+    "reason": "shall 的强制意味丢失，译成“应用于”而非“应使用”。"
+   },
+   {
+    "id": "c4",
+    "verdict": "fail",
+    "reason": "shall 的强制意味丢失，译成“应用于”而非“应使用”。"
+   },
+   {
+    "id": "p4",
+    "verdict": "fail",
+    "reason": "shall 的强制意味丢失，译成“应用于”而非“应使用”。"
+   },
+   {
+    "id": "p5",
+    "verdict": "fail",
+    "reason": "shall 的强制意味丢失，译成“应用于”而非“应使用”。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 147,
+   "tokens_out": 40,
+   "latency_ms": 790,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 567,
+   "tokens_out": 326,
+   "latency_ms": 2679,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 825,
+   "tokens_out": 199,
+   "latency_ms": 4622,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 352,
+   "tokens_out": 78,
+   "latency_ms": 863,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 312,
+   "tokens_out": 66,
+   "latency_ms": 2100,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 657,
+   "tokens_out": 335,
+   "latency_ms": 1993,
+   "retries": 0
+  }
+ }
+}

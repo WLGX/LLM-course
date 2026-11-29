@@ -1,0 +1,110 @@
+{
+ "id": "reserve-11",
+ "src": "Camel case code: widening \n\nDefinition: The process of semantic change where over time a term is used to refer to a more general aspect of its original meaning. \n\nExample: The English word camp (n) originally pertained to military specific location with open, level space but has generalized to non-military senses by the 1580's. \n\nAlternate term: broadening, extension, generalization, hypernymic shift",
+ "ref": "驼峰式代码：widening\n\n定义：一种语义变化过程，词语随时间转而用于指称比原义更一般的方面。\n\n示例：英语名词camp原先专指空间开阔、地面平坦的军事地点；到16世纪80年代，其词义已经扩展到非军事用法。\n\n其他术语：扩展、引申、泛化、向上义转变",
+ "n_cand": 3,
+ "baseline": {
+  "out": "驼峰式代码：widening\n\n定义：语义变化的过程，即随着时间的推移，一个术语被用来指代其原始意义中更为宽泛的方面。\n\n示例：英语单词camp（名词）最初指代具有开阔、平坦空间的军事特定地点，但到了16世纪80年代，已泛化至非军事含义。\n\n替代术语：broadening、extension、generalization、hypernymic shift",
+  "delivered": true
+ },
+ "system": {
+  "candidates": [
+   "驼峰式代码：语义扩大\n\n定义：语义变化的过程，即随着时间的推移，一个词语被用来指代其原意中更为宽泛的方面。\n\n示例：英语单词camp（名词）最初指代具有开阔平坦空间的军事特定地点，但到16世纪80年代已泛化至非军事含义。\n\n别称：词义扩大、词义引申、词义泛化、上义词转移",
+   "驼峰式代码：语义扩大\n\n定义：语义变化的过程，即随着时间的推移，一个术语被用来指代其原义的更广泛方面。\n\n示例：英语单词 camp（名词）最初指具有开阔平坦空间的军事特定地点，但到16世纪80年代已泛化至非军事含义。\n\n替代表述：词义扩大、引申、泛化、上义位转移",
+   "驼峰式代码：词义扩大\n\n定义：语义变化的过程，即随着时间的推移，一个词项被用来指代其原义中更为宽泛的方面。\n\n示例：英语单词camp（名词）最初指具有开阔平坦空间的军事特定地点，但到16世纪80年代已泛化出非军事含义。\n\n别称：词义扩大、扩展、泛化、上位词转移"
+  ],
+  "rule_flags": [
+   [
+    "数字缺失:1580"
+   ],
+   [
+    "数字缺失:1580"
+   ],
+   [
+    "数字缺失:1580"
+   ]
+  ],
+  "rule_warnings": [
+   [],
+   [],
+   []
+  ],
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": true,
+  "delivered": false,
+  "out": "驼峰式代码：语义扩大\n\n定义：语义变化的过程，即随着时间的推移，一个词语被用来指代其原意中更为宽泛的方面。\n\n示例：英语单词camp（名词）最初指代具有开阔平坦空间的军事特定地点，但到16世纪80年代已泛化至非军事含义。\n\n别称：词义扩大、词义引申、词义泛化、上义词转移",
+  "reject_reasons": [
+   "关键规则旗标: 数字缺失:1580",
+   "候选1: ",
+   "候选2: ",
+   "候选3: "
+  ]
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"base\", \"verdict\": \"pass\", \"reason\": \"完整传达定义与示例，术语列表保留英文原文，语义准确。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"定义与示例忠实完整，术语译法合理，无关键约束丢失。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"语义与源句一致，示例与术语均完整传达。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"定义、示例及术语翻译准确，无遗漏或错误。\"},\n  {\"id\": \"sys\", \"verdict\": \"pass\", \"reason\": \"内容完整忠实，术语与示例均正确传达。\"}\n]",
+  "parsed": [
+   {
+    "id": "base",
+    "verdict": "pass",
+    "reason": "完整传达定义与示例，术语列表保留英文原文，语义准确。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "定义与示例忠实完整，术语译法合理，无关键约束丢失。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "语义与源句一致，示例与术语均完整传达。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "定义、示例及术语翻译准确，无遗漏或错误。"
+   },
+   {
+    "id": "sys",
+    "verdict": "pass",
+    "reason": "内容完整忠实，术语与示例均正确传达。"
+   }
+  ]
+ },
+ "cost": {
+  "baseline": {
+   "calls": 1,
+   "tokens_in": 180,
+   "tokens_out": 83,
+   "latency_ms": 1020
+  },
+  "system": {
+   "calls": 4,
+   "tokens_in": 976,
+   "tokens_out": 305,
+   "latency_ms": 4580
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 777,
+   "tokens_out": 168,
+   "latency_ms": 1241
+  }
+ }
+}

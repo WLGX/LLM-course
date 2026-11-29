@@ -1,0 +1,153 @@
+{
+ "id": "dev-07",
+ "src": "Such models are defined independently of any specific formats and ensure that an implementer has the necessary conceptual instrument with which to design and compare formats with regard to their degrees of interoperability.",
+ "ref": "这些模型在定义时不依赖任何特定格式，并能确保实施者具备必要的概念工具，使其能够从互操作程度这一角度设计和比较各种格式。",
+ "p1": {
+  "out": "此类模型独立于任何特定格式进行定义，并确保实施者拥有必要的概念工具，以便设计和比较格式的互操作性程度。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"models\", \"translation\": \"模型\"}, {\"term\": \"defined independently\", \"translation\": \"独立定义\"}, {\"term\": \"specific formats\", \"translation\": \"特定格式\"}, {\"term\": \"ensure\", \"translation\": \"确保\"}, {\"term\": \"implementer\", \"translation\": \"实施者\"}, {\"term\": \"necessary conceptual instrument\", \"translation\": \"必要的概念工具\"}, {\"term\": \"design\", \"translation\": \"设计\"}, {\"term\": \"compare\", \"translation\": \"比较\"}, {\"term\": \"formats\", \"translation\": \"格式\"}, {\"term\": \"degrees of interoperability\", \"translation\": \"互操作性程度\"}], \"numbers\": [], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "此类模型独立于任何特定格式进行定义，并确保实施者拥有必要的概念工具，以便针对格式的互操作性程度进行设计和比较。"
+ },
+ "p3": {
+  "candidates": [
+   "此类模型独立于任何特定格式进行定义，并确保实施者拥有必要的概念工具，以便设计和比较各格式的互操作性程度。",
+   "此类模型独立于任何特定格式进行定义，确保实施者拥有必要的概念工具，以便设计和比较各格式的互操作性程度。",
+   "此类模型独立于任何特定格式进行定义，并确保实施者拥有必要的概念工具，用以设计格式并比较其互操作性程度。",
+   "此类模型独立于任何特定格式进行定义，并确保实施者拥有必要的概念工具，以便设计和比较各格式的互操作性程度。"
+  ],
+  "agg_out": "此类模型独立于任何特定格式进行定义，并确保实施者拥有必要的概念工具，以便设计和比较各格式的互操作性程度。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "此类模型独立于任何特定格式进行定义，并确保实施者拥有必要的概念工具，以便设计和比较各格式的互操作性程度。"
+ },
+ "p5": {
+  "queries": [
+   "defined independently",
+   "implementer",
+   "conceptual instrument",
+   "design and compare",
+   "degrees of interoperability"
+  ],
+  "hits": {},
+  "out": "此类模型独立于任何特定格式进行定义，并确保实施者拥有必要的概念工具，以便设计和比较各种格式的互操作性程度。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"忠实传达源句全部关键约束，语义正确，表达通顺。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"忠实传达源句全部关键约束，语义正确，表达通顺。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"忠实传达源句全部关键约束，语义正确，表达通顺。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"忠实传达源句全部关键约束，语义正确，表达通顺。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"省略“并”但语义与约束完整，仍算合格。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"将“设计和比较格式”拆分为“设计格式并比较其互操作性程度”，语义与约束完整，仍算合格。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"忠实传达源句全部关键约束，语义正确，表达通顺。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"忠实传达源句全部关键约束，语义正确，表达通顺。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"忠实传达源句全部关键约束，语义正确，表达通顺。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "忠实传达源句全部关键约束，语义正确，表达通顺。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "忠实传达源句全部关键约束，语义正确，表达通顺。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "忠实传达源句全部关键约束，语义正确，表达通顺。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "忠实传达源句全部关键约束，语义正确，表达通顺。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "省略“并”但语义与约束完整，仍算合格。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "将“设计和比较格式”拆分为“设计格式并比较其互操作性程度”，语义与约束完整，仍算合格。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "忠实传达源句全部关键约束，语义正确，表达通顺。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "忠实传达源句全部关键约束，语义正确，表达通顺。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "忠实传达源句全部关键约束，语义正确，表达通顺。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 130,
+   "tokens_out": 28,
+   "latency_ms": 964,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 441,
+   "tokens_out": 216,
+   "latency_ms": 2117,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 702,
+   "tokens_out": 144,
+   "latency_ms": 4941,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 297,
+   "tokens_out": 78,
+   "latency_ms": 1388,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 244,
+   "tokens_out": 57,
+   "latency_ms": 1665,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 541,
+   "tokens_out": 328,
+   "latency_ms": 2050,
+   "retries": 0
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "id": "dev-09",
+ "src": "The <Def> element allows mixed data enabling the text literal (character content) to be contained within the <Def> element itself. See 6.3.6 for a description of the <DefRep> element, which provides an alternative approach for managing the text literal. Within an LBX <LexicalResource> or <Lexicon> element, the consistent use of <Def> or <DefRep> for character content is a best practice.",
+ "ref": "`<Def>`元素允许混合数据，因此文字内容（字符内容）可以直接包含在`<Def>`元素中。`<DefRep>`元素提供另一种管理文字内容的方法，其说明见6.3.6。在一个LBX的`<LexicalResource>`或`<Lexicon>`元素内部，始终一致地使用`<Def>`或`<DefRep>`承载字符内容，是最佳实践。",
+ "p1": {
+  "out": "<Def> 元素允许混合数据，使文本字面量（字符内容）能够包含在 <Def> 元素自身之内。有关 <DefRep> 元素的描述见 6.3.6，该元素提供了管理文本字面量的另一种方法。在 LBX <LexicalResource> 或 <Lexicon> 元素内，一致地使用 <Def> 或 <DefRep> 来处理字符内容是一种最佳实践。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"<Def> element\", \"translation\": \"<Def>元素\"}, {\"term\": \"mixed data\", \"translation\": \"混合数据\"}, {\"term\": \"text literal\", \"translation\": \"文本字面量\"}, {\"term\": \"character content\", \"translation\": \"字符内容\"}, {\"term\": \"<DefRep> element\", \"translation\": \"<DefRep>元素\"}, {\"term\": \"alternative approach\", \"translation\": \"替代方法\"}, {\"term\": \"managing\", \"translation\": \"管理\"}, {\"term\": \"LBX\", \"translation\": \"LBX\"}, {\"term\": \"<LexicalResource>\", \"translation\": \"<LexicalResource>\"}, {\"term\": \"<Lexicon>\", \"translation\": \"<Lexicon>\"}, {\"term\": \"consistent use\", \"translation\": \"一致使用\"}, {\"term\": \"best practice\", \"translation\": \"最佳实践\"}], \"numbers\": [{\"number\": \"6.3.6\", \"unit\": \"\"}], \"negation\": [], \"conditions\": [{\"condition\": \"Within an LBX <LexicalResource> or <Lexicon> element\", \"translation\": \"在LBX <LexicalResource>或<Lexicon>元素内\"}], \"modals\": [{\"modal\": \"allows\", \"translation\": \"允许\"}, {\"modal\": \"provides\", \"translation\": \"提供\"}]}",
+  "out": "<Def>元素允许混合数据，使文本字面量（字符内容）能够包含在<Def>元素自身之内。关于<DefRep>元素的描述见6.3.6，该元素为管理文本字面量提供了一种替代方法。在LBX <LexicalResource>或<Lexicon>元素内，对字符内容一致使用<Def>或<DefRep>是一种最佳实践。"
+ },
+ "p3": {
+  "candidates": [
+   "<Def> 元素允许混合数据，使文本字面量（字符内容）能够包含在 <Def> 元素自身之内。有关 <DefRep> 元素的描述参见 6.3.6，该元素提供了管理文本字面量的另一种方法。在 LBX 的 <LexicalResource> 或 <Lexicon> 元素内，一致地使用 <Def> 或 <DefRep> 来处理字符内容是一种最佳实践。",
+   "<Def> 元素允许混合数据，使文本字面量（字符内容）能够包含在 <Def> 元素本身之内。关于 <DefRep> 元素的描述见 6.3.6，该元素为管理文本字面量提供了另一种方法。在 LBX <LexicalResource> 或 <Lexicon> 元素内，一致地使用 <Def> 或 <DefRep> 来处理字符内容是一种最佳实践。",
+   "<Def> 元素允许混合数据，使文本字面量（字符内容）可包含在 <Def> 元素本身之中。有关 <DefRep> 元素的描述见 6.3.6，该元素提供了管理文本字面量的另一种方法。在 LBX 的 <LexicalResource> 或 <Lexicon> 元素内，一致地使用 <Def> 或 <DefRep> 来处理字符内容是一种最佳实践。",
+   "<Def> 元素允许混合数据，使文本字面量（字符内容）能够包含在 <Def> 元素自身之内。关于 <DefRep> 元素的描述见 6.3.6，该元素为管理文本字面量提供了另一种方法。在 LBX 的 <LexicalResource> 或 <Lexicon> 元素内，对字符内容一致使用 <Def> 或 <DefRep> 是一种最佳实践。"
+  ],
+  "agg_out": "<Def> 元素允许混合数据，使文本字面量（字符内容）能够包含在 <Def> 元素本身之内。关于 <DefRep> 元素的描述见 6.3.6，该元素为管理文本字面量提供了另一种方法。在 LBX 的 <LexicalResource> 或 <Lexicon> 元素内，一致地使用 <Def> 或 <DefRep> 来处理字符内容是一种最佳实践。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "<Def> 元素允许混合数据，使文本字面量（字符内容）能够包含在 <Def> 元素自身之内。有关 <DefRep> 元素的描述参见 6.3.6，该元素提供了管理文本字面量的另一种方法。在 LBX 的 <LexicalResource> 或 <Lexicon> 元素内，一致地使用 <Def> 或 <DefRep> 来处理字符内容是一种最佳实践。"
+ },
+ "p5": {
+  "queries": [
+   "mixed data",
+   "text literal",
+   "character content",
+   "allows",
+   "best practice"
+  ],
+  "hits": {},
+  "out": "<Def> 元素允许混合数据，使文本字面量（字符内容）能够包含在 <Def> 元素自身之内。关于 <DefRep> 元素的描述参见 6.3.6，该元素提供了管理文本字面量的另一种方法。在 LBX 的 <LexicalResource> 或 <Lexicon> 元素内，一致地使用 <Def> 或 <DefRep> 来处理字符内容是一种最佳实践。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"忠实完整传达源句全部关键信息，术语与约束无误。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，仅个别措辞略简，不影响约束传达。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"忠实完整，术语与情态均正确。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"语义与源句一致，关键约束完整。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"忠实完整，无关键信息遗漏或错误。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"语义准确，'可包含'与'能够包含'等价，约束未丢失。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"语义完整，语序略异但约束与术语均正确。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"忠实完整传达源句全部关键信息。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"语义准确完整，术语与约束无误。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "忠实完整传达源句全部关键信息，术语与约束无误。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "语义完整准确，仅个别措辞略简，不影响约束传达。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "忠实完整，术语与情态均正确。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "语义与源句一致，关键约束完整。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "忠实完整，无关键信息遗漏或错误。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "语义准确，'可包含'与'能够包含'等价，约束未丢失。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "语义完整，语序略异但约束与术语均正确。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "忠实完整传达源句全部关键信息。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "语义准确完整，术语与约束无误。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 187,
+   "tokens_out": 94,
+   "latency_ms": 1191,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 690,
+   "tokens_out": 417,
+   "latency_ms": 2350,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 1251,
+   "tokens_out": 480,
+   "latency_ms": 5313,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 618,
+   "tokens_out": 78,
+   "latency_ms": 869,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 358,
+   "tokens_out": 121,
+   "latency_ms": 2695,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 1239,
+   "tokens_out": 291,
+   "latency_ms": 1921,
+   "retries": 0
+  }
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "id": "test-06",
+ "src": "— GlobalNotationType, a simple type enumerating the set of notations used across all lexicons;",
+ "ref": "— `GlobalNotationType`：枚举所有词库所使用的记法集合的简单类型；",
+ "p1": {
+  "out": "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"GlobalNotationType\", \"translation\": \"全局记法类型\"}, {\"term\": \"simple type\", \"translation\": \"简单类型\"}, {\"term\": \"enumerating\", \"translation\": \"枚举\"}, {\"term\": \"set of notations\", \"translation\": \"记法集合\"}, {\"term\": \"lexicons\", \"translation\": \"词典\"}], \"numbers\": [], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "— 全局记法类型，一种枚举所有词典中所使用记法集合的简单类型；"
+ },
+ "p3": {
+  "candidates": [
+   "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+   "— GlobalNotationType，一种简单类型，枚举了所有词典中使用的记法集合；",
+   "— GlobalNotationType，一种简单类型，枚举了所有词表中使用的记法集合；",
+   "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；"
+  ],
+  "agg_out": "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；"
+ },
+ "p5": {
+  "queries": [
+   "simple type",
+   "enumerating",
+   "notations",
+   "lexicons"
+  ],
+  "hits": {},
+  "out": "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"准确传达源句含义，术语与结构均正确。\"},\n  {\"id\": \"p2\", \"verdict\": \"fail\", \"reason\": \"将类型名 GlobalNotationType 意译为“全局记法类型”，丢失了标识符原文。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"准确传达源句含义，术语与结构均正确。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"准确传达源句含义，术语与结构均正确。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"“词典”与“词库”语义相近，未造成关键约束错误。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"“词表”与“词库”语义相近，未造成关键约束错误。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"准确传达源句含义，术语与结构均正确。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"准确传达源句含义，术语与结构均正确。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"准确传达源句含义，术语与结构均正确。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "准确传达源句含义，术语与结构均正确。"
+   },
+   {
+    "id": "p2",
+    "verdict": "fail",
+    "reason": "将类型名 GlobalNotationType 意译为“全局记法类型”，丢失了标识符原文。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "准确传达源句含义，术语与结构均正确。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "准确传达源句含义，术语与结构均正确。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "“词典”与“词库”语义相近，未造成关键约束错误。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "“词表”与“词库”语义相近，未造成关键约束错误。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "准确传达源句含义，术语与结构均正确。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "准确传达源句含义，术语与结构均正确。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "准确传达源句含义，术语与结构均正确。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 116,
+   "tokens_out": 21,
+   "latency_ms": 954,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 348,
+   "tokens_out": 136,
+   "latency_ms": 1928,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 595,
+   "tokens_out": 103,
+   "latency_ms": 4563,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 246,
+   "tokens_out": 78,
+   "latency_ms": 1204,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 216,
+   "tokens_out": 42,
+   "latency_ms": 1671,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 432,
+   "tokens_out": 311,
+   "latency_ms": 1930,
+   "retries": 0
+  }
+ }
+}

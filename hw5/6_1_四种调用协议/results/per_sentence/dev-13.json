@@ -1,0 +1,160 @@
+{
+ "id": "dev-13",
+ "src": "Camel case code: metonymy \n\nDefinition: Like metaphor, metonymy is another process based in human cognition which is reflected in language and leads to synchronic lexical polysemy. In metonymy, one vehicle entity provides mental access to a target entity within a single domain by highlighting different aspects of part-whole relationships (meronymy). \n\nSource: Adapted from Reference [12]. \n\nExample: Mixtepec-Mixtec \n\nI. nuu 'face (of a person or animal)' > 'the front (of a person or animal)' \n\nII. nuu ‘the front (of a person or animal)’ > ‘in front (of a person or animal)’",
+ "ref": "驼峰式代码：metonymy\n\n定义：与隐喻一样，转喻也是一种基于人类认知、反映在语言中并导致共时词汇多义性的过程。转喻在同一概念域内，通过突出部分—整体关系的不同方面，以一个作为媒介的实体，引导人们在认知上指向目标实体。\n\n来源：改编自参考文献[12]。\n\n示例：Mixtepec-Mixtec语\n\nI. nuu ‘人或动物的脸’ > ‘人或动物的正面’\n\nII. nuu ‘人或动物的正面’ > ‘在人或动物前面’",
+ "p1": {
+  "out": "驼峰式代码：转喻\n\n定义：与隐喻一样，转喻是另一种基于人类认知的过程，它反映在语言中并导致共时词汇多义现象。在转喻中，一个载体实体通过突出部分-整体关系（分体关系）的不同方面，在单一域内为目标实体提供心理通道。\n\n来源：改编自参考文献[12]。\n\n示例：米斯特佩克-米斯特克语\n\nI. nuu“（人或动物的）脸” > “（人或动物的）前部”\n\nII. nuu“（人或动物的）前部” > “在（人或动物的）前面”"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"camel case code\", \"translation\": \"驼峰式代码\"}, {\"term\": \"metonymy\", \"translation\": \"转喻\"}, {\"term\": \"metaphor\", \"translation\": \"隐喻\"}, {\"term\": \"human cognition\", \"translation\": \"人类认知\"}, {\"term\": \"synchronic lexical polysemy\", \"translation\": \"共时词汇多义现象\"}, {\"term\": \"vehicle entity\", \"translation\": \"载体实体\"}, {\"term\": \"target entity\", \"translation\": \"目标实体\"}, {\"term\": \"mental access\", \"translation\": \"心理通达\"}, {\"term\": \"single domain\", \"translation\": \"单一域\"}, {\"term\": \"part-whole relationships\", \"translation\": \"部分-整体关系\"}, {\"term\": \"meronymy\", \"translation\": \"分体关系\"}, {\"term\": \"Mixtepec-Mixtec\", \"translation\": \"米斯特佩克-米斯特克语\"}, {\"term\": \"nuu\", \"translation\": \"nuu（保留原词）\"}, {\"term\": \"face\", \"translation\": \"脸\"}, {\"term\": \"front\", \"translation\": \"前部\"}, {\"term\": \"in front\", \"translation\": \"在前面\"}], \"numbers\": [], \"negation\": [], \"conditions\": [{\"condition\": \"Like metaphor\", \"translation\": \"像隐喻一样\"}, {\"condition\": \"within a single domain\", \"translation\": \"在单一域内\"}, {\"condition\": \"by highlighting different aspects of part-whole relationships (meronymy)\", \"translation\": \"通过突显部分-整体关系（分体关系）的不同方面\"}], \"modals\": []}",
+  "out": "驼峰式代码：转喻\n\n定义：像隐喻一样，转喻是另一种基于人类认知的过程，它反映在语言中并导致共时词汇多义现象。在转喻中，一个载体实体通过在单一域内突显部分-整体关系（分体关系）的不同方面，为目标实体提供心理通达。\n\n来源：改编自参考文献[12]。\n\n示例：米斯特佩克-米斯特克语\n\nI. nuu（保留原词）“脸（人或动物的）” > “前部（人或动物的）”\n\nII. nuu（保留原词）“前部（人或动物的）” > “在前面（人或动物的）”"
+ },
+ "p3": {
+  "candidates": [
+   "驼峰式代码：转喻\n\n定义：与隐喻一样，转喻是另一种基于人类认知的过程，它反映在语言中并导致共时的词汇多义现象。在转喻中，一个载体实体通过突显部分-整体关系（分体关系）的不同方面，在单一域内为目标实体提供心理通道。\n\n来源：改编自参考文献[12]。\n\n示例：米斯特佩克-米斯特克语\n\nI. nuu“（人或动物的）脸” > “（人或动物的）前部”\n\nII. nuu“（人或动物的）前部” > “（人或动物的）前面”",
+   "驼峰式代码：转喻\n\n定义：与隐喻一样，转喻是另一种基于人类认知的过程，它反映在语言中并导致共时词汇多义现象。在转喻中，一个载体实体通过突显部分—整体关系（分体关系）的不同方面，在单一域内为目标实体提供心理通达。\n\n来源：改编自参考文献[12]。\n\n示例：米斯特佩克-米斯特克语\n\nI. nuu“（人或动物的）脸” > “（人或动物的）前部”\n\nII. nuu“（人或动物的）前部” > “在（人或动物的）前面”",
+   "驼峰式代码：转喻\n\n定义：与隐喻一样，转喻是另一种基于人类认知的过程，它反映在语言中，并导致共时词汇多义现象。在转喻中，一个载体实体通过突显部分—整体关系（分体关系）的不同方面，在单一域内为目标实体提供心理通达。\n\n来源：改编自参考文献[12]。\n\n示例：米斯特佩克-米斯特克语\n\nI. nuu“（人或动物的）脸” > “（人或动物的）前部”\n\nII. nuu“（人或动物的）前部” > “（人或动物的）前面”",
+   "驼峰式代码：转喻\n\n定义：与隐喻一样，转喻是另一种基于人类认知的过程，它反映在语言中并导致共时词汇多义现象。在转喻中，一个载体实体通过突显部分—整体关系（分体关系）的不同方面，在单一域内为目标实体提供心理通达。\n\n来源：改编自参考文献[12]。\n\n示例：米斯特佩克-米斯特克语\n\nI. nuu“（人或动物的）脸” > “（人或动物的）前部”\n\nII. nuu“（人或动物的）前部” > “（人或动物的）在前面”"
+  ],
+  "agg_out": "驼峰式代码：转喻\n\n定义：与隐喻一样，转喻是另一种基于人类认知的过程，它反映在语言中并导致共时词汇多义现象。在转喻中，一个载体实体通过突显部分—整体关系（分体关系）的不同方面，在单一域内为目标实体提供心理通达。\n\n来源：改编自参考文献[12]。\n\n示例：米斯特佩克-米斯特克语\n\nI. nuu“（人或动物的）脸” > “（人或动物的）前部”\n\nII. nuu“（人或动物的）前部” > “在（人或动物的）前面”"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "fail",
+    "issues": [
+     "“mental access”译为“心理通道”不够准确，宜为“心理通达/心理可及”",
+     "示例II中“in front (of a person or animal)”译为“（人或动物的）前面”，丢失介词“in”的方位含义，宜为“在（人或动物的）前面”"
+    ]
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "fail",
+    "issues": [
+     "示例II中“in front (of a person or animal)”译为“（人或动物的）前面”，丢失介词“in”的方位含义，宜为“在（人或动物的）前面”"
+    ]
+   },
+   {
+    "id": 4,
+    "verdict": "fail",
+    "issues": [
+     "示例II中“in front (of a person or animal)”译为“（人或动物的）在前面”，中文表达不通顺且括号位置不当，宜为“在（人或动物的）前面”"
+    ]
+   }
+  ],
+  "selected_idx": 2,
+  "no_pass": false,
+  "out": "驼峰式代码：转喻\n\n定义：与隐喻一样，转喻是另一种基于人类认知的过程，它反映在语言中并导致共时词汇多义现象。在转喻中，一个载体实体通过突显部分—整体关系（分体关系）的不同方面，在单一域内为目标实体提供心理通达。\n\n来源：改编自参考文献[12]。\n\n示例：米斯特佩克-米斯特克语\n\nI. nuu“（人或动物的）脸” > “（人或动物的）前部”\n\nII. nuu“（人或动物的）前部” > “在（人或动物的）前面”"
+ },
+ "p5": {
+  "queries": [
+   "metonymy",
+   "cognition",
+   "synchronic lexical polysemy",
+   "meronymy",
+   "vehicle entity"
+  ],
+  "hits": {},
+  "out": "驼峰式代码：转喻\n\n定义：与隐喻一样，转喻是另一种基于人类认知的过程，它反映在语言中并导致共时性词汇多义现象。在转喻中，一个载体实体通过突显部分-整体关系（分体关系）的不同方面，在单一域内为目标实体提供心理通道。\n\n来源：改编自参考文献[12]。\n\n示例：Mixtepec-Mixtec语\n\nI. nuu“（人或动物的）脸” > “（人或动物的）前部”\n\nII. nuu“（人或动物的）前部” > “在（人或动物的）前面”"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，术语与示例均忠实传达，仅个别措辞与参考译文不同但无错误。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"语义与约束完整，示例中“保留原词”为补充说明，不影响原意。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"忠实完整，术语与示例翻译准确，无关键约束丢失。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"语义准确完整，仅“心理通道”与“心理通达”措辞差异，不影响合格。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"与源句语义一致，术语和示例均正确传达。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，标点与措辞微差但无实质错误。\"},\n  {\"id\": \"c4\", \"verdict\": \"fail\", \"reason\": \"示例II将“在……前面”误译为“（人或动物的）在前面”，语义结构错误。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"忠实完整，术语与示例翻译均正确。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"语义准确完整，仅示例专名保留英文，不影响关键约束传达。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "语义完整准确，术语与示例均忠实传达，仅个别措辞与参考译文不同但无错误。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "语义与约束完整，示例中“保留原词”为补充说明，不影响原意。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "忠实完整，术语与示例翻译准确，无关键约束丢失。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "语义准确完整，仅“心理通道”与“心理通达”措辞差异，不影响合格。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "与源句语义一致，术语和示例均正确传达。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "语义完整准确，标点与措辞微差但无实质错误。"
+   },
+   {
+    "id": "c4",
+    "verdict": "fail",
+    "reason": "示例II将“在……前面”误译为“（人或动物的）在前面”，语义结构错误。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "忠实完整，术语与示例翻译均正确。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "语义准确完整，仅示例专名保留英文，不影响关键约束传达。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 235,
+   "tokens_out": 130,
+   "latency_ms": 1467,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 850,
+   "tokens_out": 529,
+   "latency_ms": 3525,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 1635,
+   "tokens_out": 653,
+   "latency_ms": 6717,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 810,
+   "tokens_out": 225,
+   "latency_ms": 1448,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 454,
+   "tokens_out": 160,
+   "latency_ms": 2444,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 1649,
+   "tokens_out": 336,
+   "latency_ms": 2565,
+   "retries": 0
+  }
+ }
+}

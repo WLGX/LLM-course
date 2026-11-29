@@ -1,0 +1,98 @@
+{
+ "id": "reserve-14",
+ "src": "7.5.1 BSG Rule 4.1: Add a modifier or modifying phrase just before the word to be modified.",
+ "ref": "7.5.1 BSG规则4.1：将修饰语或修饰短语放在紧邻被修饰词的前面。",
+ "n_cand": 3,
+ "baseline": {
+  "out": "7.5.1 BSG规则4.1：在被修饰词之前添加修饰语或修饰短语。",
+  "delivered": true
+ },
+ "system": {
+  "candidates": [
+   "7.5.1 BSG规则4.1：在被修饰词之前添加修饰语或修饰短语。",
+   "7.5.1 BSG 规则 4.1：在被修饰词之前添加修饰语或修饰短语。",
+   "7.5.1 BSG 规则 4.1：在被修饰词之前添加修饰语或修饰短语。"
+  ],
+  "rule_flags": [
+   [],
+   [],
+   []
+  ],
+  "rule_warnings": [
+   [],
+   [],
+   []
+  ],
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "delivered": true,
+  "out": "7.5.1 BSG规则4.1：在被修饰词之前添加修饰语或修饰短语。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"base\", \"verdict\": \"pass\", \"reason\": \"准确传达“在被修饰词之前添加修饰语或修饰短语”的含义，关键约束完整。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"与base一致，语义完整无误。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"仅空格差异，语义与约束完全正确。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"仅空格差异，语义与约束完全正确。\"},\n  {\"id\": \"sys\", \"verdict\": \"pass\", \"reason\": \"语义完整，忠实传达源句要求。\"}\n]",
+  "parsed": [
+   {
+    "id": "base",
+    "verdict": "pass",
+    "reason": "准确传达“在被修饰词之前添加修饰语或修饰短语”的含义，关键约束完整。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "与base一致，语义完整无误。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "仅空格差异，语义与约束完全正确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "仅空格差异，语义与约束完全正确。"
+   },
+   {
+    "id": "sys",
+    "verdict": "pass",
+    "reason": "语义完整，忠实传达源句要求。"
+   }
+  ]
+ },
+ "cost": {
+  "baseline": {
+   "calls": 1,
+   "tokens_in": 122,
+   "tokens_out": 23,
+   "latency_ms": 734
+  },
+  "system": {
+   "calls": 4,
+   "tokens_in": 567,
+   "tokens_out": 128,
+   "latency_ms": 3118
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 371,
+   "tokens_out": 157,
+   "latency_ms": 946
+  }
+ }
+}

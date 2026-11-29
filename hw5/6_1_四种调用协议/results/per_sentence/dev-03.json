@@ -1,0 +1,160 @@
+{
+ "id": "dev-03",
+ "src": "The term “shallow conformance with ISO MAF” is used for cases where the underlying data model of an annotation scheme differs from the data model defined by this document and yet its serialization is directly or indirectly valid with respect to the Relax NG schema (RNG, RNC) or the XML Schema (XSD) defined by the TEI ODD that implements the principles defined in this document and thereby illustrates it (see Reference $[24]$ ).",
+ "ref": "如果标注方案的底层数据模型不同于本文件定义的模型，但其序列化仍可直接或间接通过相应模式验证，则称为“浅层符合ISO MAF”。这里的模式是实现并示例说明本文件原则的TEI ODD所定义的RELAX NG模式（RNG、RNC）或XML Schema（XSD），见参考文献[24]。",
+ "p1": {
+  "out": "“与 ISO MAF 浅层一致性”这一术语用于以下情况：注释方案的底层数据模型与本文档所定义的数据模型不同，但其序列化相对于实现本文档所定义原则并因此对其进行说明的 TEI ODD 所定义的 Relax NG 模式（RNG、RNC）或 XML 模式（XSD）直接或间接有效（见参考文献 $[24]$ ）。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"shallow conformance with ISO MAF\", \"translation\": \"与ISO MAF的浅层一致性\"}, {\"term\": \"annotation scheme\", \"translation\": \"标注方案\"}, {\"term\": \"data model\", \"translation\": \"数据模型\"}, {\"term\": \"serialization\", \"translation\": \"序列化\"}, {\"term\": \"Relax NG schema\", \"translation\": \"Relax NG模式\"}, {\"term\": \"RNG\", \"translation\": \"RNG\"}, {\"term\": \"RNC\", \"translation\": \"RNC\"}, {\"term\": \"XML Schema\", \"translation\": \"XML模式\"}, {\"term\": \"XSD\", \"translation\": \"XSD\"}, {\"term\": \"TEI ODD\", \"translation\": \"TEI ODD\"}, {\"term\": \"principles\", \"translation\": \"原则\"}, {\"term\": \"Reference\", \"translation\": \"参考文献\"}], \"numbers\": [{\"number\": \"24\", \"unit\": \"\"}], \"negation\": [], \"conditions\": [{\"condition\": \"where the underlying data model of an annotation scheme differs from the data model defined by this document\", \"translation\": \"当标注方案的底层数据模型不同于本文档定义的数据模型时\"}, {\"condition\": \"yet its serialization is directly or indirectly valid with respect to the Relax NG schema (RNG, RNC) or the XML Schema (XSD) defined by the TEI ODD that implements the principles defined in this document and thereby illustrates it\", \"translation\": \"但其序列化直接或间接地相对于由实现本文档所定义原则并由此说明这些原则的TEI ODD所定义的Relax NG模式（RNG、RNC）或XML模式（XSD）是有效的\"}], \"modals\": []}",
+  "out": "“与ISO MAF的浅层一致性”这一术语用于以下情形：当标注方案的底层数据模型不同于本文档定义的数据模型时，但其序列化直接或间接地相对于由实现本文档所定义原则并由此说明这些原则的TEI ODD所定义的Relax NG模式（RNG、RNC）或XML模式（XSD）是有效的（见参考文献 $[24]$ ）。"
+ },
+ "p3": {
+  "candidates": [
+   "“浅层符合 ISO MAF”一语用于以下情形：注释方案的底层数据模型与本文件所定义的数据模型不同，但其序列化相对于实现本文件所定义原则并由此对其加以说明的 TEI ODD 所定义的 Relax NG 模式（RNG、RNC）或 XML 模式（XSD）直接或间接有效（见参考文献 $[24]$ ）。",
+   "“浅层符合 ISO MAF”一语用于以下情形：注释方案的底层数据模型与本文件所定义的数据模型不同，但其序列化相对于实现本文件所定义原则并由此对其加以说明的 TEI ODD 所定义的 Relax NG 模式（RNG、RNC）或 XML 模式（XSD）直接或间接有效（见参考文献 $[24]$ ）。",
+   "“与 ISO MAF 浅层一致”这一术语用于以下情形：注解方案的底层数据模型与本文件所定义的数据模型不同，但其序列化相对于 Relax NG 模式（RNG、RNC）或 XML Schema（XSD）直接或间接有效，而这些模式或架构由实现本文件所定义原则并由此对其加以说明的 TEI ODD 所定义（见参考文献 $[24]$ ）。",
+   "“浅层符合ISO MAF”这一术语用于以下情形：注释方案的底层数据模型与本文档所定义的数据模型不同，但其序列化相对于由TEI ODD所定义的Relax NG模式（RNG、RNC）或XML模式（XSD）直接或间接有效，该TEI ODD实现了本文档所定义的原则并借此对其加以说明（见参考文献$[24]$）。"
+  ],
+  "agg_out": "“浅层符合 ISO MAF”一语用于以下情形：注释方案的底层数据模型与本文件所定义的数据模型不同，但其序列化相对于实现本文件所定义原则并由此对其加以说明的 TEI ODD 所定义的 Relax NG 模式（RNG、RNC）或 XML 模式（XSD）直接或间接有效（见参考文献 $[24]$ ）。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "fail",
+    "issues": [
+     "术语“shallow conformance with ISO MAF”译为“与 ISO MAF 浅层一致”而非“浅层符合 ISO MAF”，术语一致性不足",
+     "“XML Schema (XSD)”未译为“XML 模式（XSD）”，术语处理不一致",
+     "“annotation scheme”译为“注解方案”而非“注释方案”，术语不一致"
+    ]
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "“浅层符合 ISO MAF”一语用于以下情形：注释方案的底层数据模型与本文件所定义的数据模型不同，但其序列化相对于实现本文件所定义原则并由此对其加以说明的 TEI ODD 所定义的 Relax NG 模式（RNG、RNC）或 XML 模式（XSD）直接或间接有效（见参考文献 $[24]$ ）。"
+ },
+ "p5": {
+  "queries": [
+   "shallow conformance",
+   "ISO MAF",
+   "data model",
+   "serialization",
+   "Relax NG schema"
+  ],
+  "hits": {
+   "shall": "应（标准中的强制性要求；shall not 译“不应”，旧版曾译“不得”）",
+   "conformance": "一致性（与标准的符合程度）"
+  },
+  "out": "“与 ISO MAF 浅层一致性”这一术语用于以下情形：注释方案的底层数据模型与本文件所定义的数据模型不同，但其序列化相对于由 TEI ODD 所定义的 Relax NG 模式（RNG、RNC）或 XML 模式（XSD）直接或间接有效，该 TEI ODD 实现了本文件所定义的原则并由此对其加以说明（见参考文献 $[24]$ ）。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"完整传达源句全部关键约束，术语与模式名称准确，语义无误。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"语义与约束完整正确，虽句式稍冗长但表达可通。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"忠实完整，术语、模式名称与参考文献均准确传达。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"与源句语义一致，关键约束无遗漏。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，无错误。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"虽将模式定义关系后置改写，但语义与全部约束正确传达。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"语义完整，TEI ODD 修饰关系正确，无关键信息丢失。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"忠实完整，术语与约束均准确。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"语义正确，模式定义关系以从句表达但未改变含义。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "完整传达源句全部关键约束，术语与模式名称准确，语义无误。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "语义与约束完整正确，虽句式稍冗长但表达可通。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "忠实完整，术语、模式名称与参考文献均准确传达。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "与源句语义一致，关键约束无遗漏。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "语义完整准确，无错误。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "虽将模式定义关系后置改写，但语义与全部约束正确传达。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "语义完整，TEI ODD 修饰关系正确，无关键信息丢失。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "忠实完整，术语与约束均准确。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "语义正确，模式定义关系以从句表达但未改变含义。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 188,
+   "tokens_out": 83,
+   "latency_ms": 1111,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 772,
+   "tokens_out": 493,
+   "latency_ms": 3499,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 1210,
+   "tokens_out": 414,
+   "latency_ms": 6082,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 573,
+   "tokens_out": 154,
+   "latency_ms": 1603,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 396,
+   "tokens_out": 120,
+   "latency_ms": 2231,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 1132,
+   "tokens_out": 303,
+   "latency_ms": 2111,
+   "retries": 0
+  }
+ }
+}

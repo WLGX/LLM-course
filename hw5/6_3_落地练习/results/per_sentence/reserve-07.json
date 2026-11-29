@@ -1,0 +1,98 @@
+{
+ "id": "reserve-07",
+ "src": "Yes: He hurried to the baggage claim and frustratingly waited for his baggage while the other passengers were already picking up theirs.",
+ "ref": "推荐写法：他匆忙赶到行李提取处，焦躁地等着自己的行李，而其他旅客已经在领取各自的行李了。",
+ "n_cand": 3,
+ "baseline": {
+  "out": "是：他匆忙赶到行李提取处，沮丧地等待着自己的行李，而其他乘客已经在取他们的行李了。",
+  "delivered": true
+ },
+ "system": {
+  "candidates": [
+   "是的：他匆忙赶到行李提取处，沮丧地等着自己的行李，而其他乘客已经在拿他们的行李了。",
+   "是的：他急忙赶到行李提取处，沮丧地等着自己的行李，而其他乘客已经在取行李了。",
+   "是的：他匆匆赶到行李提取处，在其他乘客已经在取行李的时候，他沮丧地等着自己的行李。"
+  ],
+  "rule_flags": [
+   [],
+   [],
+   []
+  ],
+  "rule_warnings": [
+   [],
+   [],
+   []
+  ],
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "delivered": true,
+  "out": "是的：他匆忙赶到行李提取处，沮丧地等着自己的行李，而其他乘客已经在拿他们的行李了。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"base\", \"verdict\": \"pass\", \"reason\": \"“是”对应Yes，frustratingly译为“沮丧地”可接受，其余语义完整准确。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"语义完整，关键信息均准确传达，仅“是的”略生硬但不影响合格。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"“急忙”对应hurried，“取行李”省略“他们的”但语义无损，整体忠实。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"语序调整但语义与对比关系完整保留，无错误。\"},\n  {\"id\": \"sys\", \"verdict\": \"pass\", \"reason\": \"与c1一致，语义完整准确，表达通顺。\"}\n]",
+  "parsed": [
+   {
+    "id": "base",
+    "verdict": "pass",
+    "reason": "“是”对应Yes，frustratingly译为“沮丧地”可接受，其余语义完整准确。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "语义完整，关键信息均准确传达，仅“是的”略生硬但不影响合格。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "“急忙”对应hurried，“取行李”省略“他们的”但语义无损，整体忠实。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "语序调整但语义与对比关系完整保留，无错误。"
+   },
+   {
+    "id": "sys",
+    "verdict": "pass",
+    "reason": "与c1一致，语义完整准确，表达通顺。"
+   }
+  ]
+ },
+ "cost": {
+  "baseline": {
+   "calls": 1,
+   "tokens_in": 120,
+   "tokens_out": 24,
+   "latency_ms": 1198
+  },
+  "system": {
+   "calls": 4,
+   "tokens_in": 556,
+   "tokens_out": 125,
+   "latency_ms": 3379
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 367,
+   "tokens_out": 191,
+   "latency_ms": 1696
+  }
+ }
+}

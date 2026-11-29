@@ -1,0 +1,152 @@
+{
+ "id": "dev-17",
+ "src": "LBX provides the following child element for the description of definition information:",
+ "ref": "LBX提供以下子元素来描述定义信息：",
+ "p1": {
+  "out": "LBX提供以下子元素用于描述定义信息："
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"LBX\", \"translation\": \"LBX\"}, {\"term\": \"child element\", \"translation\": \"子元素\"}, {\"term\": \"description\", \"translation\": \"描述\"}, {\"term\": \"definition information\", \"translation\": \"定义信息\"}], \"numbers\": [], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "LBX 为定义信息的描述提供以下子元素："
+ },
+ "p3": {
+  "candidates": [
+   "LBX 提供以下子元素用于描述定义信息：",
+   "LBX提供以下子元素用于描述定义信息：",
+   "LBX 提供以下子元素用于描述定义信息：",
+   "LBX 提供以下子元素用于描述定义信息："
+  ],
+  "agg_out": "LBX 提供以下子元素用于描述定义信息："
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "LBX 提供以下子元素用于描述定义信息："
+ },
+ "p5": {
+  "queries": [
+   "provides",
+   "child element",
+   "description",
+   "definition information"
+  ],
+  "hits": {},
+  "out": "LBX 为定义信息的描述提供以下子元素："
+ },
+ "judge": {
+  "raw": "[{\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"准确传达源句语义，无关键约束缺失。\"}, {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"语序调整但语义完整忠实。\"}, {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"与参考译文语义一致，表达通顺。\"}, {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"语义完整，无错误。\"}, {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"语义完整，无错误。\"}, {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"语义完整，无错误。\"}, {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"语义完整，无错误。\"}, {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"语义完整，无错误。\"}, {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"语序调整但语义完整忠实。\"}]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "准确传达源句语义，无关键约束缺失。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "语序调整但语义完整忠实。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "与参考译文语义一致，表达通顺。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "语义完整，无错误。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "语义完整，无错误。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "语义完整，无错误。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "语义完整，无错误。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "语义完整，无错误。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "语序调整但语义完整忠实。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 109,
+   "tokens_out": 11,
+   "latency_ms": 851,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 312,
+   "tokens_out": 105,
+   "latency_ms": 1825,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 525,
+   "tokens_out": 59,
+   "latency_ms": 4973,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 204,
+   "tokens_out": 73,
+   "latency_ms": 843,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 202,
+   "tokens_out": 32,
+   "latency_ms": 1540,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 335,
+   "tokens_out": 239,
+   "latency_ms": 1670,
+   "retries": 0
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "id": "reserve-00",
+ "src": "NOTE 1 Algorithmic conformance can involve information loss. This is why documentation is a crucial condition for claiming algorithmic conformance with ISO MAF.",
+ "ref": "注1：算法符合性可能涉及信息损失。因此，提供文档说明是声称在算法上符合ISO MAF的关键条件。",
+ "n_cand": 3,
+ "baseline": {
+  "out": "注1 算法符合性可能涉及信息丢失。这就是为什么文档是声称与ISO MAF算法符合性的关键条件。",
+  "delivered": true
+ },
+ "system": {
+  "candidates": [
+   "注1：算法一致性可能涉及信息损失。这就是为什么文档是声称与ISO MAF算法一致的关键条件。",
+   "注 1 算法符合性可能涉及信息丢失。这就是为什么文档是声称与 ISO MAF 算法符合性的关键条件。",
+   "注 1 算法一致性可能涉及信息丢失。这就是为什么文档是声称符合 ISO MAF 算法一致性的关键条件。"
+  ],
+  "rule_flags": [
+   [],
+   [],
+   []
+  ],
+  "rule_warnings": [
+   [],
+   [],
+   []
+  ],
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "fail",
+    "issues": [
+     "末句“声称符合 ISO MAF 算法一致性”结构歧义/不忠实，原文为“claiming algorithmic conformance with ISO MAF”，应为“声称与ISO MAF算法一致”"
+    ]
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "delivered": true,
+  "out": "注1：算法一致性可能涉及信息损失。这就是为什么文档是声称与ISO MAF算法一致的关键条件。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"base\", \"verdict\": \"pass\", \"reason\": \"准确传达信息损失、文档为关键条件及与ISO MAF算法符合性，语义完整。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"将conformance译为一致性，语义等价，其余关键约束完整。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"与base基本一致，仅空格差异，语义与约束完整。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"一致性译法可接受，符合ISO MAF算法一致性的表述语义正确。\"},\n  {\"id\": \"sys\", \"verdict\": \"pass\", \"reason\": \"与c1相同，语义完整，关键条件与信息损失均传达。\"}\n]",
+  "parsed": [
+   {
+    "id": "base",
+    "verdict": "pass",
+    "reason": "准确传达信息损失、文档为关键条件及与ISO MAF算法符合性，语义完整。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "将conformance译为一致性，语义等价，其余关键约束完整。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "与base基本一致，仅空格差异，语义与约束完整。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "一致性译法可接受，符合ISO MAF算法一致性的表述语义正确。"
+   },
+   {
+    "id": "sys",
+    "verdict": "pass",
+    "reason": "与c1相同，语义完整，关键条件与信息损失均传达。"
+   }
+  ]
+ },
+ "cost": {
+  "baseline": {
+   "calls": 1,
+   "tokens_in": 125,
+   "tokens_out": 26,
+   "latency_ms": 783
+  },
+  "system": {
+   "calls": 4,
+   "tokens_in": 585,
+   "tokens_out": 181,
+   "latency_ms": 3639
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 385,
+   "tokens_out": 182,
+   "latency_ms": 1666
+  }
+ }
+}

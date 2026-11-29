@@ -1,0 +1,55 @@
+{
+ "B": 16500,
+ "grid": [
+  {
+   "n_hi": 3,
+   "n_mid": 1,
+   "total_tok": 15747,
+   "within_budget": true,
+   "deadline_ok": true,
+   "delivered": 17,
+   "delivered_pass": 16,
+   "pass_rate": 0.941
+  },
+  {
+   "n_hi": 3,
+   "n_mid": 2,
+   "total_tok": 15735,
+   "within_budget": true,
+   "deadline_ok": true,
+   "delivered": 15,
+   "delivered_pass": 14,
+   "pass_rate": 0.933
+  },
+  {
+   "n_hi": 4,
+   "n_mid": 1,
+   "total_tok": 15806,
+   "within_budget": true,
+   "deadline_ok": true,
+   "delivered": 14,
+   "delivered_pass": 13,
+   "pass_rate": 0.929
+  },
+  {
+   "n_hi": 4,
+   "n_mid": 2,
+   "total_tok": 15721,
+   "within_budget": true,
+   "deadline_ok": true,
+   "delivered": 12,
+   "delivered_pass": 11,
+   "pass_rate": 0.917
+  }
+ ],
+ "pick": {
+  "n_hi": 3,
+  "n_mid": 1,
+  "total_tok": 15747,
+  "within_budget": true,
+  "deadline_ok": true,
+  "delivered": 17,
+  "delivered_pass": 16,
+  "pass_rate": 0.941
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "id": "reserve-05",
+ "src": "7.6.2 BSG Rule 5.2: Differentiate nouns/verbs appropriately, e.g. between weak verbs and strong verbs, or German-origin words and Latin-origin words (similar to the relation between native Japanese words and Chinese-origin words).",
+ "ref": "7.6.2 BSG规则5.2：恰当区分不同的名词或动词，例如区分弱动词与强动词，或区分德语源词与拉丁语源词（类似于日语固有词与汉语借词之间的关系）。",
+ "n_cand": 3,
+ "baseline": {
+  "out": "7.6.2 BSG规则5.2：恰当区分名词/动词，例如弱动词与强动词之间，或德语源词与拉丁语源词之间（类似于和语与汉语词之间的关系）。",
+  "delivered": true
+ },
+ "system": {
+  "candidates": [
+   "7.6.2 BSG 规则 5.2：应恰当区分名词与动词，例如区分弱变化动词与强变化动词，或区分德语源词与拉丁语源词（类似于日语固有词与汉语源词之间的关系）。",
+   "7.6.2 BSG规则5.2：恰当区分名词/动词，例如区分弱动词与强动词，或区分德语源词与拉丁语源词（类似于日语固有词与汉语源词之间的关系）。",
+   "7.6.2 BSG规则5.2：应恰当区分名词与动词，例如区分弱变化动词与强变化动词，或区分德语源词与拉丁语源词（类似于日语固有词与汉语源词之间的关系）。"
+  ],
+  "rule_flags": [
+   [],
+   [],
+   []
+  ],
+  "rule_warnings": [
+   [],
+   [],
+   []
+  ],
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "fail",
+    "issues": [
+     "漏译情态动词：源句“Differentiate”为规则要求，未译出“应”",
+     "术语不准确：“weak verbs and strong verbs”译为“弱动词与强动词”，未体现“弱变化动词/强变化动词”的语法术语惯例"
+    ]
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "delivered": true,
+  "out": "7.6.2 BSG 规则 5.2：应恰当区分名词与动词，例如区分弱变化动词与强变化动词，或区分德语源词与拉丁语源词（类似于日语固有词与汉语源词之间的关系）。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"base\", \"verdict\": \"fail\", \"reason\": \"将“nouns/verbs”译为“名词/动词”易误解为区分名词与动词，且“弱动词与强动词之间”等表达缺失“区分”谓语，语义不完整。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"完整传达源句全部关键约束，术语与举例准确，表达通顺。\"},\n  {\"id\": \"c2\", \"verdict\": \"fail\", \"reason\": \"“名词/动词”易被理解为区分名词与动词而非名词和动词各自区分，语义有歧义。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"忠实完整传达源句约束，术语准确，表达通顺。\"},\n  {\"id\": \"sys\", \"verdict\": \"pass\", \"reason\": \"忠实完整传达源句约束，术语准确，表达通顺。\"}\n]",
+  "parsed": [
+   {
+    "id": "base",
+    "verdict": "fail",
+    "reason": "将“nouns/verbs”译为“名词/动词”易误解为区分名词与动词，且“弱动词与强动词之间”等表达缺失“区分”谓语，语义不完整。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "完整传达源句全部关键约束，术语与举例准确，表达通顺。"
+   },
+   {
+    "id": "c2",
+    "verdict": "fail",
+    "reason": "“名词/动词”易被理解为区分名词与动词而非名词和动词各自区分，语义有歧义。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "忠实完整传达源句约束，术语准确，表达通顺。"
+   },
+   {
+    "id": "sys",
+    "verdict": "pass",
+    "reason": "忠实完整传达源句约束，术语准确，表达通顺。"
+   }
+  ]
+ },
+ "cost": {
+  "baseline": {
+   "calls": 1,
+   "tokens_in": 150,
+   "tokens_out": 45,
+   "latency_ms": 865
+  },
+  "system": {
+   "calls": 4,
+   "tokens_in": 755,
+   "tokens_out": 262,
+   "latency_ms": 4127
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 547,
+   "tokens_out": 211,
+   "latency_ms": 1315
+  }
+ }
+}

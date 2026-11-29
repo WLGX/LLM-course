@@ -1,0 +1,463 @@
+{
+ "id": "test-00",
+ "src": "The <Lang> element shall be used to encode the explicit descriptive reference to the language associated with an etymon. A @norm attribute can be used to point to a standard representation of the corresponding language or language family in compliance with BCP 47.",
+ "ref": "应使用`<Lang>`元素，编码用于明确指称源词所属语言的描述信息。可以用`@norm`属性指向相应语言或语族的规范表示，该表示符合BCP 47。",
+ "old4": [
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的明确描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示。",
+  "<Lang> 元素应用于编码与词源相关的语言的明确描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。"
+ ],
+ "old4_judge": {
+  "c1": "fail",
+  "c2": "fail",
+  "c3": "fail",
+  "c4": "fail"
+ },
+ "old4_agg_out": "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+ "old4_agg_judge": "fail",
+ "old4_sel": {
+  "idx": 1,
+  "out": "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "judge": "fail",
+  "no_pass": false,
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ]
+ },
+ "pool32": [
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的明确描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示。",
+  "<Lang> 元素应用于编码与词源相关的语言的明确描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码对与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的明确描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应被用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的明确描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的明确描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的明确描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示。",
+  "<Lang> 元素应被用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示。",
+  "<Lang> 元素应被用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的对应语言或语系的标准表示形式。",
+  "<Lang> 元素应被用于编码对与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的明确描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "<Lang> 元素应被用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。"
+ ],
+ "k32_agg_out": "<Lang> 元素应用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+ "k32_verdicts": [
+  {
+   "id": 1,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 2,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 3,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”",
+    "representation 译为“表示”不够完整，宜为“表示形式”"
+   ]
+  },
+  {
+   "id": 4,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 5,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 6,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 7,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 8,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 9,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 10,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 11,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 12,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 13,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 14,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 15,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 16,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 17,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 18,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 19,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 20,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 21,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”",
+    "representation 译为“表示”不够完整，宜为“表示形式”"
+   ]
+  },
+  {
+   "id": 22,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 23,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 24,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 25,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”",
+    "representation 译为“表示”不够完整，宜为“表示形式”"
+   ]
+  },
+  {
+   "id": 26,
+   "verdict": "fail",
+   "issues": [
+    "corresponding 译为“对应”不够准确，宜为“相应”"
+   ]
+  },
+  {
+   "id": 27,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 28,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 29,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 30,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 31,
+   "verdict": "fail",
+   "issues": [
+    "shall 译为“应用于”不符合标准惯例，应为“应”"
+   ]
+  },
+  {
+   "id": 32,
+   "verdict": "pass",
+   "issues": []
+  }
+ ],
+ "k32_sel": {
+  "idx": 14,
+  "out": "<Lang> 元素应被用于编码与词源相关的语言的显式描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。",
+  "no_pass": false
+ },
+ "extra_judge": [
+  {
+   "id": "n1",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n2",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n3",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n4",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n5",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n6",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n7",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n8",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n9",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n10",
+   "verdict": "pass",
+   "reason": "“应被用于”正确体现 shall 的强制意味，其余语义完整准确。"
+  },
+  {
+   "id": "n11",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n12",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n13",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n14",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n15",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n16",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n17",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n18",
+   "verdict": "pass",
+   "reason": "“应被用于”正确体现 shall 的强制意味，其余语义完整准确。"
+  },
+  {
+   "id": "n19",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n20",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n21",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n22",
+   "verdict": "pass",
+   "reason": "“应被用于”正确体现 shall 的强制意味，其余语义完整准确。"
+  },
+  {
+   "id": "n23",
+   "verdict": "pass",
+   "reason": "“应被用于”正确体现 shall 的强制意味，其余语义完整准确。"
+  },
+  {
+   "id": "n24",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n25",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n26",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n27",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”不合格。"
+  },
+  {
+   "id": "n28",
+   "verdict": "pass",
+   "reason": "“应被用于”正确体现 shall 的强制意味，其余语义完整准确。"
+  }
+ ],
+ "out_judge": [
+  {
+   "id": "agg32",
+   "verdict": "fail",
+   "reason": "shall 的强制意味丢失，译成“应用于”而非“应被用于”。"
+  },
+  {
+   "id": "sel32",
+   "verdict": "pass",
+   "reason": "完整传达源句约束，shall 译为“应被用于”，may 译为“可用于”，术语与 BCP 47 均正确。"
+  }
+ ],
+ "trunc_out": "<Lang> 元素应用于编码与词源相关的语言的明确描述性引用。@norm 属性可用于指向符合 BCP 47 的相应语言或语系的标准表示形式。"
+}

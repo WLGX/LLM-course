@@ -1,0 +1,157 @@
+{
+ "id": "dev-04",
+ "src": "— adding a long modifier to a subject or predicative sentence;",
+ "ref": "— 给主语或述谓句加上很长的修饰语；",
+ "p1": {
+  "out": "— 给主语或表语从句添加长修饰语；"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"modifier\", \"translation\": \"修饰语\"}, {\"term\": \"subject\", \"translation\": \"主语\"}, {\"term\": \"predicative sentence\", \"translation\": \"表语从句\"}], \"numbers\": [], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "— 给主语或表语从句添加长修饰语；"
+ },
+ "p3": {
+  "candidates": [
+   "— 给主语或谓语性句子添加长修饰语；",
+   "— 在主语或表语从句中添加长修饰语；",
+   "— 给主语或谓语性句子添加长修饰语；",
+   "— 给主语或表语从句添加长修饰语；"
+  ],
+  "agg_out": "— 给主语或表语从句添加长修饰语；"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "fail",
+    "issues": [
+     "将 predicative sentence 误译为“表语从句”，原文是“谓语性句子”而非从句"
+    ]
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "fail",
+    "issues": [
+     "将 predicative sentence 误译为“表语从句”，原文是“谓语性句子”而非从句"
+    ]
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "— 给主语或谓语性句子添加长修饰语；"
+ },
+ "p5": {
+  "queries": [
+   "modifier",
+   "subject",
+   "predicative sentence"
+  ],
+  "hits": {
+   "subject to": "需符合……的规定/受……约束"
+  },
+  "out": "— 给主语或谓语性句子添加长修饰语；"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"fail\", \"reason\": \"将 predicative sentence 误译为“表语从句”，且添加“从句”改变了原意。\"},\n  {\"id\": \"p2\", \"verdict\": \"fail\", \"reason\": \"将 predicative sentence 误译为“表语从句”，且添加“从句”改变了原意。\"},\n  {\"id\": \"p3\", \"verdict\": \"fail\", \"reason\": \"将 predicative sentence 误译为“表语从句”，且添加“从句”改变了原意。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"“谓语性句子”准确对应 predicative sentence，语义完整。\"},\n  {\"id\": \"c2\", \"verdict\": \"fail\", \"reason\": \"将 predicative sentence 误译为“表语从句”，且添加“从句”改变了原意。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"“谓语性句子”准确对应 predicative sentence，语义完整。\"},\n  {\"id\": \"c4\", \"verdict\": \"fail\", \"reason\": \"将 predicative sentence 误译为“表语从句”，且添加“从句”改变了原意。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"“谓语性句子”准确对应 predicative sentence，语义完整。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"“谓语性句子”准确对应 predicative sentence，语义完整。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "fail",
+    "reason": "将 predicative sentence 误译为“表语从句”，且添加“从句”改变了原意。"
+   },
+   {
+    "id": "p2",
+    "verdict": "fail",
+    "reason": "将 predicative sentence 误译为“表语从句”，且添加“从句”改变了原意。"
+   },
+   {
+    "id": "p3",
+    "verdict": "fail",
+    "reason": "将 predicative sentence 误译为“表语从句”，且添加“从句”改变了原意。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "“谓语性句子”准确对应 predicative sentence，语义完整。"
+   },
+   {
+    "id": "c2",
+    "verdict": "fail",
+    "reason": "将 predicative sentence 误译为“表语从句”，且添加“从句”改变了原意。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "“谓语性句子”准确对应 predicative sentence，语义完整。"
+   },
+   {
+    "id": "c4",
+    "verdict": "fail",
+    "reason": "将 predicative sentence 误译为“表语从句”，且添加“从句”改变了原意。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "“谓语性句子”准确对应 predicative sentence，语义完整。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "“谓语性句子”准确对应 predicative sentence，语义完整。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 108,
+   "tokens_out": 13,
+   "latency_ms": 804,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 298,
+   "tokens_out": 93,
+   "latency_ms": 2151,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 525,
+   "tokens_out": 65,
+   "latency_ms": 4743,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 208,
+   "tokens_out": 117,
+   "latency_ms": 1012,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 211,
+   "tokens_out": 31,
+   "latency_ms": 1537,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 349,
+   "tokens_out": 343,
+   "latency_ms": 1580,
+   "retries": 0
+  }
+ }
+}

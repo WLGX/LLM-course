@@ -1,0 +1,156 @@
+{
+ "id": "test-03",
+ "src": "Depending on design goals, the FormRepresentation class in LBX shall be serialized by means of a general <FormRep> element derived from the FormRepresentation class, or by elements derived from FormRepresentation subclasses that correspond to the lexical environment of the Form subclasses (see Table 12).",
+ "ref": "根据设计目标，在LBX中，应通过派生自FormRepresentation类的通用<FormRep>元素，或通过派生自其子类、且与Form子类所处词汇环境相对应的元素，对FormRepresentation类进行序列化（见表12）。",
+ "p1": {
+  "out": "根据设计目标，LBX中的FormRepresentation类应通过源自FormRepresentation类的通用<FormRep>元素进行序列化，或通过源自与Form子类的词法环境相对应的FormRepresentation子类的元素进行序列化（见表12）。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"design goals\", \"translation\": \"设计目标\"}, {\"term\": \"FormRepresentation class\", \"translation\": \"FormRepresentation 类\"}, {\"term\": \"LBX\", \"translation\": \"LBX\"}, {\"term\": \"serialized\", \"translation\": \"序列化\"}, {\"term\": \"general <FormRep> element\", \"translation\": \"通用 <FormRep> 元素\"}, {\"term\": \"derived from\", \"translation\": \"派生自\"}, {\"term\": \"FormRepresentation subclasses\", \"translation\": \"FormRepresentation 子类\"}, {\"term\": \"correspond to\", \"translation\": \"对应于\"}, {\"term\": \"lexical environment\", \"translation\": \"词法环境\"}, {\"term\": \"Form subclasses\", \"translation\": \"Form 子类\"}, {\"term\": \"Table 12\", \"translation\": \"表 12\"}], \"numbers\": [{\"number\": \"12\", \"unit\": \"\"}], \"negation\": [], \"conditions\": [{\"condition\": \"Depending on design goals\", \"translation\": \"取决于设计目标\"}], \"modals\": [{\"modal\": \"shall\", \"translation\": \"应\"}]}",
+  "out": "取决于设计目标，LBX 中的 FormRepresentation 类应通过派生自 FormRepresentation 类的通用 <FormRep> 元素进行序列化，或通过派生自 FormRepresentation 子类的元素进行序列化，这些子类对应于 Form 子类的词法环境（见表 12）。"
+ },
+ "p3": {
+  "candidates": [
+   "根据设计目标，LBX中的FormRepresentation类应通过源自FormRepresentation类的通用<FormRep>元素进行序列化，或通过源自FormRepresentation子类的元素进行序列化，这些子类对应于Form子类的词法环境（见表12）。",
+   "根据设计目标，LBX 中的 FormRepresentation 类应通过派生自 FormRepresentation 类的通用 <FormRep> 元素进行序列化，或通过派生自 FormRepresentation 子类的元素进行序列化，这些子类对应于 Form 子类的词法环境（见表 12）。",
+   "根据设计目标，LBX中的FormRepresentation类应通过从FormRepresentation类派生的一般<FormRep>元素进行序列化，或通过从FormRepresentation子类派生的、与Form子类的词法环境相对应的元素进行序列化（见表12）。",
+   "根据设计目标，LBX中的FormRepresentation类应通过从FormRepresentation类派生的一般<FormRep>元素进行序列化，或通过从FormRepresentation子类派生的、与Form子类的词法环境相对应的元素进行序列化（见表12）。"
+  ],
+  "agg_out": "根据设计目标，LBX 中的 FormRepresentation 类应通过派生自 FormRepresentation 类的通用 <FormRep> 元素进行序列化，或通过派生自 FormRepresentation 子类的元素进行序列化，这些子类对应于 Form 子类的词法环境（见表 12）。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "根据设计目标，LBX中的FormRepresentation类应通过源自FormRepresentation类的通用<FormRep>元素进行序列化，或通过源自FormRepresentation子类的元素进行序列化，这些子类对应于Form子类的词法环境（见表12）。"
+ },
+ "p5": {
+  "queries": [
+   "shall",
+   "FormRepresentation",
+   "serialized",
+   "derived from",
+   "lexical environment"
+  ],
+  "hits": {
+   "shall": "应（标准中的强制性要求；shall not 译“不应”，旧版曾译“不得”）",
+   "shall not": "不应（强制性禁止）"
+  },
+  "out": "根据设计目标，LBX 中的 FormRepresentation 类应借助从 FormRepresentation 类派生的通用 <FormRep> 元素进行序列化，或借助从 FormRepresentation 子类派生的、与 Form 子类的词法环境相对应的元素进行序列化（见表 12）。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"忠实传达源句全部约束，shall译为“应”，派生关系与词法环境对应关系正确。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"语义完整，shall译为“应”，子类与词法环境的对应关系表达正确。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"与p2一致，语义与约束完整无误。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"语义完整，shall译为“应”，派生与对应关系正确。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"语义与约束完整，情态与术语处理正确。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"shall译为“应”，派生关系与词法环境对应关系均正确。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"与c3一致，语义完整无误。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"语义完整，shall译为“应”，对应关系正确。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"shall译为“应”，派生与词法环境对应关系表达准确完整。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "忠实传达源句全部约束，shall译为“应”，派生关系与词法环境对应关系正确。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "语义完整，shall译为“应”，子类与词法环境的对应关系表达正确。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "与p2一致，语义与约束完整无误。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "语义完整，shall译为“应”，派生与对应关系正确。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "语义与约束完整，情态与术语处理正确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "shall译为“应”，派生关系与词法环境对应关系均正确。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "与c3一致，语义完整无误。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "语义完整，shall译为“应”，对应关系正确。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "shall译为“应”，派生与词法环境对应关系表达准确完整。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 157,
+   "tokens_out": 52,
+   "latency_ms": 829,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 589,
+   "tokens_out": 351,
+   "latency_ms": 2344,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 953,
+   "tokens_out": 295,
+   "latency_ms": 5136,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 440,
+   "tokens_out": 78,
+   "latency_ms": 819,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 332,
+   "tokens_out": 91,
+   "latency_ms": 2369,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 861,
+   "tokens_out": 313,
+   "latency_ms": 2123,
+   "retries": 0
+  }
+ }
+}

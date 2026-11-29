@@ -1,0 +1,158 @@
+{
+ "id": "dev-11",
+ "src": "The term ‘Own Communication Management' has been introduced[6],[7] for describing the communicative activity of a speaker relating to the management, planning, and execution of his/her own speech production. This activity is indispensable in the description of spoken dialogue, and is illustrated by the occurrence of speech-editing acts such as (self-)repairs and restarts.",
+ "ref": "引入了“自我交际管理”一词[6],[7]，用于描述讲话者在自身言语生成过程中所进行的管理、规划和执行有关的交际活动。这种活动在口语对话的描述中不可或缺，其典型表现为言语编辑行为，例如（自我）修正与重新起说。",
+ "p1": {
+  "out": "术语“自身交际管理”已被引入[6],[7]，用于描述说话者对其自身言语产生的管理、规划和执行相关的交际活动。这一活动在口语对话的描述中不可或缺，并通过言语编辑行为的出现得以体现，如（自我）修正和重新开始。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"Own Communication Management\", \"translation\": \"自我交际管理\"}, {\"term\": \"communicative activity\", \"translation\": \"交际活动\"}, {\"term\": \"speaker\", \"translation\": \"说话者\"}, {\"term\": \"management\", \"translation\": \"管理\"}, {\"term\": \"planning\", \"translation\": \"规划\"}, {\"term\": \"execution\", \"translation\": \"执行\"}, {\"term\": \"speech production\", \"translation\": \"言语产出\"}, {\"term\": \"spoken dialogue\", \"translation\": \"口语对话\"}, {\"term\": \"speech-editing acts\", \"translation\": \"言语编辑行为\"}, {\"term\": \"(self-)repairs\", \"translation\": \"（自我）修正\"}, {\"term\": \"restarts\", \"translation\": \"重新开始\"}], \"numbers\": [{\"number\": \"6\", \"unit\": \"\"}, {\"number\": \"7\", \"unit\": \"\"}], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "“自我交际管理”这一术语已被引入[6]、[7]，用于描述说话者与其自身言语产出的管理、规划和执行相关的交际活动。该活动在口语对话的描述中不可或缺，并通过（自我）修正和重新开始等言语编辑行为的出现加以说明。"
+ },
+ "p3": {
+  "candidates": [
+   "“自我交际管理”这一术语已被引入[6],[7]，用于描述说话者对其自身言语产生的管理、规划和执行相关的交际活动。这种活动在描述口语对话中不可或缺，并通过（自我）修正和重新开始等言语编辑行为的出现得以体现。",
+   "术语“自我交际管理”已被引入[6],[7]，用于描述说话者对其自身言语产出的管理、规划与执行相关的交际活动。这一活动在口语对话的描述中不可或缺，并可通过（自我）修正和重新开始等言语编辑行为的出现来加以说明。",
+   "“自身沟通管理”这一术语已被引入[6],[7]，用于描述说话者对其自身言语产生的管理、计划和执行相关的沟通活动。这一活动在口语对话的描述中不可或缺，并可通过（自我）修复和重新开始等言语编辑行为的出现来加以说明。",
+   "“自有交际管理”这一术语已被引入[6],[7]，用于描述说话者对其自身言语产出的管理、计划和执行所进行的交际活动。该活动在口语对话的描述中不可或缺，并可通过（自我）修正和重新开始等言语编辑行为的出现加以说明。"
+  ],
+  "agg_out": "“自我交际管理”这一术语已被引入[6],[7]，用于描述说话者对其自身言语产出的管理、规划与执行相关的交际活动。这一活动在口语对话的描述中不可或缺，并可通过（自我）修正和重新开始等言语编辑行为的出现来加以说明。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "fail",
+    "issues": [
+     "术语‘Own Communication Management’译为‘自身沟通管理’，与‘自我交际管理’不一致，communication宜译‘交际’",
+     "‘repairs’译为‘修复’，与‘修正’术语不一致"
+    ]
+   },
+   {
+    "id": 4,
+    "verdict": "fail",
+    "issues": [
+     "术语‘Own Communication Management’译为‘自有交际管理’，‘Own’译法不准确，应为‘自我’"
+    ]
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "“自我交际管理”这一术语已被引入[6],[7]，用于描述说话者对其自身言语产生的管理、规划和执行相关的交际活动。这种活动在描述口语对话中不可或缺，并通过（自我）修正和重新开始等言语编辑行为的出现得以体现。"
+ },
+ "p5": {
+  "queries": [
+   "Own Communication Management",
+   "speech production",
+   "speech-editing acts",
+   "self-repairs",
+   "restarts"
+  ],
+  "hits": {},
+  "out": "术语“自身交际管理”已被引入[6],[7]，用于描述说话者对其自身言语产出的管理、规划和执行的交际活动。该活动在口语对话的描述中不可或缺，并通过（自我）修正和重新开始等言语编辑行为的出现加以说明。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"关键信息完整，术语与列举均准确，仅“重新开始”略欠术语化但不影响语义。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"忠实完整，术语、引用与举例均正确，表达通顺。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"语义与关键约束完整准确，无错误。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"信息完整，术语与举例准确，表达略欠通顺但语义正确。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"忠实完整，术语、引用与举例均准确。\"},\n  {\"id\": \"c3\", \"verdict\": \"fail\", \"reason\": \"将“Communication Management”译为“沟通管理”、activity译为“沟通活动”，术语不准确。\"},\n  {\"id\": \"c4\", \"verdict\": \"fail\", \"reason\": \"术语“Own Communication Management”误译为“自有交际管理”，关键术语错误。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"语义与关键约束完整准确，表达略欠通顺但可接受。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"信息完整，术语与举例准确，仅个别措辞略简但不影响语义。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "关键信息完整，术语与列举均准确，仅“重新开始”略欠术语化但不影响语义。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "忠实完整，术语、引用与举例均正确，表达通顺。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "语义与关键约束完整准确，无错误。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "信息完整，术语与举例准确，表达略欠通顺但语义正确。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "忠实完整，术语、引用与举例均准确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "fail",
+    "reason": "将“Communication Management”译为“沟通管理”、activity译为“沟通活动”，术语不准确。"
+   },
+   {
+    "id": "c4",
+    "verdict": "fail",
+    "reason": "术语“Own Communication Management”误译为“自有交际管理”，关键术语错误。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "语义与关键约束完整准确，表达略欠通顺但可接受。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "信息完整，术语与举例准确，仅个别措辞略简但不影响语义。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 167,
+   "tokens_out": 55,
+   "latency_ms": 1164,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 566,
+   "tokens_out": 298,
+   "latency_ms": 2993,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 997,
+   "tokens_out": 287,
+   "latency_ms": 6019,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 444,
+   "tokens_out": 146,
+   "latency_ms": 1667,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 318,
+   "tokens_out": 86,
+   "latency_ms": 1791,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 844,
+   "tokens_out": 329,
+   "latency_ms": 2100,
+   "retries": 0
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "id": "dev-18",
+ "src": "— Any number of annotation documents containing nodes, edges and feature structures associated with some or all of the nodes and/or edges in a directed graph. All nodes reference either a base segmentation document (in which case the node has no outgoing edges) or other nodes in the same or other annotation documents via edges. (See 3.3.3).",
+ "ref": "——任意数量的标注文档，内含有向图的节点和边，以及与其中部分或全部节点和／或边关联的特征结构。所有节点要么引用基础切分文档（此时没有出边），要么通过边引用同一文档或其他标注文档中的节点（见3.3.3）。",
+ "p1": {
+  "out": "— 任意数量的注释文档，包含节点、边以及与有向图中部分或全部节点和/或边相关联的特征结构。所有节点要么引用基础分段文档（此时该节点没有出边），要么通过边引用同一或其他注释文档中的其他节点。（见3.3.3）。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"annotation documents\", \"translation\": \"标注文档\"}, {\"term\": \"nodes\", \"translation\": \"节点\"}, {\"term\": \"edges\", \"translation\": \"边\"}, {\"term\": \"feature structures\", \"translation\": \"特征结构\"}, {\"term\": \"directed graph\", \"translation\": \"有向图\"}, {\"term\": \"base segmentation document\", \"translation\": \"基础切分文档\"}, {\"term\": \"outgoing edges\", \"translation\": \"出边\"}], \"numbers\": [{\"number\": \"3.3.3\", \"unit\": \"\"}], \"negation\": [{\"negation\": \"no outgoing edges\", \"translation\": \"没有出边\"}], \"conditions\": [{\"condition\": \"in which case the node has no outgoing edges\", \"translation\": \"在这种情况下，该节点没有出边\"}, {\"condition\": \"associated with some or all of the nodes and/or edges\", \"translation\": \"与部分或全部节点和/或边相关联\"}], \"modals\": [{\"modal\": \"either ... or\", \"translation\": \"要么……要么……\"}]}",
+  "out": "——任意数量的标注文档，其中包含节点、边以及与有向图中部分或全部节点和/或边相关联的特征结构。所有节点要么引用基础切分文档（在这种情况下，该节点没有出边），要么通过边引用同一或其他标注文档中的其他节点。（见 3.3.3）。"
+ },
+ "p3": {
+  "candidates": [
+   "— 任意数量的注释文档，包含节点、边以及与有向图中部分或全部节点和/或边相关联的特征结构。所有节点要么引用基础分段文档（此时该节点没有出边），要么通过边引用同一或其他注释文档中的其他节点。（见3.3.3）。",
+   "— 任意数量的注释文档，包含节点、边以及与有向图中部分或全部节点和/或边相关联的特征结构。所有节点要么引用基础分段文档（此时该节点没有出边），要么通过边引用同一或其他注释文档中的其他节点。（见3.3.3）。",
+   "— 任意数量的注释文档，包含与有向图中的部分或全部节点和/或边相关联的节点、边及特征结构。所有节点要么引用基础分段文档（此时该节点没有出边），要么通过边引用同一或其他注释文档中的其他节点。（见3.3.3）。",
+   "— 任意数量的注释文档，其中包含节点、边以及与有向图中部分或全部节点和/或边相关联的特征结构。所有节点要么引用基础分段文档（此时该节点没有出边），要么通过边引用同一或其他注释文档中的其他节点。（见 3.3.3）。"
+  ],
+  "agg_out": "— 任意数量的注释文档，包含节点、边以及与有向图中部分或全部节点和/或边相关联的特征结构。所有节点要么引用基础分段文档（此时该节点没有出边），要么通过边引用同一或其他注释文档中的其他节点。（见3.3.3）。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "— 任意数量的注释文档，包含节点、边以及与有向图中部分或全部节点和/或边相关联的特征结构。所有节点要么引用基础分段文档（此时该节点没有出边），要么通过边引用同一或其他注释文档中的其他节点。（见3.3.3）。"
+ },
+ "p5": {
+  "queries": [
+   "annotation documents",
+   "nodes",
+   "edges",
+   "feature structures",
+   "directed graph"
+  ],
+  "hits": {},
+  "out": "— 任意数量的注释文档，包含节点、边以及与有向图中部分或全部节点和/或边相关联的特征结构。所有节点通过边引用基础分段文档（此时该节点没有出边）或同一或其他注释文档中的其他节点。（见3.3.3）。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"忠实完整传达源句全部关键约束，术语与逻辑关系正确，仅“注释”与“标注”用词差异不影响语义。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"忠实完整，节点引用逻辑与括号条件均正确传达。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"语义与源句一致，关键约束完整，表达通顺。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"与源句语义一致，节点、边、特征结构及引用关系均正确。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"忠实完整传达源句信息，无关键约束遗漏。\"},\n  {\"id\": \"c3\", \"verdict\": \"fail\", \"reason\": \"将“与部分或全部节点和/或边关联的特征结构”误改为节点、边及特征结构均与节点和/或边关联，改变了修饰关系，语义错误。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，仅增加“其中”使表达更通顺，不影响合格性。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"忠实传达源句全部关键信息与逻辑约束。\"},\n  {\"id\": \"p5\", \"verdict\": \"fail\", \"reason\": \"将“要么引用基础切分文档，要么通过边引用其他节点”的并列选择关系误改为所有节点均通过边引用，逻辑关系错误。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "忠实完整传达源句全部关键约束，术语与逻辑关系正确，仅“注释”与“标注”用词差异不影响语义。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "忠实完整，节点引用逻辑与括号条件均正确传达。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "语义与源句一致，关键约束完整，表达通顺。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "与源句语义一致，节点、边、特征结构及引用关系均正确。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "忠实完整传达源句信息，无关键约束遗漏。"
+   },
+   {
+    "id": "c3",
+    "verdict": "fail",
+    "reason": "将“与部分或全部节点和/或边关联的特征结构”误改为节点、边及特征结构均与节点和/或边关联，改变了修饰关系，语义错误。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "语义完整准确，仅增加“其中”使表达更通顺，不影响合格性。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "忠实传达源句全部关键信息与逻辑约束。"
+   },
+   {
+    "id": "p5",
+    "verdict": "fail",
+    "reason": "将“要么引用基础切分文档，要么通过边引用其他节点”的并列选择关系误改为所有节点均通过边引用，逻辑关系错误。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 165,
+   "tokens_out": 61,
+   "latency_ms": 1201,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 587,
+   "tokens_out": 332,
+   "latency_ms": 3148,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 1006,
+   "tokens_out": 309,
+   "latency_ms": 6440,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 461,
+   "tokens_out": 78,
+   "latency_ms": 993,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 314,
+   "tokens_out": 83,
+   "latency_ms": 1976,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 890,
+   "tokens_out": 370,
+   "latency_ms": 2175,
+   "retries": 0
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "id": "test-02",
+ "src": "The historical phonological process by which phone becomes less constricted.",
+ "ref": "弱化指某个音在历时变化中发音气流受阻程度减小的过程。",
+ "p1": {
+  "out": "音位变得不那么收缩的历史音系过程。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"historical phonological process\", \"translation\": \"历史音系过程\"}, {\"term\": \"phone\", \"translation\": \"音子\"}, {\"term\": \"constricted\", \"translation\": \"收缩的\"}], \"numbers\": [], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "音子变为较少收缩的历史音系过程。"
+ },
+ "p3": {
+  "candidates": [
+   "历史音系学过程中，音素变得不那么收缩。",
+   "音位逐渐变得不那么收缩的历史音系过程。",
+   "音位变得更不收缩的历史音系过程。",
+   "音位变得更不紧缩的历史音系过程。"
+  ],
+  "agg_out": "音位变得不那么收缩的历史音系过程。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "fail",
+    "issues": [
+     "phone 误译为“音素”（应为“音位/语音”），且“历史音系学过程中”结构不忠实，漏译 by which 关系"
+    ]
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 2,
+  "no_pass": false,
+  "out": "音位逐渐变得不那么收缩的历史音系过程。"
+ },
+ "p5": {
+  "queries": [
+   "historical phonological process",
+   "phone",
+   "constricted"
+  ],
+  "hits": {},
+  "out": "历史音系学中，音子（phone）变得约束程度降低的过程。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"传达了“phone变得不那么收缩的历史音系过程”的核心语义，术语略有偏差但无语义错误。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"将phone译为“音子”可接受，整体语义完整，无关键约束丢失。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"语义与源句一致，表达基本通顺。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"语义完整，虽语序略异但未丢失关键信息。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"语义忠实，添加“逐渐”不改变核心含义。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"语义正确，表达略生硬但可接受。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"“紧缩”与“收缩”近义，语义无实质错误。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"语义完整，表达通顺。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"保留了phone原词并传达核心语义，虽“约束程度降低”略偏但可接受。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "传达了“phone变得不那么收缩的历史音系过程”的核心语义，术语略有偏差但无语义错误。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "将phone译为“音子”可接受，整体语义完整，无关键约束丢失。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "语义与源句一致，表达基本通顺。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "语义完整，虽语序略异但未丢失关键信息。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "语义忠实，添加“逐渐”不改变核心含义。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "语义正确，表达略生硬但可接受。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "“紧缩”与“收缩”近义，语义无实质错误。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "语义完整，表达通顺。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "保留了phone原词并传达核心语义，虽“约束程度降低”略偏但可接受。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 107,
+   "tokens_out": 10,
+   "latency_ms": 926,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 297,
+   "tokens_out": 70,
+   "latency_ms": 2389,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 515,
+   "tokens_out": 53,
+   "latency_ms": 4999,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 202,
+   "tokens_out": 113,
+   "latency_ms": 1125,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 198,
+   "tokens_out": 34,
+   "latency_ms": 1885,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 344,
+   "tokens_out": 314,
+   "latency_ms": 1878,
+   "retries": 0
+  }
+ }
+}

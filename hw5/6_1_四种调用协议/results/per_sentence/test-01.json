@@ -1,0 +1,158 @@
+{
+ "id": "test-01",
+ "src": "The 3C rules are applicable to any language, and are used in many writing guidelines for plain languages and controlled languages.",
+ "ref": "3C原则适用于任何语言，并已用于许多简明语言和受控语言写作指南。",
+ "p1": {
+  "out": "3C规则适用于任何语言，并被用于许多简明语言和受控语言的写作指南中。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"3C rules\", \"translation\": \"3C规则\"}, {\"term\": \"applicable\", \"translation\": \"适用\"}, {\"term\": \"writing guidelines\", \"translation\": \"写作指南\"}, {\"term\": \"plain languages\", \"translation\": \"简明语言\"}, {\"term\": \"controlled languages\", \"translation\": \"受控语言\"}], \"numbers\": [{\"number\": \"3\", \"unit\": \"\"}], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "3C规则适用于任何语言，并用于许多简明语言和受控语言的写作指南中。"
+ },
+ "p3": {
+  "candidates": [
+   "3C规则适用于任何语言，并用于许多简明语言和受控语言的写作指南中。",
+   "3C规则适用于任何语言，并被用于许多简明语言和受控语言的写作指南中。",
+   "3C规则适用于任何语言，并用于许多简明语言和受控语言的写作指南中。",
+   "3C规则适用于任何语言，并用于许多简明语言和受控语言的写作指南中。"
+  ],
+  "agg_out": "3C规则适用于任何语言，并被用于许多简明语言和受控语言的写作指南中。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "3C规则适用于任何语言，并用于许多简明语言和受控语言的写作指南中。"
+ },
+ "p5": {
+  "queries": [
+   "applicable",
+   "plain languages",
+   "controlled languages",
+   "shall",
+   "should"
+  ],
+  "hits": {
+   "shall": "应（标准中的强制性要求；shall not 译“不应”，旧版曾译“不得”）",
+   "shall not": "不应（强制性禁止）",
+   "should": "宜（表示推荐；should not 译“不宜”）",
+   "should not": "不宜（不推荐）"
+  },
+  "out": "3C 规则适用于任何语言，并用于许多简明语言和受控语言的写作指南中。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"准确传达“适用于任何语言”和“用于写作指南”的含义，无关键约束丢失。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"语义完整，忠实表达源句两项陈述，表达通顺。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"与源句语义一致，被动结构使用恰当，无错误。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"准确传达源句全部信息，无遗漏或曲解。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"忠实完整，术语与逻辑关系正确。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"语义与源句一致，表达可接受。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"完整传达源句含义，无关键约束缺失。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"准确表达源句两项陈述，无错误。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"语义完整正确，仅数字与文字间空格差异，不影响合格判定。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "准确传达“适用于任何语言”和“用于写作指南”的含义，无关键约束丢失。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "语义完整，忠实表达源句两项陈述，表达通顺。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "与源句语义一致，被动结构使用恰当，无错误。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "准确传达源句全部信息，无遗漏或曲解。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "忠实完整，术语与逻辑关系正确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "语义与源句一致，表达可接受。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "完整传达源句含义，无关键约束缺失。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "准确表达源句两项陈述，无错误。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "语义完整正确，仅数字与文字间空格差异，不影响合格判定。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 120,
+   "tokens_out": 20,
+   "latency_ms": 948,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 365,
+   "tokens_out": 147,
+   "latency_ms": 2135,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 617,
+   "tokens_out": 100,
+   "latency_ms": 4544,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 252,
+   "tokens_out": 54,
+   "latency_ms": 1147,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 285,
+   "tokens_out": 44,
+   "latency_ms": 1592,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 440,
+   "tokens_out": 299,
+   "latency_ms": 1964,
+   "retries": 0
+  }
+ }
+}

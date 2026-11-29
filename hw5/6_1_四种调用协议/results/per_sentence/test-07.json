@@ -1,0 +1,152 @@
+{
+ "id": "test-07",
+ "src": "— the annotation scheme in question follows the data model defined by this document;",
+ "ref": "— 该标注方案遵循本文件定义的数据模型；",
+ "p1": {
+  "out": "——所讨论的注释方案遵循本文档定义的数据模型；"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"annotation scheme\", \"translation\": \"标注方案\"}, {\"term\": \"data model\", \"translation\": \"数据模型\"}, {\"term\": \"defined by\", \"translation\": \"由……定义\"}, {\"term\": \"this document\", \"translation\": \"本文件\"}], \"numbers\": [], \"negation\": [], \"conditions\": [{\"condition\": \"the annotation scheme in question follows the data model defined by this document\", \"translation\": \"所讨论的标注方案遵循本文件定义的数据模型\"}], \"modals\": []}",
+  "out": "——所讨论的标注方案遵循本文件定义的数据模型；"
+ },
+ "p3": {
+  "candidates": [
+   "— 所讨论的注释方案遵循本文件定义的数据模型；",
+   "— 所讨论的注释方案遵循本文件所定义的数据模型；",
+   "— 所讨论的注释方案遵循本文件所定义的数据模型；",
+   "— 所讨论的注解方案遵循本文件所定义的数据模型；"
+  ],
+  "agg_out": "— 所讨论的注释方案遵循本文件所定义的数据模型；"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "— 所讨论的注释方案遵循本文件定义的数据模型；"
+ },
+ "p5": {
+  "queries": [
+   "annotation scheme",
+   "data model",
+   "defined by",
+   "this document"
+  ],
+  "hits": {},
+  "out": "— 所讨论的注释方案遵循本文件所定义的数据模型；"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"“注释方案”与“标注方案”同义，整体忠实传达源句含义。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"术语、语义与源句完全一致。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，仅多“所”字不影响合格。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"忠实完整传达源句，无关键约束缺失。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"语义与源句一致，表达通顺。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"与源句语义完全对应。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"“注解方案”与“标注方案”同义，语义正确。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"术语与语义均忠实于源句。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，无错误。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "“注释方案”与“标注方案”同义，整体忠实传达源句含义。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "术语、语义与源句完全一致。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "语义完整准确，仅多“所”字不影响合格。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "忠实完整传达源句，无关键约束缺失。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "语义与源句一致，表达通顺。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "与源句语义完全对应。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "“注解方案”与“标注方案”同义，语义正确。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "术语与语义均忠实于源句。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "语义完整准确，无错误。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 110,
+   "tokens_out": 13,
+   "latency_ms": 849,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 353,
+   "tokens_out": 115,
+   "latency_ms": 1729,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 542,
+   "tokens_out": 74,
+   "latency_ms": 4531,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 217,
+   "tokens_out": 73,
+   "latency_ms": 948,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 204,
+   "tokens_out": 36,
+   "latency_ms": 1966,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 361,
+   "tokens_out": 282,
+   "latency_ms": 2463,
+   "retries": 0
+  }
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "id": "dev-12",
+ "src": "Yes: He recommends that the Immigration Authority reject her application.",
+ "ref": "推荐写法：他建议移民管理机关拒绝她的申请。",
+ "p1": {
+  "out": "是：他建议移民局拒绝她的申请。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"Immigration Authority\", \"translation\": \"移民局\"}], \"numbers\": [], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "是：他建议移民局拒绝她的申请。"
+ },
+ "p3": {
+  "candidates": [
+   "是：他建议移民局拒绝她的申请。",
+   "是：他建议移民局拒绝她的申请。",
+   "是：他建议移民局拒绝她的申请。",
+   "是：他建议移民局拒绝她的申请。"
+  ],
+  "agg_out": "是：他建议移民局拒绝她的申请。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "是：他建议移民局拒绝她的申请。"
+ },
+ "p5": {
+  "queries": [
+   "recommends",
+   "Immigration Authority",
+   "reject",
+   "application"
+  ],
+  "hits": {},
+  "out": "是：他建议移民局拒绝她的申请。"
+ },
+ "judge": {
+  "raw": "[{\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。\"}, {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。\"}, {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。\"}, {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。\"}, {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。\"}, {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。\"}, {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。\"}, {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。\"}, {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。\"}]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "准确传达建议内容，移民局与移民管理机关语义一致，无关键约束丢失。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 107,
+   "tokens_out": 10,
+   "latency_ms": 705,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 266,
+   "tokens_out": 45,
+   "latency_ms": 1535,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 512,
+   "tokens_out": 50,
+   "latency_ms": 3925,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 199,
+   "tokens_out": 73,
+   "latency_ms": 1084,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 198,
+   "tokens_out": 31,
+   "latency_ms": 1626,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 328,
+   "tokens_out": 343,
+   "latency_ms": 1877,
+   "retries": 0
+  }
+ }
+}

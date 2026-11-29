@@ -1,0 +1,300 @@
+{
+ "subset_ids": [
+  "test-01",
+  "test-08",
+  "test-02",
+  "test-13",
+  "test-18",
+  "test-19"
+ ],
+ "second_judgments": {
+  "test-01": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "忠实传达原句，被动语态“被用于”准确，术语与修饰关系正确。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "语义完整，虽省略“被”但“用于”在此不丢失强制或被动含义，关键约束均保留。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "与p1一致，忠实完整，术语准确。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "语义与源句一致，关键信息无遗漏。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "被动表达准确，术语与修饰关系正确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "忠实传达原句，无关键约束丢失。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "语义完整正确，表达可接受。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "与源句语义一致，术语准确。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "仅数字与文字间多空格，不影响语义，关键约束完整。"
+   }
+  ],
+  "test-08": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "忠实传达条件、should宜采用及驼峰式要求，语义完整。"
+   },
+   {
+    "id": "p2",
+    "verdict": "fail",
+    "reason": "should 被误译为强制性的“应使用”，情态意味错误。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "条件、should宜、驼峰式及属性类型值等关键约束均正确传达。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "与源句语义一致，should 译为“宜”，无关键遗漏。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "语义完整，情态与术语处理正确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "虽语序调整，但条件、should宜及驼峰式作属性类型值等核心语义保留。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "仅省略“的”字，语义与情态约束完全正确。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "忠实完整，should 译为“宜”，术语与条件均正确。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "语义正确，should宜及驼峰式作属性类型值的约束均保留。"
+   }
+  ],
+  "test-02": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "传达了历史音系过程及收缩程度减小的核心语义，术语略有偏差但无关键约束丢失。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "phone译为音子、constricted译为收缩，语义基本忠实，无关键错误。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "完整传达历史音系过程与收缩程度减小的含义。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "语义与源句一致，虽语序略变但关键信息完整。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "准确传达音位收缩程度逐渐减小的历史过程。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "核心语义正确，仅措辞略简。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "紧缩与收缩同义，语义忠实完整。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "完整准确传达源句含义。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "phone译为音子并附原文，约束程度降低对应less constricted，语义正确。"
+   }
+  ],
+  "test-13": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "忠实完整，准确传达比较结构、可选性及使用条件，表达通顺。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "语义与全部关键约束均正确传达，仅措辞稍显直译但无语义错误。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "忠实完整，条件与可选性表达准确，通顺。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "语义完整准确，条件与可选性均正确传达。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "与c1仅“仍然”一词差异，语义与约束完全正确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "忠实完整，指代与条件表达准确。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "被动式条件表达语义正确，未改变原意。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "语义完整准确，所有关键约束均保留。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "忠实完整，指代清晰，条件与可选性表达正确。"
+   }
+  ],
+  "test-18": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "忠实完整传达原意，术语与逻辑关系正确。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "语义完整准确，无关键约束丢失。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "术语标注清晰，语义与原文一致。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "忠实传达原句全部信息，表达通顺。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "语义准确，括注补充不改变原意。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "简洁准确，逻辑关系完整。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "术语与语义均正确对应原文。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "完整忠实，无遗漏或错误。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "语义准确，术语大小写不影响合格性。"
+   }
+  ],
+  "test-19": [
+   {
+    "id": "p1",
+    "verdict": "fail",
+    "reason": "将源文字体系误标为（3.26）且目标文字也标（3.26），源文字体系编号应为（3.26）但目标文字不应带编号，且“图形字符”与“书写字符”术语不一致，转写/音译编号颠倒（3.24应为转写、3.23为音译）。"
+   },
+   {
+    "id": "p2",
+    "verdict": "fail",
+    "reason": "转写（3.24）与音译（3.23）编号颠倒，且“音译”对应transcription、“转写”对应transliteration的术语映射错误。"
+   },
+   {
+    "id": "p3",
+    "verdict": "fail",
+    "reason": "目标文字体系误标为（3.26），源文字体系也标（3.26），编号重复错误。"
+   },
+   {
+    "id": "c1",
+    "verdict": "fail",
+    "reason": "目标文字误标为（3.26），源文字也标（3.26），编号错误。"
+   },
+   {
+    "id": "c2",
+    "verdict": "fail",
+    "reason": "源文字缺少（3.26）编号，且转写（3.24）与音译（3.23）编号颠倒。"
+   },
+   {
+    "id": "c3",
+    "verdict": "fail",
+    "reason": "转写（3.24）与音译（3.23）编号颠倒，术语映射错误。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "忠实完整传达源句关键约束，术语与编号正确，表达通顺。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "与c4相同，忠实完整，术语与编号正确。"
+   },
+   {
+    "id": "p5",
+    "verdict": "fail",
+    "reason": "目标文字误标为（3.26），源文字也标（3.26），编号错误。"
+   }
+  ]
+ },
+ "agreement": {
+  "total": 54,
+  "same": 52,
+  "per_item": {},
+  "rate": 0.963
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "id": "reserve-06",
+ "src": "No: The rest of the existing documents such as brochures, catalogues, training materials, service manuals, owner's manuals and specifications are further important resources.",
+ "ref": "不推荐写法：其余现有文件，例如宣传册、产品目录、培训资料、维修手册、用户手册和规格说明书，也都是重要资源。",
+ "n_cand": 3,
+ "baseline": {
+  "out": "否：诸如宣传册、产品目录、培训资料、服务手册、用户手册和规格书等其他现有文件也是重要的资源。",
+  "delivered": true
+ },
+ "system": {
+  "candidates": [
+   "否：现有文件的其他部分，如宣传册、目录、培训材料、服务手册、用户手册和规范，是进一步的重要资源。",
+   "否：诸如宣传册、目录、培训资料、服务手册、用户手册和规格书等其他现有文件也是重要的资源。",
+   "编号：现有文件中的其余资料，如宣传册、产品目录、培训材料、服务手册、用户手册和规格说明，也是重要的资源。"
+  ],
+  "rule_flags": [
+   [],
+   [],
+   []
+  ],
+  "rule_warnings": [
+   [],
+   [],
+   []
+  ],
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "fail",
+    "issues": [
+     "“The rest of the existing documents”误译为“现有文件的其他部分”，应为“其余现有文件”",
+     "“further important resources”误译为“进一步的重要资源”，语义偏差"
+    ]
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "fail",
+    "issues": [
+     "“No”误译为“编号”",
+     "“The rest of the existing documents”译为“现有文件中的其余资料”，将documents改为“资料”，不够忠实"
+    ]
+   }
+  ],
+  "selected_idx": 2,
+  "no_pass": false,
+  "delivered": true,
+  "out": "否：诸如宣传册、目录、培训资料、服务手册、用户手册和规格书等其他现有文件也是重要的资源。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"base\", \"verdict\": \"pass\", \"reason\": \"准确传达“No”及全部文件类型，语义完整无误。\"},\n  {\"id\": \"c1\", \"verdict\": \"fail\", \"reason\": \"将“No”误译为“否”尚可，但“the rest of the existing documents”误译为“现有文件的其他部分”，且“further important resources”译法生硬但语义偏差较小；主要问题在“其他部分”改变了原意。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"语义完整，文件类型列举准确，仅“目录”略简但可接受。\"},\n  {\"id\": \"c3\", \"verdict\": \"fail\", \"reason\": \"将“No”误译为“编号”，属关键错误。\"},\n  {\"id\": \"sys\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，文件类型列举正确，表达通顺。\"}\n]",
+  "parsed": [
+   {
+    "id": "base",
+    "verdict": "pass",
+    "reason": "准确传达“No”及全部文件类型，语义完整无误。"
+   },
+   {
+    "id": "c1",
+    "verdict": "fail",
+    "reason": "将“No”误译为“否”尚可，但“the rest of the existing documents”误译为“现有文件的其他部分”，且“further important resources”译法生硬但语义偏差较小；主要问题在“其他部分”改变了原意。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "语义完整，文件类型列举准确，仅“目录”略简但可接受。"
+   },
+   {
+    "id": "c3",
+    "verdict": "fail",
+    "reason": "将“No”误译为“编号”，属关键错误。"
+   },
+   {
+    "id": "sys",
+    "verdict": "pass",
+    "reason": "语义完整准确，文件类型列举正确，表达通顺。"
+   }
+  ]
+ },
+ "cost": {
+  "baseline": {
+   "calls": 1,
+   "tokens_in": 127,
+   "tokens_out": 27,
+   "latency_ms": 784
+  },
+  "system": {
+   "calls": 4,
+   "tokens_in": 600,
+   "tokens_out": 221,
+   "latency_ms": 4428
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 400,
+   "tokens_out": 214,
+   "latency_ms": 1530
+  }
+ }
+}

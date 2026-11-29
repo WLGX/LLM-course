@@ -1,0 +1,156 @@
+{
+ "id": "test-05",
+ "src": "Citations of web-accessible digital language resources should be accompanied by a PID that resolves either to a URI for the resource itself or to a metadata record describing the resource. The latter option can be used if the resource itself cannot be made (immediately) available or in case of collections, in which case the metadata record should contain the identifiers for its constituents if available.",
+ "ref": "引用可在线访问的数字语言资源时，宜附上解析为资源本身URI或资源描述元数据记录的PID。当资源本身不能立即提供或所引对象是集合时，可采用后一方式；在组成资源标识符可获得时，元数据记录宜包含这些标识符。",
+ "p1": {
+  "out": "引用可网络访问的数字语言资源时，宜附带一个持久标识符（PID），该PID应能解析至资源本身的URI，或指向描述该资源的元数据记录。若资源本身无法（立即）提供，或涉及集合资源的情况下，可采用后者，此时元数据记录宜包含其组成部分的标识符（如可获得）。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"Citations\", \"suggestion\": \"引用\"}, {\"term\": \"web-accessible digital language resources\", \"suggestion\": \"网络可访问的数字语言资源\"}, {\"term\": \"PID\", \"suggestion\": \"持久标识符\"}, {\"term\": \"resolves\", \"suggestion\": \"解析\"}, {\"term\": \"URI\", \"suggestion\": \"统一资源标识符\"}, {\"term\": \"metadata record\", \"suggestion\": \"元数据记录\"}, {\"term\": \"collections\", \"suggestion\": \"集合\"}, {\"term\": \"identifiers\", \"suggestion\": \"标识符\"}, {\"term\": \"constituents\", \"suggestion\": \"组成部分\"}], \"numbers\": [], \"negation\": [{\"expression\": \"cannot be made (immediately) available\", \"suggestion\": \"无法（立即）提供\"}], \"conditions\": [{\"condition\": \"if the resource itself cannot be made (immediately) available\", \"suggestion\": \"如果资源本身无法（立即）提供\"}, {\"condition\": \"in case of collections\", \"suggestion\": \"如果是集合\"}, {\"condition\": \"if available\", \"suggestion\": \"如果可用\"}], \"modals\": [{\"modal\": \"should\", \"suggestion\": \"应\"}, {\"modal\": \"can\", \"suggestion\": \"可\"}]}",
+  "out": "网络可访问的数字语言资源的引用应附有持久标识符，该持久标识符解析为资源本身的统一资源标识符或描述该资源的元数据记录。如果资源本身无法（立即）提供，或如果是集合，则可使用后一种选项，在此情况下，元数据记录应包含其组成部分的标识符（如果可用）。"
+ },
+ "p3": {
+  "candidates": [
+   "对网络可访问的数字语言资源的引用，宜附上一个持久标识符（PID），该标识符应能解析到资源本身的URI，或解析到描述该资源的元数据记录。若资源本身无法（立即）提供，或在资源为集合的情况下，可采用后一种方式；此时，元数据记录宜包含其各组成部分的标识符（如可得）。",
+   "对网络可访问的数字语言资源的引用，宜附上一个PID，该PID应能解析到资源本身的URI，或解析到描述该资源的元数据记录。如果资源本身无法（立即）提供，或在资源为集合的情况下，可采用后一种方式；此时，元数据记录宜包含其各构成部分的标识符（如果存在）。",
+   "对网络可访问的数字语言资源的引用，宜附有一个PID，该PID应能解析到资源本身的URI，或解析到描述该资源的元数据记录。如果资源本身无法（立即）提供，或在资源为集合的情况下，可采用后一种方式；此时，元数据记录宜包含其各构成部分的标识符（若可获得）。",
+   "引用可网络访问的数字语言资源时，宜附带一个PID，该PID应能解析到资源本身的URI，或解析到描述该资源的元数据记录。若资源本身无法（立即）提供，或涉及集合资源，则可采用后一种方式；在这种情况下，元数据记录宜包含其各组成部分的标识符（如可得）。"
+  ],
+  "agg_out": "对网络可访问的数字语言资源的引用，宜附上一个持久标识符（PID），该标识符应能解析到资源本身的URI，或解析到描述该资源的元数据记录。若资源本身无法（立即）提供，或在资源为集合的情况下，可采用后一种方式；此时，元数据记录宜包含其各组成部分的标识符（如可得）。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "对网络可访问的数字语言资源的引用，宜附上一个持久标识符（PID），该标识符应能解析到资源本身的URI，或解析到描述该资源的元数据记录。若资源本身无法（立即）提供，或在资源为集合的情况下，可采用后一种方式；此时，元数据记录宜包含其各组成部分的标识符（如可得）。"
+ },
+ "p5": {
+  "queries": [
+   "should",
+   "PID",
+   "URI",
+   "metadata record",
+   "identifiers"
+  ],
+  "hits": {
+   "should": "宜（表示推荐；should not 译“不宜”）",
+   "should not": "不宜（不推荐）"
+  },
+  "out": "引用可网络访问的数字语言资源时，宜附带一个PID，该PID应能解析到资源本身的URI，或解析到描述该资源的元数据记录。若资源本身无法（立即）提供，或涉及集合，则可采用后一种方式；此时，元数据记录宜包含其各构成部分的标识符（若可用）。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"完整传达源句约束，should译为“宜”，条件与限定均正确。\"},\n  {\"id\": \"p2\", \"verdict\": \"fail\", \"reason\": \"should误译为“应”，丢失了“宜”的推荐性情态。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"语义完整，should译为“宜”，条件与限定均准确。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"与p3一致，忠实完整，情态正确。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"语义完整，should译为“宜”，限定条件正确。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"语义完整，情态与条件均正确传达。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"忠实完整，should译为“宜”，条件与限定无误。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"语义完整，情态与条件均正确。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"语义完整，should译为“宜”，条件与限定正确。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "完整传达源句约束，should译为“宜”，条件与限定均正确。"
+   },
+   {
+    "id": "p2",
+    "verdict": "fail",
+    "reason": "should误译为“应”，丢失了“宜”的推荐性情态。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "语义完整，should译为“宜”，条件与限定均准确。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "与p3一致，忠实完整，情态正确。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "语义完整，should译为“宜”，限定条件正确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "语义完整，情态与条件均正确传达。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "忠实完整，should译为“宜”，条件与限定无误。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "语义完整，情态与条件均正确。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "语义完整，should译为“宜”，条件与限定正确。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 168,
+   "tokens_out": 70,
+   "latency_ms": 929,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 629,
+   "tokens_out": 376,
+   "latency_ms": 2575,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 1066,
+   "tokens_out": 365,
+   "latency_ms": 5800,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 509,
+   "tokens_out": 78,
+   "latency_ms": 899,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 345,
+   "tokens_out": 92,
+   "latency_ms": 1748,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 999,
+   "tokens_out": 300,
+   "latency_ms": 1980,
+   "retries": 0
+  }
+ }
+}

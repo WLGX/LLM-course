@@ -1,0 +1,62 @@
+{
+ "n": 16,
+ "checks": {
+  "R1_明确产物": "PASS",
+  "R2_拦截基线失败": {
+   "result": "PASS",
+   "baseline_fail": 1,
+   "intercepted": 1
+  },
+  "R3_交付无关键旗标": "PASS",
+  "R3b_交付带警示信号": "3 条（仅记录，不拦截）",
+  "R4_拒交付有清单": "PASS",
+  "R5_资源账本": "PASS(可复算)",
+  "R6_独立验收集": "PASS(reserve 16, 开发未触碰)"
+ },
+ "key_trajectories": [
+  {
+   "id": "reserve-05",
+   "type": "修正: 基线不合格→系统交付合格",
+   "baseline": "7.6.2 BSG规则5.2：恰当区分名词/动词，例如弱动词与强动词之间，或德语源词与拉丁语源词之间（类似于和语与汉语词之间的关系）。",
+   "system_out": "7.6.2 BSG 规则 5.2：应恰当区分名词与动词，例如区分弱变化动词与强变化动词，或区分德语源词与拉丁语源词（类似于日语固有词与汉语源词之间的关系）。"
+  },
+  {
+   "id": "reserve-11",
+   "type": "拒交付(失败出口)",
+   "reasons": [
+    "关键规则旗标: 数字缺失:1580",
+    "候选1: ",
+    "候选2: ",
+    "候选3: "
+   ]
+  }
+ ],
+ "ledger": {
+  "baseline": {
+   "calls": 16,
+   "tokens_in": 2122,
+   "tokens_out": 533,
+   "latency_ms": 14629
+  },
+  "system": {
+   "calls": 64,
+   "tokens_in": 10231,
+   "tokens_out": 2916,
+   "latency_ms": 62526
+  },
+  "judge": {
+   "calls": 16,
+   "tokens_in": 7036,
+   "tokens_out": 2953,
+   "latency_ms": 21932
+  }
+ },
+ "reject_count": 1,
+ "quality": {
+  "baseline_pass_rate": 0.938,
+  "delivered": 15,
+  "delivered_pass_rate": 1.0,
+  "false_accept": 0,
+  "reject": 1
+ }
+}

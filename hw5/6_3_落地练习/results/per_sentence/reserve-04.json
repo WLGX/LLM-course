@@ -1,0 +1,100 @@
+{
+ "id": "reserve-04",
+ "src": "Figure 25 — Sequence of tokens corresponding to a single word-form (a date) without a dictionary representation",
+ "ref": "图25——与单个词形（日期）对应的词元序列，该词形在辞典中没有对应表示",
+ "n_cand": 3,
+ "baseline": {
+  "out": "图 25 — 对应于无词典表示形式的单个词形（日期）的标记序列",
+  "delivered": true
+ },
+ "system": {
+  "candidates": [
+   "图25 — 对应于无词典表示的单个词形（日期）的标记序列",
+   "图25 — 对应于无字典表示的单一词形（日期）的标记序列",
+   "图25——对应于单个词形（一个日期）且无词典表示的标记序列"
+  ],
+  "rule_flags": [
+   [],
+   [],
+   []
+  ],
+  "rule_warnings": [
+   [],
+   [],
+   []
+  ],
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "fail",
+    "issues": [
+     "将“without a dictionary representation”译为“且无词典表示”，改变了修饰关系，原文修饰word-form，译文易被理解为修饰标记序列"
+    ]
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "delivered": true,
+  "out": "图25 — 对应于无词典表示的单个词形（日期）的标记序列"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"base\", \"verdict\": \"pass\", \"reason\": \"准确传达“无词典表示”与“单个词形（日期）的标记序列”，语义完整。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"与参考译文语义一致，关键约束完整。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"“字典”与“词典”同义，其余信息完整准确。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"语序调整但“无词典表示”修饰关系明确，语义无缺失。\"},\n  {\"id\": \"sys\", \"verdict\": \"pass\", \"reason\": \"与c1一致，忠实完整传达源句信息。\"}\n]",
+  "parsed": [
+   {
+    "id": "base",
+    "verdict": "pass",
+    "reason": "准确传达“无词典表示”与“单个词形（日期）的标记序列”，语义完整。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "与参考译文语义一致，关键约束完整。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "“字典”与“词典”同义，其余信息完整准确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "语序调整但“无词典表示”修饰关系明确，语义无缺失。"
+   },
+   {
+    "id": "sys",
+    "verdict": "pass",
+    "reason": "与c1一致，忠实完整传达源句信息。"
+   }
+  ]
+ },
+ "cost": {
+  "baseline": {
+   "calls": 1,
+   "tokens_in": 116,
+   "tokens_out": 19,
+   "latency_ms": 762
+  },
+  "system": {
+   "calls": 4,
+   "tokens_in": 525,
+   "tokens_out": 137,
+   "latency_ms": 3716
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 336,
+   "tokens_out": 176,
+   "latency_ms": 1388
+  }
+ }
+}

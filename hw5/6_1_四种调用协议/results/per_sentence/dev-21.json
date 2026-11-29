@@ -1,0 +1,159 @@
+{
+ "id": "dev-21",
+ "src": "Note: It should be noted that while there is theoretical overlap between the ideas, the term “blending” with regards to this particular word formation process should not be attributed to the conceptual blending theory developed in References $[8]$ and $[9]$ .",
+ "ref": "注：应注意，尽管相关概念在理论上有所重叠，此处用于这一特定构词过程的“混成”一词不宜归于参考文献[8]和[9]所提出的概念整合理论。",
+ "p1": {
+  "out": "注：宜注意，尽管这些概念之间存在理论上的重叠，但关于这一特定构词过程的“混成”一词不应归因于参考文献$[8]$和$[9]$中提出的概念整合理论。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"blending\", \"translation\": \"混成\"}, {\"term\": \"word formation process\", \"translation\": \"构词过程\"}, {\"term\": \"conceptual blending theory\", \"translation\": \"概念整合理论\"}, {\"term\": \"theoretical overlap\", \"translation\": \"理论重叠\"}, {\"term\": \"References\", \"translation\": \"参考文献\"}], \"numbers\": [{\"number\": \"8\", \"unit\": \"\"}, {\"number\": \"9\", \"unit\": \"\"}], \"negation\": [{\"negation\": \"should not be attributed\", \"translation\": \"不应归因于\"}], \"conditions\": [{\"condition\": \"while there is theoretical overlap between the ideas\", \"translation\": \"尽管这些概念之间存在理论重叠\"}], \"modals\": [{\"modal\": \"should\", \"translation\": \"应\"}, {\"modal\": \"should not\", \"translation\": \"不应\"}]}",
+  "out": "注：应注意，尽管这些概念之间存在理论重叠，但关于这一特定构词过程的“混成”一词不应归因于参考文献$[8]$和$[9]$中发展出的概念整合理论。"
+ },
+ "p3": {
+  "candidates": [
+   "注：宜注意，尽管这些概念之间存在理论上的重叠，但就这一特定构词过程而言，“混成”一词不应归因于参考文献$[8]$和$[9]$中提出的概念整合理论。",
+   "注：宜注意，尽管这些概念之间存在理论上的重叠，但就这一特定构词过程而言，“blending”一词不宜归因于参考文献$[8]$和$[9]$中所发展的概念整合理论。",
+   "注：宜注意，尽管这些概念之间存在理论上的重叠，但就这一特定构词过程而言，“混成”一词不应归因于参考文献$[8]$和$[9]$中提出的概念整合理论。",
+   "注：宜注意，尽管这些概念之间存在理论上的重叠，但就这一特定构词过程而言，“混成”一词不应归因于参考文献$[8]$和$[9]$中发展的概念整合理论。"
+  ],
+  "agg_out": "注：宜注意，尽管这些概念之间存在理论上的重叠，但就这一特定构词过程而言，“混成”一词不应归因于参考文献$[8]$和$[9]$中提出的概念整合理论。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "fail",
+    "issues": [
+     "术语“blending”未译为中文“混成”，保留英文原文，不符合术语翻译要求",
+     "“should not”译为“不宜”弱化了否定强度，宜译为“不应”"
+    ]
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "注：宜注意，尽管这些概念之间存在理论上的重叠，但就这一特定构词过程而言，“混成”一词不应归因于参考文献$[8]$和$[9]$中提出的概念整合理论。"
+ },
+ "p5": {
+  "queries": [
+   "should",
+   "should not",
+   "blending",
+   "conceptual blending",
+   "word formation"
+  ],
+  "hits": {
+   "should": "宜（表示推荐；should not 译“不宜”）",
+   "should not": "不宜（不推荐）"
+  },
+  "out": "注：宜注意，尽管这些概念之间存在理论上的重叠，但关于这一特定构词过程的“blending”一词不宜归因于参考文献$[8]$和$[9]$中提出的概念整合理论。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"should 译为“宜”，否定“不应归因于”准确，语义完整。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"should 译为“应”，否定准确，语义完整。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"should 译为“宜”，否定准确，语义完整。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"should 译为“宜”，否定准确，语义完整。\"},\n  {\"id\": \"c2\", \"verdict\": \"fail\", \"reason\": \"术语“blending”未译为“混成”，且“不宜”弱化了 should not 的否定强制意味。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"should 译为“宜”，否定准确，语义完整。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"should 译为“宜”，否定准确，语义完整。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"should 译为“宜”，否定准确，语义完整。\"},\n  {\"id\": \"p5\", \"verdict\": \"fail\", \"reason\": \"术语“blending”未译为“混成”，且“不宜”弱化了 should not 的否定强制意味。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "should 译为“宜”，否定“不应归因于”准确，语义完整。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "should 译为“应”，否定准确，语义完整。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "should 译为“宜”，否定准确，语义完整。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "should 译为“宜”，否定准确，语义完整。"
+   },
+   {
+    "id": "c2",
+    "verdict": "fail",
+    "reason": "术语“blending”未译为“混成”，且“不宜”弱化了 should not 的否定强制意味。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "should 译为“宜”，否定准确，语义完整。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "should 译为“宜”，否定准确，语义完整。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "should 译为“宜”，否定准确，语义完整。"
+   },
+   {
+    "id": "p5",
+    "verdict": "fail",
+    "reason": "术语“blending”未译为“混成”，且“不宜”弱化了 should not 的否定强制意味。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 147,
+   "tokens_out": 45,
+   "latency_ms": 1020,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 507,
+   "tokens_out": 267,
+   "latency_ms": 2260,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 856,
+   "tokens_out": 230,
+   "latency_ms": 4898,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 383,
+   "tokens_out": 119,
+   "latency_ms": 1473,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 303,
+   "tokens_out": 70,
+   "latency_ms": 1667,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 716,
+   "tokens_out": 322,
+   "latency_ms": 1986,
+   "retries": 0
+  }
+ }
+}

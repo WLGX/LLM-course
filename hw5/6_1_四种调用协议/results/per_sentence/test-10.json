@@ -1,0 +1,153 @@
+{
+ "id": "test-10",
+ "src": "The option to add parameters to the URI in a query in order to transfer extra information to the remote web server.",
+ "ref": "可在URI的查询部分添加参数，以便向远程Web服务器传输额外信息。",
+ "p1": {
+  "out": "用于在查询中向 URI 添加参数以便将额外信息传输到远程 Web 服务器的选项。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"option\", \"translation\": \"选项\"}, {\"term\": \"parameters\", \"translation\": \"参数\"}, {\"term\": \"URI\", \"translation\": \"URI\"}, {\"term\": \"query\", \"translation\": \"查询\"}, {\"term\": \"transfer\", \"translation\": \"传输\"}, {\"term\": \"extra information\", \"translation\": \"额外信息\"}, {\"term\": \"remote web server\", \"translation\": \"远程Web服务器\"}], \"numbers\": [], \"negation\": [], \"conditions\": [\"in order to transfer extra information to the remote web server\"], \"modals\": []}",
+  "out": "用于在查询中向URI添加参数以将额外信息传输到远程Web服务器的选项。"
+ },
+ "p3": {
+  "candidates": [
+   "将参数添加到查询中的URI以向远程Web服务器传输额外信息的选项。",
+   "在查询中向URI添加参数以便将额外信息传输到远程Web服务器的选项。",
+   "在查询中向URI添加参数以便向远程web服务器传输额外信息的选项。",
+   "在查询中向URI添加参数以便向远程Web服务器传输额外信息的选项。"
+  ],
+  "agg_out": "在查询中向URI添加参数以便向远程Web服务器传输额外信息的选项。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "将参数添加到查询中的URI以向远程Web服务器传输额外信息的选项。"
+ },
+ "p5": {
+  "queries": [
+   "option",
+   "parameters",
+   "URI",
+   "query",
+   "remote web server"
+  ],
+  "hits": {},
+  "out": "将参数添加到查询中的 URI 以便向远程 Web 服务器传输额外信息的选项。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"准确传达在URI查询中添加参数以传输额外信息的含义，无关键约束遗漏。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"与p1语义一致，术语和结构完整，无错误。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"完整表达源句含义，添加参数的目的和对象均正确。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"语义正确，虽“查询中的URI”语序略异但不影响理解，关键信息完整。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"忠实完整，术语和目的关系表达正确。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"仅web大小写差异，不影响语义，关键约束完整。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，无遗漏或错误。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"与c1相同，语义正确，关键信息完整。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"语义准确完整，仅空格排版差异，不影响合格判定。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "准确传达在URI查询中添加参数以传输额外信息的含义，无关键约束遗漏。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "与p1语义一致，术语和结构完整，无错误。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "完整表达源句含义，添加参数的目的和对象均正确。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "语义正确，虽“查询中的URI”语序略异但不影响理解，关键信息完整。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "忠实完整，术语和目的关系表达正确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "仅web大小写差异，不影响语义，关键约束完整。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "语义完整准确，无遗漏或错误。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "与c1相同，语义正确，关键信息完整。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "语义准确完整，仅空格排版差异，不影响合格判定。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 118,
+   "tokens_out": 21,
+   "latency_ms": 972,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 381,
+   "tokens_out": 170,
+   "latency_ms": 2418,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 595,
+   "tokens_out": 85,
+   "latency_ms": 4424,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 238,
+   "tokens_out": 73,
+   "latency_ms": 907,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 220,
+   "tokens_out": 40,
+   "latency_ms": 1798,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 413,
+   "tokens_out": 306,
+   "latency_ms": 2251,
+   "retries": 0
+  }
+ }
+}

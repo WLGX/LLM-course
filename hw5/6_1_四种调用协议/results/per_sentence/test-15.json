@@ -1,0 +1,160 @@
+{
+ "id": "test-15",
+ "src": "It is possible that the writing rules of this document overlap with the rules of plain languages and controlled languages (such as ASD-STE100 $^{[3]}$ ), but it also includes other detailed rules. This is to be able to address various languages in detail. The writing rules are not based solely on one language, as is the traditional practice, but instead by comparing English with a linguistically different language such as Japanese.",
+ "ref": "本文件的写作规则可能与简明语言及受控语言（如ASD-STE100[3]）的规则有所重合，但也包含其他更细致的规则，以便具体处理不同语言的情况。与传统做法不同，这些写作规则并非只以一种语言为基础，而是通过比较英语与日语等在语言特点上不同于英语的语言而形成。",
+ "p1": {
+  "out": "本文件的编写规则可能与简明语言和受控语言（如ASD-STE100 $^{[3]}$）的规则存在重叠，但也包含其他详细规则。这是为了能够详细地适用于各种语言。编写规则并非如传统做法那样仅基于一种语言，而是通过将英语与日语等语言类型不同的语言进行比较来制定。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"writing rules\", \"translation\": \"写作规则\"}, {\"term\": \"plain languages\", \"translation\": \"简明语言\"}, {\"term\": \"controlled languages\", \"translation\": \"受控语言\"}, {\"term\": \"ASD-STE100\", \"translation\": \"ASD-STE100\"}, {\"term\": \"detailed rules\", \"translation\": \"详细规则\"}, {\"term\": \"linguistically different language\", \"translation\": \"语言上不同的语言\"}, {\"term\": \"traditional practice\", \"translation\": \"传统做法\"}], \"numbers\": [{\"number\": \"100\", \"unit\": \"\"}, {\"number\": \"3\", \"unit\": \"\"}], \"negation\": [{\"negation\": \"not based solely on one language\", \"translation\": \"并非仅基于一种语言\"}], \"conditions\": [{\"condition\": \"It is possible that...\", \"translation\": \"有可能……\"}, {\"condition\": \"This is to be able to address various languages in detail.\", \"translation\": \"这是为了能够详细处理各种语言。\"}], \"modals\": [{\"modal\": \"is possible\", \"translation\": \"可能\"}, {\"modal\": \"is to be able to\", \"translation\": \"为了能够\"}]}",
+  "out": "本文件的写作规则可能与简明语言和受控语言（如 ASD-STE100 $^{[3]}$ ）的规则重叠，但本文件还包含其他详细规则。这是为了能够详细处理各种语言。写作规则并非仅基于一种语言，这与传统做法不同，而是通过将英语与语言上不同的语言（如日语）进行比较来制定。"
+ },
+ "p3": {
+  "candidates": [
+   "本文件的编写规则可能与简明语言和受控语言（如ASD-STE100 $^{[3]}$）的规则存在重叠，但本文件还包含其他详细规则。这是为了能够详细地针对各种语言。这些编写规则并非像传统做法那样仅基于一种语言，而是通过将英语与日语等语言类型不同的语言进行比较来制定。",
+   "本文件的书写规则可能与简明语言和受控语言（如ASD-STE100 $^{[3]}$）的规则存在重叠，但它也包含其他详细规则。这是为了能够详细地处理各种语言。书写规则并非像传统做法那样仅基于一种语言，而是通过将英语与日语等语言类型不同的语言进行比较来制定。",
+   "本文件的编写规则可能与简明语言和受控语言（如ASD-STE100 $^{[3]}$）的规则存在重叠，但也包含其他详细规则。这是为了能够详细处理各种语言。编写规则并非如传统做法那样仅基于一种语言，而是通过将英语与日语等语言类型不同的语言进行比较来制定。",
+   "本文档的编写规则可能与简明语言和受控语言（如ASD-STE100 $^{[3]}$）的规则存在重叠，但也包含其他详细规则。这是为了能够详细地针对各种语言进行处理。编写规则并非如传统做法那样仅基于一种语言，而是通过将英语与日语等语言类型不同的语言进行比较来制定。"
+  ],
+  "agg_out": "本文件的编写规则可能与简明语言和受控语言（如ASD-STE100 $^{[3]}$）的规则存在重叠，但也包含其他详细规则。这是为了能够详细处理各种语言。编写规则并非如传统做法那样仅基于一种语言，而是通过将英语与日语等语言类型不同的语言进行比较来制定。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "本文件的编写规则可能与简明语言和受控语言（如ASD-STE100 $^{[3]}$）的规则存在重叠，但本文件还包含其他详细规则。这是为了能够详细地针对各种语言。这些编写规则并非像传统做法那样仅基于一种语言，而是通过将英语与日语等语言类型不同的语言进行比较来制定。"
+ },
+ "p5": {
+  "queries": [
+   "possible",
+   "shall",
+   "should",
+   "may",
+   "plain languages"
+  ],
+  "hits": {
+   "shall": "应（标准中的强制性要求；shall not 译“不应”，旧版曾译“不得”）",
+   "shall not": "不应（强制性禁止）",
+   "should": "宜（表示推荐；should not 译“不宜”）",
+   "should not": "不宜（不推荐）",
+   "may": "可（表示允许）",
+   "may not": "不可/不得（表示不允许）"
+  },
+  "out": "本文件的编写规则可能与简明语言和受控语言（如 ASD-STE100 $^{[3]}$）的规则存在重叠，但也包含其他详细规则。这是为了能够详细地处理各种语言。这些编写规则并非像传统做法那样仅基于一种语言，而是通过将英语与日语等语言类型不同的语言进行比较来制定。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"忠实完整传达源句全部关键信息，术语与逻辑关系准确，表达通顺。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，仅个别措辞略冗，不影响合格。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"与参考译文高度一致，关键约束全部保留。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"语义与源句一致，虽“针对各种语言”略欠通顺但约束完整。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"“书写规则”与“写作规则”同义，其余信息完整准确。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"忠实完整，术语与比较结构均正确传达。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"“本文档”对应this document，语义完整，表达略冗但合格。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"信息完整准确，仅“针对各种语言”稍欠通顺，语义无误。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"忠实完整，术语、比较对象与逻辑关系均正确。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "忠实完整传达源句全部关键信息，术语与逻辑关系准确，表达通顺。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "语义完整准确，仅个别措辞略冗，不影响合格。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "与参考译文高度一致，关键约束全部保留。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "语义与源句一致，虽“针对各种语言”略欠通顺但约束完整。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "“书写规则”与“写作规则”同义，其余信息完整准确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "忠实完整，术语与比较结构均正确传达。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "“本文档”对应this document，语义完整，表达略冗但合格。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "信息完整准确，仅“针对各种语言”稍欠通顺，语义无误。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "忠实完整，术语、比较对象与逻辑关系均正确。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 181,
+   "tokens_out": 72,
+   "latency_ms": 1383,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 643,
+   "tokens_out": 369,
+   "latency_ms": 2616,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 1136,
+   "tokens_out": 365,
+   "latency_ms": 6230,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 527,
+   "tokens_out": 78,
+   "latency_ms": 1009,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 428,
+   "tokens_out": 93,
+   "latency_ms": 5760,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 1029,
+   "tokens_out": 322,
+   "latency_ms": 2209,
+   "retries": 0
+  }
+ }
+}

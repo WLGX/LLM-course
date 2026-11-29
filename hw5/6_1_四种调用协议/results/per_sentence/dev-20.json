@@ -1,0 +1,155 @@
+{
+ "id": "dev-20",
+ "src": "One view of lexical semantics postulates that word senses can be associated with concepts and, in particular, that different senses of a word are often characterized by different semantic classes associated with the syntactic object.",
+ "ref": "词汇语义学的一种观点认为，词义可与概念相关联；具体而言，一个词的不同词义往往可通过与其句法宾语相关联的不同语义类别来刻画。",
+ "p1": {
+  "out": "词汇语义学的一种观点假设，词义可以与概念相关联，特别是，一个词的不同义项往往通过与句法对象相关的不同语义类别来表征。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"lexical semantics\", \"translation\": \"词汇语义学\"}, {\"term\": \"postulates\", \"translation\": \"假设\"}, {\"term\": \"word senses\", \"translation\": \"词义\"}, {\"term\": \"concepts\", \"translation\": \"概念\"}, {\"term\": \"semantic classes\", \"translation\": \"语义类\"}, {\"term\": \"syntactic object\", \"translation\": \"句法对象\"}], \"numbers\": [], \"negation\": [], \"conditions\": [], \"modals\": [{\"modal\": \"can\", \"translation\": \"可以\"}, {\"modal\": \"are\", \"translation\": \"是\"}]}",
+  "out": "词汇语义学的一种观点假设，词义可以与概念相关联，特别是，一个词的不同义项往往由与句法对象相关联的不同语义类来刻画。"
+ },
+ "p3": {
+  "candidates": [
+   "词汇语义学的一种观点假设，词义可以与概念相关联，尤其是，一个词的不同义项往往通过与句法宾语相关的不同语义类别来表征。",
+   "词汇语义学的一种观点假设，词义可以与概念相关联，特别是，一个词的不同义项往往通过与句法宾语相关联的不同语义类别来刻画。",
+   "词汇语义学的一种观点假设，词义可以与概念相关联，尤其是，一个词的不同义项往往由与句法对象相关的不同语义类别来刻画。",
+   "词汇语义学的一种观点假设，词义可以与概念相关联，尤其是，一个词的不同义项往往通过与句法宾语相关联的不同语义类别来表征。"
+  ],
+  "agg_out": "词汇语义学的一种观点假设，词义可以与概念相关联，尤其是，一个词的不同义项往往由与句法对象相关的不同语义类别来刻画。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "fail",
+    "issues": [
+     "syntactic object 译为“句法对象”不够准确，宜为“句法宾语”"
+    ]
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "词汇语义学的一种观点假设，词义可以与概念相关联，尤其是，一个词的不同义项往往通过与句法宾语相关的不同语义类别来表征。"
+ },
+ "p5": {
+  "queries": [
+   "lexical semantics",
+   "word senses",
+   "concepts",
+   "semantic classes",
+   "syntactic object"
+  ],
+  "hits": {},
+  "out": "词汇语义学的一种观点假设，词义可以与概念相关联，特别是，一个词的不同义项往往通过与句法宾语相关的不同语义类别来表征。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"fail\", \"reason\": \"将“syntactic object”译为“句法对象”，未体现其作为“句法宾语”的语义，属术语误译。\"},\n  {\"id\": \"p2\", \"verdict\": \"fail\", \"reason\": \"将“syntactic object”译为“句法对象”，术语不准确，未传达“句法宾语”之意。\"},\n  {\"id\": \"p3\", \"verdict\": \"fail\", \"reason\": \"将“syntactic object”译为“句法对象”，术语误译，偏离源句关键概念。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"忠实完整，术语“句法宾语”准确，语义与约束均正确。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"忠实完整，术语“句法宾语”准确，语义与约束均正确。\"},\n  {\"id\": \"c3\", \"verdict\": \"fail\", \"reason\": \"将“syntactic object”译为“句法对象”，术语误译，未体现“句法宾语”。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"忠实完整，术语“句法宾语”准确，语义与约束均正确。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"忠实完整，术语“句法宾语”准确，语义与约束均正确。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"忠实完整，术语“句法宾语”准确，语义与约束均正确。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "fail",
+    "reason": "将“syntactic object”译为“句法对象”，未体现其作为“句法宾语”的语义，属术语误译。"
+   },
+   {
+    "id": "p2",
+    "verdict": "fail",
+    "reason": "将“syntactic object”译为“句法对象”，术语不准确，未传达“句法宾语”之意。"
+   },
+   {
+    "id": "p3",
+    "verdict": "fail",
+    "reason": "将“syntactic object”译为“句法对象”，术语误译，偏离源句关键概念。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "忠实完整，术语“句法宾语”准确，语义与约束均正确。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "忠实完整，术语“句法宾语”准确，语义与约束均正确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "fail",
+    "reason": "将“syntactic object”译为“句法对象”，术语误译，未体现“句法宾语”。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "忠实完整，术语“句法宾语”准确，语义与约束均正确。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "忠实完整，术语“句法宾语”准确，语义与约束均正确。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "忠实完整，术语“句法宾语”准确，语义与约束均正确。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 134,
+   "tokens_out": 32,
+   "latency_ms": 971,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 425,
+   "tokens_out": 194,
+   "latency_ms": 1832,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 736,
+   "tokens_out": 162,
+   "latency_ms": 4098,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 315,
+   "tokens_out": 100,
+   "latency_ms": 1304,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 252,
+   "tokens_out": 61,
+   "latency_ms": 1849,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 578,
+   "tokens_out": 370,
+   "latency_ms": 2027,
+   "retries": 0
+  }
+ }
+}

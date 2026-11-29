@@ -1,0 +1,408 @@
+{
+ "id": "test-06",
+ "src": "— GlobalNotationType, a simple type enumerating the set of notations used across all lexicons;",
+ "ref": "— `GlobalNotationType`：枚举所有词库所使用的记法集合的简单类型；",
+ "old4": [
+  "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词典中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词表中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；"
+ ],
+ "old4_judge": {
+  "c1": "pass",
+  "c2": "pass",
+  "c3": "pass",
+  "c4": "pass"
+ },
+ "old4_agg_out": "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+ "old4_agg_judge": "pass",
+ "old4_sel": {
+  "idx": 1,
+  "out": "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+  "judge": "pass",
+  "no_pass": false,
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ]
+ },
+ "pool32": [
+  "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词典中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词表中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词典中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词表中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词表中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词典中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词法集中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词典中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词典中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词典中使用的记法集合；",
+  "— GlobalNotationType，一个简单类型，枚举了所有词表中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+  "— GlobalNotationType，一个简单类型，枚举了所有词典中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词典中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，用于枚举所有词典中使用的记法集合；",
+  "— GlobalNotationType，一个简单类型，枚举了所有词典中使用的记法集合；",
+  "— GlobalNotationType，一个简单类型，枚举了所有词汇表中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词典中使用的记法集合；",
+  "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；"
+ ],
+ "k32_agg_out": "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+ "k32_verdicts": [
+  {
+   "id": 1,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 2,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 3,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 4,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 5,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 6,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 7,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 8,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 9,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 10,
+   "verdict": "fail",
+   "issues": [
+    "lexicons 误译为“词法集”，术语不准确"
+   ]
+  },
+  {
+   "id": 11,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 12,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 13,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 14,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 15,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 16,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 17,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 18,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 19,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 20,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 21,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 22,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 23,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 24,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 25,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 26,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 27,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 28,
+   "verdict": "fail",
+   "issues": [
+    "lexicons 译为“词汇表”，术语不准确"
+   ]
+  },
+  {
+   "id": 29,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 30,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 31,
+   "verdict": "pass",
+   "issues": []
+  },
+  {
+   "id": 32,
+   "verdict": "pass",
+   "issues": []
+  }
+ ],
+ "k32_sel": {
+  "idx": 1,
+  "out": "— GlobalNotationType，一种简单类型，枚举了所有词库中使用的记法集合；",
+  "no_pass": false
+ },
+ "extra_judge": [
+  {
+   "id": "n1",
+   "verdict": "pass",
+   "reason": "“词典”与“词库”语义相近，忠实传达源句全部关键信息。"
+  },
+  {
+   "id": "n2",
+   "verdict": "pass",
+   "reason": "“词表”可对应 lexicon，语义完整无误。"
+  },
+  {
+   "id": "n3",
+   "verdict": "pass",
+   "reason": "“词表”可对应 lexicon，语义完整无误。"
+  },
+  {
+   "id": "n4",
+   "verdict": "pass",
+   "reason": "“词库”准确对应 lexicon，语义完整。"
+  },
+  {
+   "id": "n5",
+   "verdict": "pass",
+   "reason": "“词典”与 lexicon 语义相近，信息完整。"
+  },
+  {
+   "id": "n6",
+   "verdict": "fail",
+   "reason": "“词法集”误译 lexicon，语义错误。"
+  },
+  {
+   "id": "n7",
+   "verdict": "pass",
+   "reason": "“词库”准确对应 lexicon，语义完整。"
+  },
+  {
+   "id": "n8",
+   "verdict": "pass",
+   "reason": "“词库”准确对应 lexicon，语义完整。"
+  },
+  {
+   "id": "n9",
+   "verdict": "pass",
+   "reason": "“词库”准确对应 lexicon，语义完整。"
+  },
+  {
+   "id": "n10",
+   "verdict": "pass",
+   "reason": "“词典”与 lexicon 语义相近，信息完整。"
+  },
+  {
+   "id": "n11",
+   "verdict": "pass",
+   "reason": "“词库”准确对应 lexicon，语义完整。"
+  },
+  {
+   "id": "n12",
+   "verdict": "pass",
+   "reason": "“词典”与 lexicon 语义相近，信息完整。"
+  },
+  {
+   "id": "n13",
+   "verdict": "pass",
+   "reason": "“词典”与 lexicon 语义相近，信息完整。"
+  },
+  {
+   "id": "n14",
+   "verdict": "pass",
+   "reason": "“词表”可对应 lexicon，语义完整无误。"
+  },
+  {
+   "id": "n15",
+   "verdict": "pass",
+   "reason": "“词库”准确对应 lexicon，语义完整。"
+  },
+  {
+   "id": "n16",
+   "verdict": "pass",
+   "reason": "“词典”与 lexicon 语义相近，信息完整。"
+  },
+  {
+   "id": "n17",
+   "verdict": "pass",
+   "reason": "“词库”准确对应 lexicon，语义完整。"
+  },
+  {
+   "id": "n18",
+   "verdict": "pass",
+   "reason": "“词库”准确对应 lexicon，语义完整。"
+  },
+  {
+   "id": "n19",
+   "verdict": "pass",
+   "reason": "“词典”与 lexicon 语义相近，信息完整。"
+  },
+  {
+   "id": "n20",
+   "verdict": "pass",
+   "reason": "“词库”准确对应 lexicon，语义完整。"
+  },
+  {
+   "id": "n21",
+   "verdict": "pass",
+   "reason": "“词库”准确对应 lexicon，语义完整。"
+  },
+  {
+   "id": "n22",
+   "verdict": "fail",
+   "reason": "“用于枚举”弱化了定义性表述，且“词典”虽近义但整体不如参考；关键在“用于”改变了类型定义的语义关系。"
+  },
+  {
+   "id": "n23",
+   "verdict": "pass",
+   "reason": "“词典”与 lexicon 语义相近，信息完整。"
+  },
+  {
+   "id": "n24",
+   "verdict": "pass",
+   "reason": "“词汇表”可对应 lexicon，语义完整。"
+  },
+  {
+   "id": "n25",
+   "verdict": "pass",
+   "reason": "“词库”准确对应 lexicon，语义完整。"
+  },
+  {
+   "id": "n26",
+   "verdict": "pass",
+   "reason": "“词库”准确对应 lexicon，语义完整。"
+  },
+  {
+   "id": "n27",
+   "verdict": "pass",
+   "reason": "“词典”与 lexicon 语义相近，信息完整。"
+  },
+  {
+   "id": "n28",
+   "verdict": "pass",
+   "reason": "“词库”准确对应 lexicon，语义完整。"
+  }
+ ],
+ "out_judge": [
+  {
+   "id": "agg32",
+   "verdict": "pass",
+   "reason": "准确传达术语、枚举对象与集合含义，语义完整。"
+  },
+  {
+   "id": "sel32",
+   "verdict": "pass",
+   "reason": "与参考译文语义一致，关键约束无遗漏。"
+  }
+ ],
+ "trunc_out": "— GlobalNotationType，一个简单类型，枚举了所有词典中使用的表示法集合；"
+}

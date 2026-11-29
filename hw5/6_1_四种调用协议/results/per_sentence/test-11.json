@@ -1,0 +1,153 @@
+{
+ "id": "test-11",
+ "src": "Definition Category of dialogue acts by which the sender discusses or reports on his processing of previous dialogue contributions.",
+ "ref": "定义：发送者用来讨论或报告自己对先前对话贡献的处理情况的一类对话行为。",
+ "p1": {
+  "out": "定义 发送方讨论或报告其对先前对话贡献的处理情况的对话行为类别。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"Definition\", \"translation\": \"定义\"}, {\"term\": \"Category\", \"translation\": \"类别\"}, {\"term\": \"dialogue acts\", \"translation\": \"对话行为\"}, {\"term\": \"sender\", \"translation\": \"发送者\"}, {\"term\": \"discusses\", \"translation\": \"讨论\"}, {\"term\": \"reports on\", \"translation\": \"报告\"}, {\"term\": \"processing\", \"translation\": \"处理\"}, {\"term\": \"previous dialogue contributions\", \"translation\": \"先前对话贡献\"}], \"numbers\": [], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "定义 发送者讨论或报告其对先前对话贡献的处理情况的对话行为类别。"
+ },
+ "p3": {
+  "candidates": [
+   "定义 发送方据以讨论或报告其对先前对话贡献的处理情况的对话行为类别。",
+   "定义 发送方据以讨论或报告其对先前对话贡献的处理情况的对话行为类别。",
+   "定义 对话行为类别，发送方借此讨论或报告其对先前对话贡献的处理情况。",
+   "定义 发送方据以讨论或报告其对先前对话贡献之处理的对话行为类别。"
+  ],
+  "agg_out": "定义 发送方据以讨论或报告其对先前对话贡献的处理情况的对话行为类别。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "定义 发送方据以讨论或报告其对先前对话贡献的处理情况的对话行为类别。"
+ },
+ "p5": {
+  "queries": [
+   "dialogue acts",
+   "sender",
+   "processing",
+   "dialogue contributions",
+   "reports"
+  ],
+  "hits": {},
+  "out": "定义类别：发送方据以讨论或报告其对先前对话贡献的处理情况的对话行为类别。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"准确传达定义内容，仅缺少“据以”但语义完整。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"准确传达定义内容，语义与参考译文一致。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"用“据以”准确表达by which关系，语义完整。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"与p3相同，忠实完整。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"与p3相同，忠实完整。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"语序调整但语义与约束完全正确。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"“之处理”略简但语义完整，无错误。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"与p3相同，忠实完整。\"},\n  {\"id\": \"p5\", \"verdict\": \"fail\", \"reason\": \"误将Definition与Category拆为“定义类别”，改变了源句结构。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "准确传达定义内容，仅缺少“据以”但语义完整。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "准确传达定义内容，语义与参考译文一致。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "用“据以”准确表达by which关系，语义完整。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "与p3相同，忠实完整。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "与p3相同，忠实完整。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "语序调整但语义与约束完全正确。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "“之处理”略简但语义完整，无错误。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "与p3相同，忠实完整。"
+   },
+   {
+    "id": "p5",
+    "verdict": "fail",
+    "reason": "误将Definition与Category拆为“定义类别”，改变了源句结构。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 115,
+   "tokens_out": 17,
+   "latency_ms": 1075,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 381,
+   "tokens_out": 171,
+   "latency_ms": 1774,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 588,
+   "tokens_out": 95,
+   "latency_ms": 5350,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 243,
+   "tokens_out": 78,
+   "latency_ms": 874,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 214,
+   "tokens_out": 45,
+   "latency_ms": 1802,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 421,
+   "tokens_out": 285,
+   "latency_ms": 1811,
+   "retries": 0
+  }
+ }
+}

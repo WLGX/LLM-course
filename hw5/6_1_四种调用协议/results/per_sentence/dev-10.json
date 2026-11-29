@@ -1,0 +1,155 @@
+{
+ "id": "dev-10",
+ "src": "— <Animacy> to indicate the grammatical animacy (if relevant) of the lexical item or one of its inflected forms (e.g. in Russian);",
+ "ref": "— `<Animacy>`：表示词汇单位或其某个屈折形式的有生性（如适用），例如俄语中的有生性；",
+ "p1": {
+  "out": "— <Animacy> 用于指示词项或其某一屈折形式的语法生命度（如相关，例如在俄语中）；"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"Animacy\", \"translation\": \"生命性\"}, {\"term\": \"grammatical animacy\", \"translation\": \"语法生命性\"}, {\"term\": \"lexical item\", \"translation\": \"词项\"}, {\"term\": \"inflected forms\", \"translation\": \"屈折形式\"}], \"numbers\": [], \"negation\": [], \"conditions\": [{\"condition\": \"if relevant\", \"translation\": \"如果相关\"}], \"modals\": []}",
+  "out": "— <生命性> 用于表示词项或其某一屈折形式的语法生命性（如果相关）（例如在俄语中）；"
+ },
+ "p3": {
+  "candidates": [
+   "— <Animacy> 用于表示该词目或其某一屈折形式的语法生命度（如相关）（例如在俄语中）；",
+   "— <Animacy> 用于表示该词目或其某一屈折形式的语法生命度（如俄语中）（若相关）；",
+   "— <Animacy> 用于表示该词目或其某一屈折形式的语法生命度（如适用）（例如在俄语中）；",
+   "— <Animacy> 用于表示该词项或其某一屈折形式的语法生命性（如相关，例如在俄语中）；"
+  ],
+  "agg_out": "— <Animacy> 用于表示该词目或其某一屈折形式的语法生命度（如相关）（例如在俄语中）；"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "fail",
+    "issues": [
+     "括号内容顺序错乱：'(if relevant)' 与 '(e.g. in Russian)' 的对应关系被调换，'如俄语中' 被误置于 '若相关' 之前，改变了原文修饰关系"
+    ]
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "— <Animacy> 用于表示该词目或其某一屈折形式的语法生命度（如相关）（例如在俄语中）；"
+ },
+ "p5": {
+  "queries": [
+   "Animacy",
+   "grammatical animacy",
+   "lexical item",
+   "inflected forms",
+   "if relevant"
+  ],
+  "hits": {},
+  "out": "— <Animacy> 用于表示词项或其某一屈折形式的语法生命度（如相关，例如在俄语中）；"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"准确传达源句全部信息，术语与括号内容完整，无强制情态遗漏。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"语义完整，仅将标签译为中文，不影响忠实性。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"词目与词项同义，其余信息完整准确。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"与p3一致，信息完整无误。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"括号顺序调整但语义不变，信息完整。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"如适用与如相关同义，信息完整。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"生命性与生命度同义，信息完整准确。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"信息完整，术语准确，无遗漏。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"信息完整，表达通顺，符合源句约束。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "准确传达源句全部信息，术语与括号内容完整，无强制情态遗漏。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "语义完整，仅将标签译为中文，不影响忠实性。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "词目与词项同义，其余信息完整准确。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "与p3一致，信息完整无误。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "括号顺序调整但语义不变，信息完整。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "如适用与如相关同义，信息完整。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "生命性与生命度同义，信息完整准确。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "信息完整，术语准确，无遗漏。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "信息完整，表达通顺，符合源句约束。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 128,
+   "tokens_out": 28,
+   "latency_ms": 851,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 374,
+   "tokens_out": 147,
+   "latency_ms": 2251,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 688,
+   "tokens_out": 144,
+   "latency_ms": 4572,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 291,
+   "tokens_out": 127,
+   "latency_ms": 1119,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 240,
+   "tokens_out": 57,
+   "latency_ms": 1689,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 524,
+   "tokens_out": 289,
+   "latency_ms": 2082,
+   "retries": 0
+  }
+ }
+}

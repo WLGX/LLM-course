@@ -1,0 +1,160 @@
+{
+ "id": "test-09",
+ "src": "People should use plain, concise and understandable language because so many of their counterparts are not good at English and stick to their own language.",
+ "ref": "人们应使用简明、简洁、易于理解的语言，因为许多交流对象并不擅长英语，并坚持使用自己的语言。",
+ "p1": {
+  "out": "人们宜使用简明易懂的语言，因为他们的许多同行不擅长英语，并且坚持使用自己的语言。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"plain\", \"translation\": \"简明\"}, {\"term\": \"concise\", \"translation\": \"简洁\"}, {\"term\": \"understandable\", \"translation\": \"易懂\"}, {\"term\": \"language\", \"translation\": \"语言\"}, {\"term\": \"counterparts\", \"translation\": \"同行/对方\"}, {\"term\": \"stick to\", \"translation\": \"坚持使用\"}, {\"term\": \"own language\", \"translation\": \"母语/本国语言\"}], \"numbers\": [], \"negation\": [{\"negation\": \"not\", \"context\": \"are not good at English\"}], \"conditions\": [{\"condition\": \"because so many of their counterparts are not good at English and stick to their own language\", \"type\": \"原因条件\"}], \"modals\": [{\"modal\": \"should\", \"translation\": \"应该\"}]}",
+  "out": "人们应该使用简明、简洁和易懂的语言，因为他们的许多同行不擅长英语，并且坚持使用自己的母语。"
+ },
+ "p3": {
+  "candidates": [
+   "人们宜使用简明、易懂的语言，因为他们的许多同行不擅长英语，并且坚持使用自己的语言。",
+   "人们宜使用简明、清晰且易于理解的语言，因为他们的许多同行不擅长英语，并且坚持使用自己的语言。",
+   "人们宜使用简明、简洁且易懂的语言，因为他们的许多同行不擅长英语，并且坚持使用自己的语言。",
+   "人们宜使用简明易懂的语言，因为他们的许多同行不擅长英语，并且坚持使用自己的语言。"
+  ],
+  "agg_out": "人们宜使用简明、清晰且易懂的语言，因为他们的许多同行不擅长英语，并且坚持使用自己的语言。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "fail",
+    "issues": [
+     "漏译“concise”（简明、简洁）这一并列形容词，仅译出“plain”和“understandable”"
+    ]
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "fail",
+    "issues": [
+     "漏译“concise”（简明、简洁）这一并列形容词"
+    ]
+   }
+  ],
+  "selected_idx": 2,
+  "no_pass": false,
+  "out": "人们宜使用简明、清晰且易于理解的语言，因为他们的许多同行不擅长英语，并且坚持使用自己的语言。"
+ },
+ "p5": {
+  "queries": [
+   "should",
+   "plain",
+   "concise",
+   "understandable",
+   "counterparts"
+  ],
+  "hits": {
+   "should": "宜（表示推荐；should not 译“不宜”）",
+   "should not": "不宜（不推荐）"
+  },
+  "out": "人们宜使用简明、简洁且易于理解的语言，因为他们的许多同行不擅长英语，并且坚持使用自己的语言。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"fail\", \"reason\": \"漏译“concise（简洁）”，且“同行”不如“交流对象”准确，但主要问题是关键修饰语缺失。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"完整传达“should→应该”、简明简洁易懂及原因，语义准确。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"完整传达“should→宜”、简明清晰易懂及原因，语义准确。\"},\n  {\"id\": \"c1\", \"verdict\": \"fail\", \"reason\": \"漏译“concise（简洁）”，关键修饰语缺失。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"完整传达“should→宜”、简明清晰易于理解及原因，语义准确。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"完整传达“should→宜”、简明简洁易懂及原因，语义准确。\"},\n  {\"id\": \"c4\", \"verdict\": \"fail\", \"reason\": \"漏译“concise（简洁）”，关键修饰语缺失。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"完整传达“should→宜”、简明清晰易于理解及原因，语义准确。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"完整传达“should→宜”、简明简洁易于理解及原因，语义准确。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "fail",
+    "reason": "漏译“concise（简洁）”，且“同行”不如“交流对象”准确，但主要问题是关键修饰语缺失。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "完整传达“should→应该”、简明简洁易懂及原因，语义准确。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "完整传达“should→宜”、简明清晰易懂及原因，语义准确。"
+   },
+   {
+    "id": "c1",
+    "verdict": "fail",
+    "reason": "漏译“concise（简洁）”，关键修饰语缺失。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "完整传达“should→宜”、简明清晰易于理解及原因，语义准确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "完整传达“should→宜”、简明简洁易懂及原因，语义准确。"
+   },
+   {
+    "id": "c4",
+    "verdict": "fail",
+    "reason": "漏译“concise（简洁）”，关键修饰语缺失。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "完整传达“should→宜”、简明清晰易于理解及原因，语义准确。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "完整传达“should→宜”、简明简洁易于理解及原因，语义准确。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 122,
+   "tokens_out": 21,
+   "latency_ms": 858,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 445,
+   "tokens_out": 234,
+   "latency_ms": 2423,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 639,
+   "tokens_out": 116,
+   "latency_ms": 5332,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 266,
+   "tokens_out": 118,
+   "latency_ms": 1392,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 253,
+   "tokens_out": 48,
+   "latency_ms": 1735,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 478,
+   "tokens_out": 337,
+   "latency_ms": 2285,
+   "retries": 0
+  }
+ }
+}

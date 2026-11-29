@@ -1,0 +1,158 @@
+{
+ "id": "dev-19",
+ "src": "— the level of tokens (representing the surface segmentation of the source);",
+ "ref": "— 词元层：表示源数据的表层切分；",
+ "p1": {
+  "out": "— 标记的层级（表示源文本的表面切分）；"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"level\", \"translation\": \"层级/层次\"}, {\"term\": \"tokens\", \"translation\": \"标记\"}, {\"term\": \"representing\", \"translation\": \"表示\"}, {\"term\": \"surface segmentation\", \"translation\": \"表层切分\"}, {\"term\": \"source\", \"translation\": \"源（文本/语言）\"}], \"numbers\": [], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "— 标记的层级（表示源文本的表层切分）；"
+ },
+ "p3": {
+  "candidates": [
+   "— 标记（token）的层级（表示源语的表层切分）；",
+   "— 令牌的层级（表示源数据的表面分割）；",
+   "— 标记的层级（表示源文的表层切分）；",
+   "— 标记（token）的层级（表示源文本的表面切分）；"
+  ],
+  "agg_out": "— 标记（token）的层级（表示源文的表层切分）；"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "fail",
+    "issues": [
+     "“令牌”不是 tokens 在此语境下的准确译法，应为“标记”",
+     "“源数据”误译 source，应为“源语/源文”",
+     "“表面分割”不如“表层切分”准确"
+    ]
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "fail",
+    "issues": [
+     "“表面切分”不如“表层切分”准确，surface 在此为术语“表层”"
+    ]
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "— 标记（token）的层级（表示源语的表层切分）；"
+ },
+ "p5": {
+  "queries": [
+   "level",
+   "tokens",
+   "surface segmentation",
+   "source"
+  ],
+  "hits": {},
+  "out": "— 标记的层级（表示源文的表层切分）；"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"“标记的层级”与“表示源文本的表面切分”忠实传达源句语义，术语与结构均无关键错误。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"“表层切分”准确对应 surface segmentation，整体语义完整无误。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"保留 token 并译为“标记”，层级与表层切分语义正确。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"“源语”与“源文/源文本”在此语境下语义等价，其余约束均满足。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"“令牌”为 token 的可接受译法，“表面分割”与“表层切分”语义一致，无关键错误。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"“标记的层级（表示源文的表层切分）”完整准确传达源句。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"保留 token 并准确表达层级与表面切分，语义无误。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"“源语”与“源文”语义等价，token 与表层切分均正确保留。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"“标记的层级（表示源文的表层切分）”忠实完整，无关键约束丢失。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "“标记的层级”与“表示源文本的表面切分”忠实传达源句语义，术语与结构均无关键错误。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "“表层切分”准确对应 surface segmentation，整体语义完整无误。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "保留 token 并译为“标记”，层级与表层切分语义正确。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "“源语”与“源文/源文本”在此语境下语义等价，其余约束均满足。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "“令牌”为 token 的可接受译法，“表面分割”与“表层切分”语义一致，无关键错误。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "“标记的层级（表示源文的表层切分）”完整准确传达源句。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "保留 token 并准确表达层级与表面切分，语义无误。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "“源语”与“源文”语义等价，token 与表层切分均正确保留。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "“标记的层级（表示源文的表层切分）”忠实完整，无关键约束丢失。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 110,
+   "tokens_out": 13,
+   "latency_ms": 941,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 333,
+   "tokens_out": 98,
+   "latency_ms": 1737,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 541,
+   "tokens_out": 73,
+   "latency_ms": 4495,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 216,
+   "tokens_out": 144,
+   "latency_ms": 1508,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 204,
+   "tokens_out": 32,
+   "latency_ms": 1677,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 364,
+   "tokens_out": 366,
+   "latency_ms": 2442,
+   "retries": 0
+  }
+ }
+}

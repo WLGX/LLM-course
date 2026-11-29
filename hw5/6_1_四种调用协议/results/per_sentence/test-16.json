@@ -1,0 +1,153 @@
+{
+ "id": "test-16",
+ "src": "A choice group in XSD schemas allows a choice of elements to be made in the structure of an instance document (i.e. lexicon). When used in conjunction with namespaces, the choice can be used to determine the language of interest for the feature structures. Elements in the choice group reference a URI consisting of a relevant language namespace using the convention described above followed by the name of a target element. The below example shows a choice to be made among Arabic, Russian, French, Spanish, and Zulu grammatical features.",
+ "ref": "XSD模式中的选择组，允许在实例文档（即词库）的结构中选择元素。与命名空间结合使用时，这种选择可以用来确定特征结构所涉及的语言。选择组中的元素引用一个URI：它由按照上述约定得到的相关语言命名空间，后接目标元素名称组成。\n\n下面的示例展示如何在阿拉伯语、俄语、法语、西班牙语和祖鲁语的语法特征之间作出选择。",
+ "p1": {
+  "out": "XSD模式中的选择组允许在实例文档（即词汇表）的结构中进行元素选择。当与命名空间结合使用时，该选择可用于确定特征结构所关注的语言。选择组中的元素引用一个URI，该URI由相关语言命名空间按照上述约定后跟目标元素名称组成。以下示例展示了在阿拉伯语、俄语、法语、西班牙语和祖鲁语语法特征之间进行的选择。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"choice group\", \"translation\": \"选择组\"}, {\"term\": \"XSD schemas\", \"translation\": \"XSD模式\"}, {\"term\": \"elements\", \"translation\": \"元素\"}, {\"term\": \"instance document\", \"translation\": \"实例文档\"}, {\"term\": \"lexicon\", \"translation\": \"词汇库\"}, {\"term\": \"namespaces\", \"translation\": \"命名空间\"}, {\"term\": \"feature structures\", \"translation\": \"特征结构\"}, {\"term\": \"URI\", \"translation\": \"URI\"}, {\"term\": \"language namespace\", \"translation\": \"语言命名空间\"}, {\"term\": \"convention\", \"translation\": \"约定\"}, {\"term\": \"target element\", \"translation\": \"目标元素\"}, {\"term\": \"grammatical features\", \"translation\": \"语法特征\"}], \"numbers\": [], \"negation\": [], \"conditions\": [{\"condition\": \"When used in conjunction with namespaces\", \"translation\": \"当与命名空间结合使用时\"}], \"modals\": [{\"modal\": \"allows\", \"translation\": \"允许\"}, {\"modal\": \"can be used\", \"translation\": \"可用于\"}, {\"modal\": \"to be made\", \"translation\": \"进行\"}, {\"modal\": \"to be made\", \"translation\": \"进行\"}]}",
+  "out": "XSD模式中的选择组允许在实例文档（即词汇库）的结构中对元素进行选择。当与命名空间结合使用时，该选择可用于确定特征结构所关注的语言。选择组中的元素引用一个URI，该URI由相关语言命名空间按照上述约定构成，后跟目标元素的名称。下面的示例展示了在阿拉伯语、俄语、法语、西班牙语和祖鲁语语法特征之间进行的选择。"
+ },
+ "p3": {
+  "candidates": [
+   "XSD 架构中的选择组允许在实例文档（即词汇表）的结构中对元素进行选择。当与命名空间结合使用时，该选择可用于确定特征结构所关注的语言。选择组中的元素引用一个 URI，该 URI 由使用上述约定的相关语言命名空间后跟目标元素名称组成。下面的示例展示了在阿拉伯语、俄语、法语、西班牙语和祖鲁语语法特征之间进行的选择。",
+   "XSD 模式中的选择组允许在实例文档（即词汇库）的结构中对元素进行选择。当与命名空间结合使用时，该选择可用于确定特征结构所关注的语言。选择组中的元素引用一个 URI，该 URI 由按照上述约定构成的相关语言命名空间后跟目标元素名称组成。下面的示例展示了在阿拉伯语、俄语、法语、西班牙语和祖鲁语语法特征之间进行的选择。",
+   "XSD 模式中的选择组允许在实例文档（即词汇表）的结构中对元素进行选择。当与命名空间结合使用时，该选择可用于确定特征结构所关注的语言。选择组中的元素引用一个 URI，该 URI 由采用上述约定且包含相关语言命名空间的部分后跟目标元素名称组成。下面的示例展示了在阿拉伯语、俄语、法语、西班牙语和祖鲁语语法特征之间进行的选择。",
+   "XSD 模式中的选择组允许在实例文档（即词汇库）的结构中对元素进行选择。当与命名空间结合使用时，该选择可用于确定特征结构所关注的语言。选择组中的元素引用一个 URI，该 URI 由采用上述约定的相关语言命名空间后跟目标元素名称组成。下面的示例展示了在阿拉伯语、俄语、法语、西班牙语和祖鲁语语法特征之间进行的选择。"
+  ],
+  "agg_out": "XSD 模式中的选择组允许在实例文档（即词汇表）的结构中对元素进行选择。当与命名空间结合使用时，该选择可用于确定特征结构所关注的语言。选择组中的元素引用一个 URI，该 URI 由采用上述约定的相关语言命名空间后跟目标元素名称组成。下面的示例展示了在阿拉伯语、俄语、法语、西班牙语和祖鲁语语法特征之间进行的选择。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "XSD 架构中的选择组允许在实例文档（即词汇表）的结构中对元素进行选择。当与命名空间结合使用时，该选择可用于确定特征结构所关注的语言。选择组中的元素引用一个 URI，该 URI 由使用上述约定的相关语言命名空间后跟目标元素名称组成。下面的示例展示了在阿拉伯语、俄语、法语、西班牙语和祖鲁语语法特征之间进行的选择。"
+ },
+ "p5": {
+  "queries": [
+   "choice group",
+   "XSD schema",
+   "instance document",
+   "namespace",
+   "feature structure"
+  ],
+  "hits": {},
+  "out": "XSD 架构中的选择组允许在实例文档（即词汇库）的结构中对元素进行选择。当与命名空间结合使用时，该选择可用于确定特征结构所关注的语言。选择组中的元素引用一个 URI，该 URI 由相关语言命名空间按照上述约定构成，后跟目标元素的名称。下面的示例展示了在阿拉伯语、俄语、法语、西班牙语和祖鲁语语法特征之间进行的选择。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"忠实完整传达源句全部关键信息，术语与结构准确，表达通顺。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"语义与约束完整正确，URI构成描述准确，仅个别措辞略异不影响合格。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"完整传达源句信息，URI组成描述准确，无关键语义错误。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"将XSD schemas译为“架构”虽非最佳但可接受，其余信息完整准确。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"语义完整，URI构成描述正确，术语选择不影响关键约束传达。\"},\n  {\"id\": \"c3\", \"verdict\": \"fail\", \"reason\": \"将URI描述为“包含相关语言命名空间的部分”，添加了源句没有的“部分”限定，改变了构成关系。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"忠实完整，URI构成与示例信息均准确传达。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"与c1相同，语义完整准确，术语“架构”可接受。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"语义完整，URI构成描述准确，表达略异但无关键错误。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "忠实完整传达源句全部关键信息，术语与结构准确，表达通顺。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "语义与约束完整正确，URI构成描述准确，仅个别措辞略异不影响合格。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "完整传达源句信息，URI组成描述准确，无关键语义错误。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "将XSD schemas译为“架构”虽非最佳但可接受，其余信息完整准确。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "语义完整，URI构成描述正确，术语选择不影响关键约束传达。"
+   },
+   {
+    "id": "c3",
+    "verdict": "fail",
+    "reason": "将URI描述为“包含相关语言命名空间的部分”，添加了源句没有的“部分”限定，改变了构成关系。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "忠实完整，URI构成与示例信息均准确传达。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "与c1相同，语义完整准确，术语“架构”可接受。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "语义完整，URI构成描述准确，表达略异但无关键错误。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 200,
+   "tokens_out": 86,
+   "latency_ms": 1456,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 701,
+   "tokens_out": 403,
+   "latency_ms": 3130,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 1293,
+   "tokens_out": 449,
+   "latency_ms": 10265,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 608,
+   "tokens_out": 78,
+   "latency_ms": 1294,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 384,
+   "tokens_out": 115,
+   "latency_ms": 2705,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 1198,
+   "tokens_out": 343,
+   "latency_ms": 2972,
+   "retries": 0
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "id": "reserve-01",
+ "src": "one of the essential and functional constituents in a clause that identifies the participants in the process referred to by a lexeme",
+ "ref": "分句中具有语法功能的必要成分之一，用于标识词位所指过程中的参与者。",
+ "n_cand": 3,
+ "baseline": {
+  "out": "小句中一个基本且功能性的成分，用于标识由词位所指过程的相关参与者",
+  "delivered": true
+ },
+ "system": {
+  "candidates": [
+   "小句中一个必要且具有功能作用的成分，用于识别由词位所指过程涉及的参与者。",
+   "小句中一个本质且功能性的构成成分，用于识别词汇单位所指过程中涉及的参与者。",
+   "小句中一个本质且功能性的成分，用于识别由词位所指向过程中涉及的参与者。"
+  ],
+  "rule_flags": [
+   [],
+   [],
+   []
+  ],
+  "rule_warnings": [
+   [],
+   [],
+   []
+  ],
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "fail",
+    "issues": [
+     "“由词位所指向过程中”结构不通顺，且“指向”与“所指”语义有偏差，未能准确表达 referred to by a lexeme"
+    ]
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "delivered": true,
+  "out": "小句中一个必要且具有功能作用的成分，用于识别由词位所指过程涉及的参与者。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"base\", \"verdict\": \"pass\", \"reason\": \"基本传达“必要且功能性成分”及“标识词位所指过程的参与者”，语义完整。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"准确传达必要且具功能作用的成分及识别参与者，语义与源句一致。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"“本质且功能性的构成成分”与“词汇单位所指过程中涉及的参与者”基本忠实完整。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"语义完整，仅“所指向”略生硬，不影响关键约束传达。\"},\n  {\"id\": \"sys\", \"verdict\": \"pass\", \"reason\": \"与c1一致，准确传达必要且具功能作用的成分及识别参与者。\"}\n]",
+  "parsed": [
+   {
+    "id": "base",
+    "verdict": "pass",
+    "reason": "基本传达“必要且功能性成分”及“标识词位所指过程的参与者”，语义完整。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "准确传达必要且具功能作用的成分及识别参与者，语义与源句一致。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "“本质且功能性的构成成分”与“词汇单位所指过程中涉及的参与者”基本忠实完整。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "语义完整，仅“所指向”略生硬，不影响关键约束传达。"
+   },
+   {
+    "id": "sys",
+    "verdict": "pass",
+    "reason": "与c1一致，准确传达必要且具功能作用的成分及识别参与者。"
+   }
+  ]
+ },
+ "cost": {
+  "baseline": {
+   "calls": 1,
+   "tokens_in": 118,
+   "tokens_out": 18,
+   "latency_ms": 908
+  },
+  "system": {
+   "calls": 4,
+   "tokens_in": 538,
+   "tokens_out": 152,
+   "latency_ms": 3630
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 337,
+   "tokens_out": 193,
+   "latency_ms": 1655
+  }
+ }
+}

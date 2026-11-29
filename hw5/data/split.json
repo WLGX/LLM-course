@@ -1,0 +1,308 @@
+{
+ "dev": [
+  {
+   "id": "dev-00",
+   "src": "The Etymology class encompasses a set of etymological information for the LexicalEntry in general, or for a specific sense therein. It shall be implemented in LBX as the <Etymology> element (see Table 23).",
+   "ref": "`Etymology`类组织与`LexicalEntry`整体或其中某一特定义项有关的一组词源信息，应在LBX中通过`<Etymology>`元素实现（见表23）。"
+  },
+  {
+   "id": "dev-01",
+   "src": "Optionally, if the precise date is not known, or the dates concern a span of time, the <Date> element can be expressed without character content and the information can be specified by attributes. This can be expressed by means of one or more of the following attribute pairs:",
+   "ref": "如果精确日期未知，或者日期涉及一段时间，也可以选择让`<Date>`元素不含字符内容，而通过属性说明信息。可以使用以下一组或多组属性对表示："
+  },
+  {
+   "id": "dev-02",
+   "src": "a context is required according to the guidelines of the TBX-Basic specification",
+   "ref": "按照TBX-Basic规范的指南，必须提供语境。"
+  },
+  {
+   "id": "dev-03",
+   "src": "The term “shallow conformance with ISO MAF” is used for cases where the underlying data model of an annotation scheme differs from the data model defined by this document and yet its serialization is directly or indirectly valid with respect to the Relax NG schema (RNG, RNC) or the XML Schema (XSD) defined by the TEI ODD that implements the principles defined in this document and thereby illustrates it (see Reference $[24]$ ).",
+   "ref": "如果标注方案的底层数据模型不同于本文件定义的模型，但其序列化仍可直接或间接通过相应模式验证，则称为“浅层符合ISO MAF”。这里的模式是实现并示例说明本文件原则的TEI ODD所定义的RELAX NG模式（RNG、RNC）或XML Schema（XSD），见参考文献[24]。"
+  },
+  {
+   "id": "dev-04",
+   "src": "— adding a long modifier to a subject or predicative sentence;",
+   "ref": "— 给主语或述谓句加上很长的修饰语；"
+  },
+  {
+   "id": "dev-05",
+   "src": "No: The type of data shown in the screen can differ depending on the sort of data you select in the display.",
+   "ref": "不推荐写法：屏幕中显示的数据类型可能有所不同，具体取决于您在显示界面中选择的数据种类。"
+  },
+  {
+   "id": "dev-06",
+   "src": "the formats in which documents are available and the formats the terminology extraction tool can handle limit the amount of text that can be included in a text corpus",
+   "ref": "可获取文档的格式，以及术语数据抽取工具能够处理的格式，限制了可纳入文本语料库的文本数量。"
+  },
+  {
+   "id": "dev-07",
+   "src": "Such models are defined independently of any specific formats and ensure that an implementer has the necessary conceptual instrument with which to design and compare formats with regard to their degrees of interoperability.",
+   "ref": "这些模型在定义时不依赖任何特定格式，并能确保实施者具备必要的概念工具，使其能够从互操作程度这一角度设计和比较各种格式。"
+  },
+  {
+   "id": "dev-08",
+   "src": "A translation of the source language in the <Quote> element can be encoded through the following child element:",
+   "ref": "`<Quote>`元素中源语言内容的翻译，可以通过以下子元素编码："
+  },
+  {
+   "id": "dev-09",
+   "src": "The <Def> element allows mixed data enabling the text literal (character content) to be contained within the <Def> element itself. See 6.3.6 for a description of the <DefRep> element, which provides an alternative approach for managing the text literal. Within an LBX <LexicalResource> or <Lexicon> element, the consistent use of <Def> or <DefRep> for character content is a best practice.",
+   "ref": "`<Def>`元素允许混合数据，因此文字内容（字符内容）可以直接包含在`<Def>`元素中。`<DefRep>`元素提供另一种管理文字内容的方法，其说明见6.3.6。在一个LBX的`<LexicalResource>`或`<Lexicon>`元素内部，始终一致地使用`<Def>`或`<DefRep>`承载字符内容，是最佳实践。"
+  },
+  {
+   "id": "dev-10",
+   "src": "— <Animacy> to indicate the grammatical animacy (if relevant) of the lexical item or one of its inflected forms (e.g. in Russian);",
+   "ref": "— `<Animacy>`：表示词汇单位或其某个屈折形式的有生性（如适用），例如俄语中的有生性；"
+  },
+  {
+   "id": "dev-11",
+   "src": "The term ‘Own Communication Management' has been introduced[6],[7] for describing the communicative activity of a speaker relating to the management, planning, and execution of his/her own speech production. This activity is indispensable in the description of spoken dialogue, and is illustrated by the occurrence of speech-editing acts such as (self-)repairs and restarts.",
+   "ref": "引入了“自我交际管理”一词[6],[7]，用于描述讲话者在自身言语生成过程中所进行的管理、规划和执行有关的交际活动。这种活动在口语对话的描述中不可或缺，其典型表现为言语编辑行为，例如（自我）修正与重新起说。"
+  },
+  {
+   "id": "dev-12",
+   "src": "Yes: He recommends that the Immigration Authority reject her application.",
+   "ref": "推荐写法：他建议移民管理机关拒绝她的申请。"
+  },
+  {
+   "id": "dev-13",
+   "src": "Camel case code: metonymy \n\nDefinition: Like metaphor, metonymy is another process based in human cognition which is reflected in language and leads to synchronic lexical polysemy. In metonymy, one vehicle entity provides mental access to a target entity within a single domain by highlighting different aspects of part-whole relationships (meronymy). \n\nSource: Adapted from Reference [12]. \n\nExample: Mixtepec-Mixtec \n\nI. nuu 'face (of a person or animal)' > 'the front (of a person or animal)' \n\nII. nuu ‘the front (of a person or animal)’ > ‘in front (of a person or animal)’",
+   "ref": "驼峰式代码：metonymy\n\n定义：与隐喻一样，转喻也是一种基于人类认知、反映在语言中并导致共时词汇多义性的过程。转喻在同一概念域内，通过突出部分—整体关系的不同方面，以一个作为媒介的实体，引导人们在认知上指向目标实体。\n\n来源：改编自参考文献[12]。\n\n示例：Mixtepec-Mixtec语\n\nI. nuu ‘人或动物的脸’ > ‘人或动物的正面’\n\nII. nuu ‘人或动物的正面’ > ‘在人或动物前面’"
+  },
+  {
+   "id": "dev-14",
+   "src": "Camel case code: calque \n\nDefinition: A loanword in which only the meaning is borrowed with the term being literally translated into the borrowing language. \n\nSource: Reference [5]. \n\nExample: Spanish rascacielos (rasca 'scratch', 'scrape' + cielos 'sky') from English skyscraper \n\nAlternate term: loan translation, semantic loan",
+   "ref": "驼峰式代码：calque\n\n定义：一种只借入意义、通过将原词语直译成借入语而形成的借词。\n\n来源：参考文献[5]。\n\n示例：西班牙语rascacielos（rasca“抓、刮”+ cielos“天空”）来自英语skyscraper。\n\n其他术语：借译、语义借用"
+  },
+  {
+   "id": "dev-15",
+   "src": "Morphosyntactic annotations provide an important layer of linguistic information in a document. This document is based on a metamodel that draws a clear distinction between two levels of description:",
+   "ref": "形态句法标注为文档提供重要的语言信息层。本文件基于一个明确区分以下两个描述层次的元模型："
+  },
+  {
+   "id": "dev-16",
+   "src": "Table 23 — Etymology class\n\n\n<table><tr><td>LMF class</td><td>LBX construct</td></tr><tr><td>/Etymology/</td><td></td></tr></table>",
+   "ref": "表23——`Etymology`类\n\n| LMF类 | LBX结构 |\n| --- | --- |\n| `/Etymology/` |  |"
+  },
+  {
+   "id": "dev-17",
+   "src": "LBX provides the following child element for the description of definition information:",
+   "ref": "LBX提供以下子元素来描述定义信息："
+  },
+  {
+   "id": "dev-18",
+   "src": "— Any number of annotation documents containing nodes, edges and feature structures associated with some or all of the nodes and/or edges in a directed graph. All nodes reference either a base segmentation document (in which case the node has no outgoing edges) or other nodes in the same or other annotation documents via edges. (See 3.3.3).",
+   "ref": "——任意数量的标注文档，内含有向图的节点和边，以及与其中部分或全部节点和／或边关联的特征结构。所有节点要么引用基础切分文档（此时没有出边），要么通过边引用同一文档或其他标注文档中的节点（见3.3.3）。"
+  },
+  {
+   "id": "dev-19",
+   "src": "— the level of tokens (representing the surface segmentation of the source);",
+   "ref": "— 词元层：表示源数据的表层切分；"
+  },
+  {
+   "id": "dev-20",
+   "src": "One view of lexical semantics postulates that word senses can be associated with concepts and, in particular, that different senses of a word are often characterized by different semantic classes associated with the syntactic object.",
+   "ref": "词汇语义学的一种观点认为，词义可与概念相关联；具体而言，一个词的不同词义往往可通过与其句法宾语相关联的不同语义类别来刻画。"
+  },
+  {
+   "id": "dev-21",
+   "src": "Note: It should be noted that while there is theoretical overlap between the ideas, the term “blending” with regards to this particular word formation process should not be attributed to the conceptual blending theory developed in References $[8]$ and $[9]$ .",
+   "ref": "注：应注意，尽管相关概念在理论上有所重叠，此处用于这一特定构词过程的“混成”一词不宜归于参考文献[8]和[9]所提出的概念整合理论。"
+  },
+  {
+   "id": "dev-22",
+   "src": "— ISO Online browsing platform: available at https://www.iso.org/obp",
+   "ref": "— ISO在线浏览平台：https://www.iso.org/obp。"
+  },
+  {
+   "id": "dev-23",
+   "src": "co-located with 13th Extended Semantic Web Conference (ESWC 2016)",
+   "ref": "该研讨会与第13届扩展语义网会议（ESWC 2016）同地举行"
+  }
+ ],
+ "test": [
+  {
+   "id": "test-00",
+   "src": "The <Lang> element shall be used to encode the explicit descriptive reference to the language associated with an etymon. A @norm attribute can be used to point to a standard representation of the corresponding language or language family in compliance with BCP 47.",
+   "ref": "应使用`<Lang>`元素，编码用于明确指称源词所属语言的描述信息。可以用`@norm`属性指向相应语言或语族的规范表示，该表示符合BCP 47。"
+  },
+  {
+   "id": "test-01",
+   "src": "The 3C rules are applicable to any language, and are used in many writing guidelines for plain languages and controlled languages.",
+   "ref": "3C原则适用于任何语言，并已用于许多简明语言和受控语言写作指南。"
+  },
+  {
+   "id": "test-02",
+   "src": "The historical phonological process by which phone becomes less constricted.",
+   "ref": "弱化指某个音在历时变化中发音气流受阻程度减小的过程。"
+  },
+  {
+   "id": "test-03",
+   "src": "Depending on design goals, the FormRepresentation class in LBX shall be serialized by means of a general <FormRep> element derived from the FormRepresentation class, or by elements derived from FormRepresentation subclasses that correspond to the lexical environment of the Form subclasses (see Table 12).",
+   "ref": "根据设计目标，在LBX中，应通过派生自FormRepresentation类的通用<FormRep>元素，或通过派生自其子类、且与Form子类所处词汇环境相对应的元素，对FormRepresentation类进行序列化（见表12）。"
+  },
+  {
+   "id": "test-04",
+   "src": "This document describes an extension to ISO 24613-1 and ISO 24613-2 to support the development of detailed descriptions of common etymological phenomena and/or diachronic information with respect to lexical entries in born-digital and/or retro-digitized lexicons. It provides both a meta-model for such an extension as well as the relevant data categories.",
+   "ref": "本文件描述了对ISO 24613-1和ISO 24613-2的扩展，用于详细描述直接以数字形式编制的辞典和／或经回溯数字化的辞典中词条的常见词源现象及／或历时信息。本文件同时提供这一扩展的元模型和相关数据类别。"
+  },
+  {
+   "id": "test-05",
+   "src": "Citations of web-accessible digital language resources should be accompanied by a PID that resolves either to a URI for the resource itself or to a metadata record describing the resource. The latter option can be used if the resource itself cannot be made (immediately) available or in case of collections, in which case the metadata record should contain the identifiers for its constituents if available.",
+   "ref": "引用可在线访问的数字语言资源时，宜附上解析为资源本身URI或资源描述元数据记录的PID。当资源本身不能立即提供或所引对象是集合时，可采用后一方式；在组成资源标识符可获得时，元数据记录宜包含这些标识符。"
+  },
+  {
+   "id": "test-06",
+   "src": "— GlobalNotationType, a simple type enumerating the set of notations used across all lexicons;",
+   "ref": "— `GlobalNotationType`：枚举所有词库所使用的记法集合的简单类型；"
+  },
+  {
+   "id": "test-07",
+   "src": "— the annotation scheme in question follows the data model defined by this document;",
+   "ref": "— 该标注方案遵循本文件定义的数据模型；"
+  },
+  {
+   "id": "test-08",
+   "src": "Where applicable, the camel case form should be used in utilizing the features as a value for the attribute type in declaring the process of an Etymology or EtyLink.",
+   "ref": "在适用的情况下，用这些特征作为type属性值来声明Etymology或EtyLink的过程时，宜采用驼峰式形式。"
+  },
+  {
+   "id": "test-09",
+   "src": "People should use plain, concise and understandable language because so many of their counterparts are not good at English and stick to their own language.",
+   "ref": "人们应使用简明、简洁、易于理解的语言，因为许多交流对象并不擅长英语，并坚持使用自己的语言。"
+  },
+  {
+   "id": "test-10",
+   "src": "The option to add parameters to the URI in a query in order to transfer extra information to the remote web server.",
+   "ref": "可在URI的查询部分添加参数，以便向远程Web服务器传输额外信息。"
+  },
+  {
+   "id": "test-11",
+   "src": "Definition Category of dialogue acts by which the sender discusses or reports on his processing of previous dialogue contributions.",
+   "ref": "定义：发送者用来讨论或报告自己对先前对话贡献的处理情况的一类对话行为。"
+  },
+  {
+   "id": "test-12",
+   "src": "For the purposes of this document, the terms and definitions given in ISO 24613-1 and ISO 24613-3 apply.",
+   "ref": "本文件适用ISO 24613-1和ISO 24613-3给出的术语和定义。"
+  },
+  {
+   "id": "test-13",
+   "src": "While the <drLink> structure allows more fine-grained annotations than <rhetoricalLink> structures, the latter possibility remains an option that can be used in situations where fine-grained annotation of rhetorical relations is not considered important.",
+   "ref": "虽然<drLink>支持更细粒度的标注，但在不重视修辞关系细粒度标注的场合，仍可选用<rhetoricalLink>。"
+  },
+  {
+   "id": "test-14",
+   "src": "## 3.15\n\n## morphosyntactic tagset\n\ncomprehensive set of morphosyntactic tags (3.14) used for the morphosyntactic description of a language",
+   "ref": "3.15 形态句法标记集\n用于描述某种语言形态句法性质的一套完整的形态句法标记（3.14）。"
+  },
+  {
+   "id": "test-15",
+   "src": "It is possible that the writing rules of this document overlap with the rules of plain languages and controlled languages (such as ASD-STE100 $^{[3]}$ ), but it also includes other detailed rules. This is to be able to address various languages in detail. The writing rules are not based solely on one language, as is the traditional practice, but instead by comparing English with a linguistically different language such as Japanese.",
+   "ref": "本文件的写作规则可能与简明语言及受控语言（如ASD-STE100[3]）的规则有所重合，但也包含其他更细致的规则，以便具体处理不同语言的情况。与传统做法不同，这些写作规则并非只以一种语言为基础，而是通过比较英语与日语等在语言特点上不同于英语的语言而形成。"
+  },
+  {
+   "id": "test-16",
+   "src": "A choice group in XSD schemas allows a choice of elements to be made in the structure of an instance document (i.e. lexicon). When used in conjunction with namespaces, the choice can be used to determine the language of interest for the feature structures. Elements in the choice group reference a URI consisting of a relevant language namespace using the convention described above followed by the name of a target element. The below example shows a choice to be made among Arabic, Russian, French, Spanish, and Zulu grammatical features.",
+   "ref": "XSD模式中的选择组，允许在实例文档（即词库）的结构中选择元素。与命名空间结合使用时，这种选择可以用来确定特征结构所涉及的语言。选择组中的元素引用一个URI：它由按照上述约定得到的相关语言命名空间，后接目标元素名称组成。\n\n下面的示例展示如何在阿拉伯语、俄语、法语、西班牙语和祖鲁语的语法特征之间作出选择。"
+  },
+  {
+   "id": "test-17",
+   "src": "7.2.3 BSG Rule 1.3: Divide a compound sentence that does not share subjects and predicates.",
+   "ref": "7.2.3 BSG规则1.3：将不共用主语和谓语的并列句拆开。"
+  },
+  {
+   "id": "test-18",
+   "src": "Manner is abstract, whereas instrument is concrete. The latter also differentiates instrument from means and method.",
+   "ref": "方式是抽象的，而工具是具体的。工具具有具体性，这一特征也使其区别于手段和方法。"
+  },
+  {
+   "id": "test-19",
+   "src": "## 3.25\n\n## script conversion\n\nrepresenting graphic characters $(3.20)$ from a source script $(3.26)$ by the graphic characters of a target script, most commonly by romanization $(3.31)$ \n\nNote 1 to entry: The two basic methods of conversion of a system of writing are transliteration (3.24) and transcription (3.23). The use of the terms “source script” and “target script” in transliteration is analogous to the terms “source language” and “target language” in translation. \n\n[SOURCE: ISO 15919:2001, 4.1., modified — “script” used as attribute of the main term.]",
+   "ref": "3.25 文字体系转换\n用目标文字体系的书写字符表示源文字体系（3.26）的书写字符（3.20），最常见的方式是罗马字母转写（3.31）。\n注1：转换书写系统的两种基本方法是转字（3.24）和转写（3.23）。转字中的“源文字体系”和“目标文字体系”，类比翻译中的“源语言”和“目标语言”。\n[来源：ISO 15919:2001，4.1，有修改——在主术语中采用“script”作为修饰语。]"
+  }
+ ],
+ "reserve": [
+  {
+   "id": "reserve-00",
+   "src": "NOTE 1 Algorithmic conformance can involve information loss. This is why documentation is a crucial condition for claiming algorithmic conformance with ISO MAF.",
+   "ref": "注1：算法符合性可能涉及信息损失。因此，提供文档说明是声称在算法上符合ISO MAF的关键条件。"
+  },
+  {
+   "id": "reserve-01",
+   "src": "one of the essential and functional constituents in a clause that identifies the participants in the process referred to by a lexeme",
+   "ref": "分句中具有语法功能的必要成分之一，用于标识词位所指过程中的参与者。"
+  },
+  {
+   "id": "reserve-02",
+   "src": "In addition, if a text corpus resource consists of previously published texts and corresponding metadata are available, these texts and their parts can, if appropriate, also be referenced using customary conventions for indirect citation.",
+   "ref": "此外，如果文本语料库由先前出版的文本组成，且有相应元数据，那么在适当情况下，也可按间接引用的通常惯例引用这些文本及其组件。"
+  },
+  {
+   "id": "reserve-03",
+   "src": "(a) it clearly separates form from function by removing any oblique reference to syntactic criteria for the identification of such acts;",
+   "ref": "（a）该名称不再间接暗示应依据句法标准识别这类行为，从而明确区分形式与功能；"
+  },
+  {
+   "id": "reserve-04",
+   "src": "Figure 25 — Sequence of tokens corresponding to a single word-form (a date) without a dictionary representation",
+   "ref": "图25——与单个词形（日期）对应的词元序列，该词形在辞典中没有对应表示"
+  },
+  {
+   "id": "reserve-05",
+   "src": "7.6.2 BSG Rule 5.2: Differentiate nouns/verbs appropriately, e.g. between weak verbs and strong verbs, or German-origin words and Latin-origin words (similar to the relation between native Japanese words and Chinese-origin words).",
+   "ref": "7.6.2 BSG规则5.2：恰当区分不同的名词或动词，例如区分弱动词与强动词，或区分德语源词与拉丁语源词（类似于日语固有词与汉语借词之间的关系）。"
+  },
+  {
+   "id": "reserve-06",
+   "src": "No: The rest of the existing documents such as brochures, catalogues, training materials, service manuals, owner's manuals and specifications are further important resources.",
+   "ref": "不推荐写法：其余现有文件，例如宣传册、产品目录、培训资料、维修手册、用户手册和规格说明书，也都是重要资源。"
+  },
+  {
+   "id": "reserve-07",
+   "src": "Yes: He hurried to the baggage claim and frustratingly waited for his baggage while the other passengers were already picking up theirs.",
+   "ref": "推荐写法：他匆忙赶到行李提取处，焦躁地等着自己的行李，而其他旅客已经在领取各自的行李了。"
+  },
+  {
+   "id": "reserve-08",
+   "src": "the various descriptors used, either in the form of formal features and feature values, or directly as objects in a representation that is expressed, for instance, in XML.",
+   "ref": "这些描述项既可表达为形式化特征及特征值，也可直接作为对象出现在以XML等形式表达的表示结构中。"
+  },
+  {
+   "id": "reserve-09",
+   "src": "By making the language as plain as possible, these counterparts will be able to understand it, and they will be able to apply it to machine translation.",
+   "ref": "尽可能使语言浅显易懂，这些交往对象就能够理解内容，也能够用机器翻译来处理这些内容。"
+  },
+  {
+   "id": "reserve-10",
+   "src": "This annex presents some of the information specified by the TEI Guidelines (see Reference $[31]$ , version 4.7.0 and later) concerning the use of “datcat” attributes (specifically, on the att.datcat class (see Reference $[25]$ ), used to handle references to externally defined data category repositories.",
+   "ref": "本附录介绍TEI指南4.7.0及以后版本中有关“datcat”属性的部分规定，见参考文献[31]。具体而言，这些属性由`att.datcat`类提供，用于引用外部定义的数据类别库，见参考文献[25]。"
+  },
+  {
+   "id": "reserve-11",
+   "src": "Camel case code: widening \n\nDefinition: The process of semantic change where over time a term is used to refer to a more general aspect of its original meaning. \n\nExample: The English word camp (n) originally pertained to military specific location with open, level space but has generalized to non-military senses by the 1580's. \n\nAlternate term: broadening, extension, generalization, hypernymic shift",
+   "ref": "驼峰式代码：widening\n\n定义：一种语义变化过程，词语随时间转而用于指称比原义更一般的方面。\n\n示例：英语名词camp原先专指空间开阔、地面平坦的军事地点；到16世纪80年代，其词义已经扩展到非军事用法。\n\n其他术语：扩展、引申、泛化、向上义转变"
+  },
+  {
+   "id": "reserve-12",
+   "src": "set of concepts structured according to the relations among them",
+   "ref": "按概念之间的关系组织起来的概念集合"
+  },
+  {
+   "id": "reserve-13",
+   "src": "- @entryID of datatype xs:ID as a unique identifier for an entry; as a best practice, the id should be a URI and be unique within a language resource; @xml:ID can be used in place of @entryID when there is a design intent to make the entry accessible on the web;",
+   "ref": "— `@entryID`：数据类型为`xs:ID`，作为词条的唯一标识符。最佳实践是将其设为URI，并使其在一个语言资源内唯一。如果设计目标是使词条能够通过网络访问，可以用`@xml:ID`替代`@entryID`；"
+  },
+  {
+   "id": "reserve-14",
+   "src": "7.5.1 BSG Rule 4.1: Add a modifier or modifying phrase just before the word to be modified.",
+   "ref": "7.5.1 BSG规则4.1：将修饰语或修饰短语放在紧邻被修饰词的前面。"
+  },
+  {
+   "id": "reserve-15",
+   "src": "In linguistics, coercion occurs when the grammatical context causes the language-user to reinterpret all or parts of the semantic and/or formal features of a lexeme that appear in that context.",
+   "ref": "在语言学中，“强制”指语法语境促使语言使用者重新解释该语境中某个词位的全部或部分语义特征和／或形式特征的现象。"
+  }
+ ]
+}

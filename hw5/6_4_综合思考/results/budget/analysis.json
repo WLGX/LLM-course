@@ -1,0 +1,48 @@
+{
+ "E1": {
+  "n": 16,
+  "delivered": 15,
+  "delivered_pass": 15,
+  "delivered_pass_rate": 1.0,
+  "false_accept": 0,
+  "rejected": 1,
+  "false_reject": 1,
+  "tok": 8411,
+  "lat_s": 47.6,
+  "stops": {
+   "验证通过": 15,
+   "修订后交付": 0,
+   "无合格候选": 0,
+   "规则检查失败": 1,
+   "预算不足": 0,
+   "超时": 0
+  }
+ },
+ "E2": {
+  "n": 10,
+  "delivered": 10,
+  "delivered_pass": 7,
+  "delivered_pass_rate": 0.7,
+  "false_accept": 3,
+  "rejected": 0,
+  "false_reject": 0,
+  "tok": 4544,
+  "lat_s": 30.4,
+  "stops": {
+   "验证通过": 10,
+   "修订后交付": 0,
+   "无合格候选": 0,
+   "规则检查失败": 0,
+   "预算不足": 0,
+   "超时": 0
+  }
+ },
+ "delivered_quality_fisher_p": 0.0522,
+ "note": "小样本(n=16/10)，p 值仅作信号强度参考",
+ "budget": {
+  "total_E1": 11000,
+  "used_E1": 8411,
+  "total_E2": 6875,
+  "used_E2": 4544
+ }
+}

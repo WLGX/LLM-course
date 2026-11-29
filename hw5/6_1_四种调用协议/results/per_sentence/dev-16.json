@@ -1,0 +1,153 @@
+{
+ "id": "dev-16",
+ "src": "Table 23 — Etymology class\n\n\n<table><tr><td>LMF class</td><td>LBX construct</td></tr><tr><td>/Etymology/</td><td></td></tr></table>",
+ "ref": "表23——`Etymology`类\n\n| LMF类 | LBX结构 |\n| --- | --- |\n| `/Etymology/` |  |",
+ "p1": {
+  "out": "表 23 — 词源类\n\n\n<table><tr><td>LMF 类</td><td>LBX 构造</td></tr><tr><td>/Etymology/</td><td></td></tr></table>"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"Table\", \"translation\": \"表\"}, {\"term\": \"Etymology class\", \"translation\": \"词源类\"}, {\"term\": \"LMF class\", \"translation\": \"LMF类\"}, {\"term\": \"LBX construct\", \"translation\": \"LBX构造\"}, {\"term\": \"/Etymology/\", \"translation\": \"/Etymology/\"}], \"numbers\": [{\"number\": \"23\", \"unit\": \"\"}], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "表 23 — 词源类\n\n\n<table><tr><td>LMF类</td><td>LBX构造</td></tr><tr><td>/Etymology/</td><td></td></tr></table>"
+ },
+ "p3": {
+  "candidates": [
+   "表 23 — 词源类\n\n<table><tr><td>LMF 类</td><td>LBX 构造</td></tr><tr><td>/Etymology/</td><td></td></tr></table>",
+   "表 23 — 词源类\n\n\n<table><tr><td>LMF 类</td><td>LBX 构造</td></tr><tr><td>/Etymology/</td><td></td></tr></table>",
+   "表 23 — 词源类\n\n<table><tr><td>LMF 类</td><td>LBX 构造</td></tr><tr><td>/Etymology/</td><td></td></tr></table>",
+   "表 23 — 词源类\n\n\n<table><tr><td>LMF 类</td><td>LBX 构造</td></tr><tr><td>/Etymology/</td><td></td></tr></table>"
+  ],
+  "agg_out": "表 23 — 词源类\n\n<table><tr><td>LMF 类</td><td>LBX 构造</td></tr><tr><td>/Etymology/</td><td></td></tr></table>"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "表 23 — 词源类\n\n<table><tr><td>LMF 类</td><td>LBX 构造</td></tr><tr><td>/Etymology/</td><td></td></tr></table>"
+ },
+ "p5": {
+  "queries": [
+   "Etymology",
+   "class",
+   "LMF",
+   "LBX",
+   "construct"
+  ],
+  "hits": {},
+  "out": "表 23 — 词源类\n\n\n<table><tr><td>LMF 类</td><td>LBX 构造</td></tr><tr><td>/Etymology/</td><td></td></tr></table>"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"完整传达源句与表格内容，术语与结构一致，无关键约束丢失。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"完整传达源句与表格内容，术语与结构一致，无关键约束丢失。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"完整传达源句与表格内容，术语与结构一致，无关键约束丢失。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"完整传达源句与表格内容，术语与结构一致，无关键约束丢失。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"完整传达源句与表格内容，术语与结构一致，无关键约束丢失。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"完整传达源句与表格内容，术语与结构一致，无关键约束丢失。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"完整传达源句与表格内容，术语与结构一致，无关键约束丢失。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"完整传达源句与表格内容，术语与结构一致，无关键约束丢失。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"完整传达源句与表格内容，术语与结构一致，无关键约束丢失。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "完整传达源句与表格内容，术语与结构一致，无关键约束丢失。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "完整传达源句与表格内容，术语与结构一致，无关键约束丢失。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "完整传达源句与表格内容，术语与结构一致，无关键约束丢失。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "完整传达源句与表格内容，术语与结构一致，无关键约束丢失。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "完整传达源句与表格内容，术语与结构一致，无关键约束丢失。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "完整传达源句与表格内容，术语与结构一致，无关键约束丢失。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "完整传达源句与表格内容，术语与结构一致，无关键约束丢失。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "完整传达源句与表格内容，术语与结构一致，无关键约束丢失。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "完整传达源句与表格内容，术语与结构一致，无关键约束丢失。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 142,
+   "tokens_out": 51,
+   "latency_ms": 917,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 413,
+   "tokens_out": 180,
+   "latency_ms": 2330,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 851,
+   "tokens_out": 255,
+   "latency_ms": 5106,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 398,
+   "tokens_out": 73,
+   "latency_ms": 1286,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 268,
+   "tokens_out": 74,
+   "latency_ms": 1903,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 750,
+   "tokens_out": 344,
+   "latency_ms": 1789,
+   "retries": 0
+  }
+ }
+}

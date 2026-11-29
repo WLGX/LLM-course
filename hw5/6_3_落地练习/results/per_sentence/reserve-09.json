@@ -1,0 +1,98 @@
+{
+ "id": "reserve-09",
+ "src": "By making the language as plain as possible, these counterparts will be able to understand it, and they will be able to apply it to machine translation.",
+ "ref": "尽可能使语言浅显易懂，这些交往对象就能够理解内容，也能够用机器翻译来处理这些内容。",
+ "n_cand": 3,
+ "baseline": {
+  "out": "通过尽可能使语言简明，这些对应方将能够理解它，并能将其应用于机器翻译。",
+  "delivered": true
+ },
+ "system": {
+  "candidates": [
+   "通过尽可能使语言简明，这些对应人员将能够理解它，并将其应用于机器翻译。",
+   "通过尽可能使语言简明，这些对应人员将能够理解它，并能够将其应用于机器翻译。",
+   "通过尽可能使语言简明，这些对应人员将能够理解它，并能够将其应用于机器翻译。"
+  ],
+  "rule_flags": [
+   [],
+   [],
+   []
+  ],
+  "rule_warnings": [
+   [],
+   [],
+   []
+  ],
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "delivered": true,
+  "out": "通过尽可能使语言简明，这些对应人员将能够理解它，并将其应用于机器翻译。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"base\", \"verdict\": \"pass\", \"reason\": \"忠实传达源句全部语义，无关键约束遗漏，表达基本通顺。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，术语与情态均正确传达。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，两个“能够”对应源句两处 will be able to，无错误。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"与 c2 相同，语义完整准确，无关键约束遗漏。\"},\n  {\"id\": \"sys\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，忠实传达源句全部关键信息。\"}\n]",
+  "parsed": [
+   {
+    "id": "base",
+    "verdict": "pass",
+    "reason": "忠实传达源句全部语义，无关键约束遗漏，表达基本通顺。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "语义完整准确，术语与情态均正确传达。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "语义完整准确，两个“能够”对应源句两处 will be able to，无错误。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "与 c2 相同，语义完整准确，无关键约束遗漏。"
+   },
+   {
+    "id": "sys",
+    "verdict": "pass",
+    "reason": "语义完整准确，忠实传达源句全部关键信息。"
+   }
+  ]
+ },
+ "cost": {
+  "baseline": {
+   "calls": 1,
+   "tokens_in": 125,
+   "tokens_out": 20,
+   "latency_ms": 753
+  },
+  "system": {
+   "calls": 4,
+   "tokens_in": 567,
+   "tokens_out": 116,
+   "latency_ms": 3853
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 350,
+   "tokens_out": 177,
+   "latency_ms": 1177
+  }
+ }
+}

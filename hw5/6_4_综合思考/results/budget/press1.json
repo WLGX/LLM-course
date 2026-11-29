@@ -1,0 +1,543 @@
+{
+ "reserve-02": {
+  "id": "reserve-02",
+  "value": "高",
+  "actions": [
+   "gen1",
+   "gen2",
+   "gen3",
+   "verify"
+  ],
+  "stop": "验证通过",
+  "tok_spent": 825,
+  "lat_ms": 4735,
+  "delivered": "此外，如果文本语料资源由先前出版的文本组成，且相应的元数据可获得，则在适当情况下，这些文本及其部分也可采用惯用的间接引用惯例进行引用。",
+  "signals": {
+   "rule_flags": [
+    [],
+    [],
+    []
+   ],
+   "rule_warnings": [
+    [],
+    [],
+    []
+   ],
+   "verdicts": [
+    {
+     "id": 1,
+     "verdict": "pass",
+     "issues": []
+    },
+    {
+     "id": 2,
+     "verdict": "pass",
+     "issues": []
+    },
+    {
+     "id": 3,
+     "verdict": "pass",
+     "issues": []
+    }
+   ]
+  },
+  "cands": [
+   "此外，如果文本语料资源由先前出版的文本组成，且相应的元数据可获得，则在适当情况下，这些文本及其部分也可采用惯用的间接引用惯例进行引用。",
+   "此外，如果文本语料资源由先前出版的文本组成，且相应的元数据可获得，则在适当情况下，这些文本及其部分也可采用间接引用的惯常做法进行引用。",
+   "此外，若文本语料资源由先前出版的文本组成且相应元数据可用，则在适当情况下，这些文本及其部分也可采用间接引用的惯常做法加以引用。"
+  ],
+  "judge": {
+   "1": "pass"
+  },
+  "src_len": 238
+ },
+ "reserve-05": {
+  "id": "reserve-05",
+  "value": "高",
+  "actions": [
+   "gen1",
+   "gen2",
+   "gen3",
+   "verify"
+  ],
+  "stop": "验证通过",
+  "tok_spent": 937,
+  "lat_ms": 5335,
+  "delivered": "7.6.2 BSG 规则 5.2：恰当区分名词/动词，例如区分弱变化动词与强变化动词，或区分德语源词与拉丁语源词（类似于日语固有词与汉语源词之间的关系）。",
+  "signals": {
+   "rule_flags": [
+    [],
+    [],
+    []
+   ],
+   "rule_warnings": [
+    [],
+    [],
+    []
+   ],
+   "verdicts": [
+    {
+     "id": 1,
+     "verdict": "pass",
+     "issues": []
+    },
+    {
+     "id": 2,
+     "verdict": "pass",
+     "issues": []
+    },
+    {
+     "id": 3,
+     "verdict": "pass",
+     "issues": []
+    }
+   ]
+  },
+  "cands": [
+   "7.6.2 BSG 规则 5.2：恰当区分名词/动词，例如区分弱变化动词与强变化动词，或区分德语源词与拉丁语源词（类似于日语固有词与汉语源词之间的关系）。",
+   "7.6.2 BSG规则5.2：恰当区分名词/动词，例如区分弱动词与强动词，或区分德语源词与拉丁语源词（类似于日语固有词与汉语源词之间的关系）。",
+   "7.6.2 BSG规则5.2：恰当区分名词/动词，例如区分弱动词与强动词，或区分德语源词与拉丁语源词（类似于日语固有词与汉语源词之间的关系）。"
+  ],
+  "judge": {
+   "1": "pass"
+  },
+  "src_len": 230
+ },
+ "reserve-10": {
+  "id": "reserve-10",
+  "value": "高",
+  "actions": [
+   "gen1",
+   "gen2",
+   "gen3",
+   "verify"
+  ],
+  "stop": "验证通过",
+  "tok_spent": 1183,
+  "lat_ms": 5609,
+  "delivered": "本附录给出了TEI指南（参见参考文献$[31]$，4.7.0版及以后版本）中规定的部分信息，涉及“datcat”属性的使用（具体而言，是关于att.datcat类（参见参考文献$[25]$）的使用，该类用于处理对外部定义的数据类别存储库的引用。",
+  "signals": {
+   "rule_flags": [
+    [],
+    [],
+    []
+   ],
+   "rule_warnings": [
+    [
+     "英文残留:datcat,datcat"
+    ],
+    [
+     "英文残留:datcat,datcat"
+    ],
+    [
+     "英文残留:datcat,datcat"
+    ]
+   ],
+   "verdicts": [
+    {
+     "id": 1,
+     "verdict": "fail",
+     "issues": [
+      "括号不匹配：末尾缺少右括号",
+      "漏译“specifically, on the att.datcat class”中的“on”所表达的“关于/针对”关系，且未译出“该类”的指代衔接"
+     ]
+    },
+    {
+     "id": 2,
+     "verdict": "pass",
+     "issues": []
+    },
+    {
+     "id": 3,
+     "verdict": "pass",
+     "issues": []
+    }
+   ]
+  },
+  "cands": [
+   "本附录介绍了TEI指南（参见参考文献$[31]$，版本4.7.0及以后）中规定的部分信息，涉及“datcat”属性的使用（具体而言，关于att.datcat类（参见参考文献$[25]$），用于处理对外部定义的数据类别存储库的引用。",
+   "本附录给出了TEI指南（参见参考文献$[31]$，4.7.0版及以后版本）中规定的部分信息，涉及“datcat”属性的使用（具体而言，是关于att.datcat类（参见参考文献$[25]$）的使用，该类用于处理对外部定义的数据类别存储库的引用。",
+   "本附录介绍了TEI指南（参见参考文献$[31]$，版本4.7.0及以后）中规定的部分信息，涉及“datcat”属性的使用（具体而言，是关于att.datcat类（参见参考文献$[25]$），该类用于处理对外部定义的数据类别存储库的引用。"
+  ],
+  "judge": {
+   "1": "pass"
+  },
+  "src_len": 306
+ },
+ "reserve-11": {
+  "id": "reserve-11",
+  "value": "高",
+  "actions": [
+   "gen1",
+   "gen2",
+   "gen3"
+  ],
+  "stop": "规则检查失败",
+  "tok_spent": 740,
+  "lat_ms": 3868,
+  "delivered": null,
+  "signals": {
+   "rule_flags": [
+    [
+     "数字缺失:1580"
+    ],
+    [
+     "数字缺失:1580"
+    ],
+    [
+     "数字缺失:1580"
+    ]
+   ],
+   "rule_warnings": [
+    [],
+    [],
+    []
+   ]
+  },
+  "cands": [
+   "驼峰式代码：词义扩大\n\n定义：语义变化的过程，即一个词随时间推移被用来指代其原义中更为宽泛的方面。\n\n示例：英语单词camp（名词）最初指具有开阔平坦空间的军事特定地点，但到16世纪80年代已泛化出非军事含义。\n\n别称：词义扩大、延伸、泛化、上位词转移",
+   "驼峰式代码：拓宽\n\n定义：语义变化的过程，即随着时间的推移，一个术语被用来指代其原义中更为宽泛的方面。\n\n示例：英语单词camp（名词）最初指代具有开阔平坦空间的军事特定地点，但到16世纪80年代已泛化至非军事含义。\n\n别称：词义扩大、延伸、泛化、上位词转移",
+   "驼峰式代码：语义扩大\n\n定义：语义变化的过程，即随着时间的推移，一个术语被用来指代其原义中更为宽泛的方面。\n\n示例：英语单词 camp（名词）最初指具有开阔平坦场地的军事特定地点，但到16世纪80年代已泛化出非军事含义。\n\n别称：词义扩大、引申、泛化、上位词转移"
+  ],
+  "judge": {
+   "1": "pass",
+   "2": "pass",
+   "3": "pass"
+  },
+  "src_len": 403
+ },
+ "reserve-13": {
+  "id": "reserve-13",
+  "value": "高",
+  "actions": [
+   "gen1",
+   "gen2",
+   "gen3",
+   "verify"
+  ],
+  "stop": "验证通过",
+  "tok_spent": 1052,
+  "lat_ms": 4892,
+  "delivered": "- @entryID，其数据类型为 xs:ID，作为条目的唯一标识符；作为最佳实践，该 id 宜为 URI 且在语言资源内唯一；当设计意图是使条目可在网络上访问时，可使用 @xml:ID 代替 @entryID；",
+  "signals": {
+   "rule_flags": [
+    [],
+    [],
+    []
+   ],
+   "rule_warnings": [
+    [
+     "英文残留:entryID,entryID"
+    ],
+    [
+     "英文残留:entryID,entryID"
+    ],
+    [
+     "英文残留:entryID,entryID"
+    ]
+   ],
+   "verdicts": [
+    {
+     "id": 1,
+     "verdict": "pass",
+     "issues": []
+    },
+    {
+     "id": 2,
+     "verdict": "pass",
+     "issues": []
+    },
+    {
+     "id": 3,
+     "verdict": "pass",
+     "issues": []
+    }
+   ]
+  },
+  "cands": [
+   "- @entryID，其数据类型为 xs:ID，作为条目的唯一标识符；作为最佳实践，该 id 宜为 URI 且在语言资源内唯一；当设计意图是使条目可在网络上访问时，可使用 @xml:ID 代替 @entryID；",
+   "- @entryID，其数据类型为 xs:ID，作为条目的唯一标识符；作为最佳实践，该 id 宜为 URI 并且在语言资源内唯一；当设计意图是使条目可在网络上访问时，可使用 @xml:ID 代替 @entryID；",
+   "- @entryID，数据类型为 xs:ID，作为条目的唯一标识符；作为最佳实践，该 id 宜为 URI，并在语言资源内唯一；当设计意图是使条目可在 Web 上访问时，可使用 @xml:ID 代替 @entryID；"
+  ],
+  "judge": {
+   "1": "pass"
+  },
+  "src_len": 262
+ },
+ "reserve-00": {
+  "id": "reserve-00",
+  "value": "中",
+  "actions": [
+   "gen1",
+   "verify"
+  ],
+  "stop": "验证通过",
+  "tok_spent": 343,
+  "lat_ms": 2609,
+  "delivered": "注1：算法一致性可能涉及信息损失。这就是为什么文档是声称与ISO MAF算法一致的关键条件。",
+  "signals": {
+   "rule_flags": [
+    []
+   ],
+   "rule_warnings": [
+    []
+   ],
+   "verdicts": [
+    {
+     "id": 1,
+     "verdict": "pass",
+     "issues": []
+    }
+   ]
+  },
+  "cands": [
+   "注1：算法一致性可能涉及信息损失。这就是为什么文档是声称与ISO MAF算法一致的关键条件。"
+  ],
+  "judge": {
+   "1": "pass"
+  },
+  "src_len": 160
+ },
+ "reserve-06": {
+  "id": "reserve-06",
+  "value": "中",
+  "actions": [
+   "gen1",
+   "verify"
+  ],
+  "stop": "无合格候选",
+  "tok_spent": 430,
+  "lat_ms": 2241,
+  "delivered": null,
+  "signals": {
+   "rule_flags": [
+    []
+   ],
+   "rule_warnings": [
+    []
+   ],
+   "verdicts": [
+    {
+     "id": 1,
+     "verdict": "fail",
+     "issues": [
+      "开头“No:”被误译为“编号：”，源文此处应为否定词或编号标记，译文改变了语义",
+      "“further important resources”译为“进一步的重要资源”生硬，宜为“其他重要资源”或“进一步的重要资源”需确认，但“进一步”可能偏离原意"
+     ]
+    }
+   ]
+  },
+  "cands": [
+   "编号：现有文件中的其余资料，如宣传册、产品目录、培训材料、服务手册、用户手册和规格说明，是进一步的重要资源。"
+  ],
+  "reject_reasons": [
+   "候选1: 开头“No:”被误译为“编号：”，源文此处应为否定词或编号标记，译文改变了语义; “further important resources”译为“进一步的重要资源”生硬，宜为“其他重要资源”或“进一步的重要资源”需确认，但“进一步”可能偏离原意"
+  ],
+  "judge": {
+   "c1": "fail"
+  },
+  "src_len": 174
+ },
+ "reserve-07": {
+  "id": "reserve-07",
+  "value": "中",
+  "actions": [
+   "gen1",
+   "verify"
+  ],
+  "stop": "验证通过",
+  "tok_spent": 333,
+  "lat_ms": 1955,
+  "delivered": "是的：他急忙赶到行李提取处，沮丧地等着自己的行李，而其他乘客已经在取他们的行李了。",
+  "signals": {
+   "rule_flags": [
+    []
+   ],
+   "rule_warnings": [
+    []
+   ],
+   "verdicts": [
+    {
+     "id": 1,
+     "verdict": "pass",
+     "issues": []
+    }
+   ]
+  },
+  "cands": [
+   "是的：他急忙赶到行李提取处，沮丧地等着自己的行李，而其他乘客已经在取他们的行李了。"
+  ],
+  "judge": {
+   "1": "pass"
+  },
+  "src_len": 136
+ },
+ "reserve-08": {
+  "id": "reserve-08",
+  "value": "中",
+  "actions": [
+   "gen1",
+   "verify"
+  ],
+  "stop": "无合格候选",
+  "tok_spent": 402,
+  "lat_ms": 2155,
+  "delivered": null,
+  "signals": {
+   "rule_flags": [
+    []
+   ],
+   "rule_warnings": [
+    []
+   ],
+   "verdicts": [
+    {
+     "id": "1-1",
+     "verdict": "fail",
+     "issues": [
+      "增译：末尾“均应如此”在源句中无对应内容",
+      "结构不完整：源句为名词短语片段，译文添加了断言性谓语，改变了原句语气"
+     ]
+    }
+   ]
+  },
+  "cands": [
+   "所使用的各种描述符，无论是采用形式化特征和特征值的形式，还是直接作为表示中的对象（例如以XML表达），均应如此。"
+  ],
+  "reject_reasons": [
+   "候选1-1: 增译：末尾“均应如此”在源句中无对应内容; 结构不完整：源句为名词短语片段，译文添加了断言性谓语，改变了原句语气"
+  ],
+  "judge": {
+   "c1": "fail"
+  },
+  "src_len": 171
+ },
+ "reserve-09": {
+  "id": "reserve-09",
+  "value": "中",
+  "actions": [
+   "gen1"
+  ],
+  "stop": "预算不足(验证)",
+  "tok_spent": 132,
+  "lat_ms": 1046,
+  "delivered": null,
+  "signals": {
+   "rule_flags": [
+    []
+   ],
+   "rule_warnings": [
+    []
+   ]
+  },
+  "cands": [
+   "通过尽可能使语言简明，这些对应人员将能够理解它，并能够将其应用于机器翻译。"
+  ],
+  "judge": {
+   "1": "pass"
+  },
+  "src_len": 152
+ },
+ "reserve-15": {
+  "id": "reserve-15",
+  "value": "中",
+  "actions": [
+   "gen1"
+  ],
+  "stop": "预算不足(验证)",
+  "tok_spent": 152,
+  "lat_ms": 900,
+  "delivered": null,
+  "signals": {
+   "rule_flags": [
+    []
+   ],
+   "rule_warnings": [
+    [
+     "英文残留:coercion"
+    ]
+   ]
+  },
+  "cands": [
+   "在语言学中，当语法语境导致语言使用者重新解释出现在该语境中的词位的全部或部分语义和/或形式特征时， coercion（强制）便会发生。"
+  ],
+  "judge": {
+   "c1": "pass"
+  },
+  "src_len": 193
+ },
+ "reserve-01": {
+  "id": "reserve-01",
+  "value": "低",
+  "actions": [
+   "gen1"
+  ],
+  "stop": "预算不足(验证)",
+  "tok_spent": 123,
+  "lat_ms": 1312,
+  "delivered": null,
+  "signals": {
+   "rule_flags": [
+    []
+   ],
+   "rule_warnings": [
+    []
+   ]
+  },
+  "cands": [
+   "小句中一个本质且功能性的成分，用于识别由词位所指过程涉及的参与者。"
+  ],
+  "judge": {
+   "1": "pass"
+  },
+  "src_len": 132
+ },
+ "reserve-03": {
+  "id": "reserve-03",
+  "value": "低",
+  "actions": [],
+  "stop": "预算不足(生成)",
+  "tok_spent": 0,
+  "lat_ms": 0,
+  "delivered": null,
+  "signals": {},
+  "judge": {},
+  "src_len": 136
+ },
+ "reserve-04": {
+  "id": "reserve-04",
+  "value": "低",
+  "actions": [],
+  "stop": "预算不足(生成)",
+  "tok_spent": 0,
+  "lat_ms": 0,
+  "delivered": null,
+  "signals": {},
+  "judge": {},
+  "src_len": 111
+ },
+ "reserve-12": {
+  "id": "reserve-12",
+  "value": "低",
+  "actions": [],
+  "stop": "预算不足(生成)",
+  "tok_spent": 0,
+  "lat_ms": 0,
+  "delivered": null,
+  "signals": {},
+  "judge": {},
+  "src_len": 64
+ },
+ "reserve-14": {
+  "id": "reserve-14",
+  "value": "低",
+  "actions": [],
+  "stop": "预算不足(生成)",
+  "tok_spent": 0,
+  "lat_ms": 0,
+  "delivered": null,
+  "signals": {},
+  "judge": {},
+  "src_len": 91
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "id": "dev-00",
+ "src": "The Etymology class encompasses a set of etymological information for the LexicalEntry in general, or for a specific sense therein. It shall be implemented in LBX as the <Etymology> element (see Table 23).",
+ "ref": "`Etymology`类组织与`LexicalEntry`整体或其中某一特定义项有关的一组词源信息，应在LBX中通过`<Etymology>`元素实现（见表23）。",
+ "p1": {
+  "out": "词源类包含一组针对词汇条目整体或其特定义项的词源信息。在LBX中，应通过<Etymology>元素（见表23）实现。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"Etymology class\", \"translation\": \"词源类\"}, {\"term\": \"etymological information\", \"translation\": \"词源信息\"}, {\"term\": \"LexicalEntry\", \"translation\": \"词条\"}, {\"term\": \"sense\", \"translation\": \"义项\"}, {\"term\": \"LBX\", \"translation\": \"LBX\"}, {\"term\": \"<Etymology> element\", \"translation\": \"<Etymology>元素\"}, {\"term\": \"Table 23\", \"translation\": \"表23\"}], \"numbers\": [{\"number\": \"23\", \"unit\": \"\"}], \"negation\": [], \"conditions\": [{\"condition\": \"in general, or for a specific sense therein\", \"translation\": \"通常，或其中的特定义项\"}], \"modals\": [{\"modal\": \"shall\", \"translation\": \"应\"}]}",
+  "out": "词源类包含针对词条总体、或其中特定义项的一组词源信息。在LBX中，应将其实现为<Etymology>元素（见表23）。"
+ },
+ "p3": {
+  "candidates": [
+   "词源类总体上包含针对词汇条目或其中特定义项的一组词源信息。在LBX中，该类应通过<Etymology>元素实现（见表23）。",
+   "词源类涵盖词条整体或其中特定义项的一组词源信息。在 LBX 中，应将其实现为 <Etymology> 元素（见表 23）。",
+   "词源类（Etymology class）总体上涵盖词汇条目（LexicalEntry）或其特定义项的一组词源信息。在 LBX 中，该类应通过 <Etymology> 元素实现（见表 23）。",
+   "词源类整体上涵盖词汇条目的词源信息集合，或其中特定义项的词源信息。在LBX中，该类应通过<Etymology>元素实现（见表23）。"
+  ],
+  "agg_out": "词源类涵盖词汇条目整体或其中特定义项的一组词源信息。在LBX中，该类应通过<Etymology>元素实现（见表23）。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "词源类总体上包含针对词汇条目或其中特定义项的一组词源信息。在LBX中，该类应通过<Etymology>元素实现（见表23）。"
+ },
+ "p5": {
+  "queries": [
+   "Etymology",
+   "LexicalEntry",
+   "sense",
+   "shall",
+   "implemented"
+  ],
+  "hits": {
+   "shall": "应（标准中的强制性要求；shall not 译“不应”，旧版曾译“不得”）",
+   "shall not": "不应（强制性禁止）"
+  },
+  "out": "词源类包含一组词源信息，适用于一般意义上的 LexicalEntry，或其中的特定义项。在 LBX 中，应将其实现为 <Etymology> 元素（见表 23）。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"忠实传达词源类涵盖范围及 shall 的强制意味（应通过…实现），语义完整。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"“应将其实现为”正确体现 shall 的强制要求，信息完整无遗漏。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"“该类应通过…实现”保留强制情态，涵盖范围与源句一致。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"“总体上”对应 in general，shall 译为“应”，语义与约束完整。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"“应将其实现为”体现强制意味，词条与特定义项范围准确。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"括注术语不影响语义，shall 的“应”保留，信息完整。\"},\n  {\"id\": \"c4\", \"verdict\": \"fail\", \"reason\": \"将“一组词源信息”拆解为“词源信息集合或…词源信息”，改变了源句的并列结构，语义有偏差。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"与 c1 相同，shall 强制意味保留，语义完整。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"“应将其实现为”正确传达 shall，涵盖范围表述准确。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "忠实传达词源类涵盖范围及 shall 的强制意味（应通过…实现），语义完整。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "“应将其实现为”正确体现 shall 的强制要求，信息完整无遗漏。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "“该类应通过…实现”保留强制情态，涵盖范围与源句一致。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "“总体上”对应 in general，shall 译为“应”，语义与约束完整。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "“应将其实现为”体现强制意味，词条与特定义项范围准确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "括注术语不影响语义，shall 的“应”保留，信息完整。"
+   },
+   {
+    "id": "c4",
+    "verdict": "fail",
+    "reason": "将“一组词源信息”拆解为“词源信息集合或…词源信息”，改变了源句的并列结构，语义有偏差。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "与 c1 相同，shall 强制意味保留，语义完整。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "“应将其实现为”正确传达 shall，涵盖范围表述准确。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 140,
+   "tokens_out": 34,
+   "latency_ms": 1040,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 485,
+   "tokens_out": 249,
+   "latency_ms": 2813,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 797,
+   "tokens_out": 194,
+   "latency_ms": 4934,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 352,
+   "tokens_out": 78,
+   "latency_ms": 1080,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 298,
+   "tokens_out": 67,
+   "latency_ms": 1846,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 642,
+   "tokens_out": 358,
+   "latency_ms": 2639,
+   "retries": 0
+  }
+ }
+}

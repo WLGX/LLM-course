@@ -1,0 +1,104 @@
+{
+ "id": "reserve-13",
+ "src": "- @entryID of datatype xs:ID as a unique identifier for an entry; as a best practice, the id should be a URI and be unique within a language resource; @xml:ID can be used in place of @entryID when there is a design intent to make the entry accessible on the web;",
+ "ref": "— `@entryID`：数据类型为`xs:ID`，作为词条的唯一标识符。最佳实践是将其设为URI，并使其在一个语言资源内唯一。如果设计目标是使词条能够通过网络访问，可以用`@xml:ID`替代`@entryID`；",
+ "n_cand": 3,
+ "baseline": {
+  "out": "- @entryID，数据类型为 xs:ID，作为条目的唯一标识符；作为最佳实践，该 id 宜为 URI 且在语言资源内唯一；当设计意图使条目可在 Web 上访问时，可使用 @xml:ID 代替 @entryID；",
+  "delivered": true
+ },
+ "system": {
+  "candidates": [
+   "- @entryID，数据类型为 xs:ID，作为条目的唯一标识符；作为最佳实践，该 id 宜为 URI 且在语言资源内唯一；当设计意图是使条目可在 Web 上访问时，可使用 @xml:ID 代替 @entryID；",
+   "- @entryID 的数据类型为 xs:ID，用作条目的唯一标识符；作为最佳实践，该 id 宜为 URI，并在语言资源内保持唯一；当设计意图是使条目可在 Web 上访问时，可使用 @xml:ID 代替 @entryID；",
+   "- @entryID，数据类型为 xs:ID，作为条目的唯一标识符；作为最佳实践，该 id 宜为 URI 且在语言资源内唯一；当设计意图是使条目可在 Web 上访问时，可使用 @xml:ID 代替 @entryID；"
+  ],
+  "rule_flags": [
+   [],
+   [],
+   []
+  ],
+  "rule_warnings": [
+   [
+    "英文残留:entryID,entryID"
+   ],
+   [
+    "英文残留:entryID,entryID"
+   ],
+   [
+    "英文残留:entryID,entryID"
+   ]
+  ],
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "delivered": true,
+  "out": "- @entryID，数据类型为 xs:ID，作为条目的唯一标识符；作为最佳实践，该 id 宜为 URI 且在语言资源内唯一；当设计意图是使条目可在 Web 上访问时，可使用 @xml:ID 代替 @entryID；"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"base\", \"verdict\": \"pass\", \"reason\": \"完整传达源句全部约束，should译为“宜”，术语与条件均准确。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"语义与源句一致，should译为“宜”，无遗漏或错误。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"忠实完整，should译为“宜”，条件与术语均正确。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"与源句语义完全对应，情态与约束表达正确。\"},\n  {\"id\": \"sys\", \"verdict\": \"pass\", \"reason\": \"完整准确传达源句，should译为“宜”，无错误。\"}\n]",
+  "parsed": [
+   {
+    "id": "base",
+    "verdict": "pass",
+    "reason": "完整传达源句全部约束，should译为“宜”，术语与条件均准确。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "语义与源句一致，should译为“宜”，无遗漏或错误。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "忠实完整，should译为“宜”，条件与术语均正确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "与源句语义完全对应，情态与约束表达正确。"
+   },
+   {
+    "id": "sys",
+    "verdict": "pass",
+    "reason": "完整准确传达源句，should译为“宜”，无错误。"
+   }
+  ]
+ },
+ "cost": {
+  "baseline": {
+   "calls": 1,
+   "tokens_in": 160,
+   "tokens_out": 58,
+   "latency_ms": 1406
+  },
+  "system": {
+   "calls": 4,
+   "tokens_in": 822,
+   "tokens_out": 238,
+   "latency_ms": 4139
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 615,
+   "tokens_out": 176,
+   "latency_ms": 1296
+  }
+ }
+}

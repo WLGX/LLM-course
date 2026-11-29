@@ -1,0 +1,98 @@
+{
+ "id": "reserve-03",
+ "src": "(a) it clearly separates form from function by removing any oblique reference to syntactic criteria for the identification of such acts;",
+ "ref": "（a）该名称不再间接暗示应依据句法标准识别这类行为，从而明确区分形式与功能；",
+ "n_cand": 3,
+ "baseline": {
+  "out": "(a) 它通过消除对识别此类行为之语法标准的任何间接参照，清晰地将形式与功能分离；",
+  "delivered": true
+ },
+ "system": {
+  "candidates": [
+   "(a) 它通过去除任何对识别此类行为之句法标准的间接提及，清晰地将形式与功能分离；",
+   "(a) 它通过消除对识别此类行为的句法标准的任何间接提及，清楚地将形式与功能分开；",
+   "(a) 它通过消除对识别此类行为的句法标准的任何间接提及，清晰地将形式与功能区分开来。"
+  ],
+  "rule_flags": [
+   [],
+   [],
+   []
+  ],
+  "rule_warnings": [
+   [],
+   [],
+   []
+  ],
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "delivered": true,
+  "out": "(a) 它通过去除任何对识别此类行为之句法标准的间接提及，清晰地将形式与功能分离；"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"base\", \"verdict\": \"pass\", \"reason\": \"准确传达“消除对句法标准的间接参照”与“区分形式与功能”，语义完整。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"“去除间接提及”与“清晰分离形式与功能”均忠实于源句。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"语义与源句一致，仅措辞略有差异，不影响合格。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"“区分开来”准确表达separates，关键约束完整。\"},\n  {\"id\": \"sys\", \"verdict\": \"pass\", \"reason\": \"与c1基本一致，忠实完整传达源句含义。\"}\n]",
+  "parsed": [
+   {
+    "id": "base",
+    "verdict": "pass",
+    "reason": "准确传达“消除对句法标准的间接参照”与“区分形式与功能”，语义完整。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "“去除间接提及”与“清晰分离形式与功能”均忠实于源句。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "语义与源句一致，仅措辞略有差异，不影响合格。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "“区分开来”准确表达separates，关键约束完整。"
+   },
+   {
+    "id": "sys",
+    "verdict": "pass",
+    "reason": "与c1基本一致，忠实完整传达源句含义。"
+   }
+  ]
+ },
+ "cost": {
+  "baseline": {
+   "calls": 1,
+   "tokens_in": 118,
+   "tokens_out": 24,
+   "latency_ms": 975
+  },
+  "system": {
+   "calls": 4,
+   "tokens_in": 552,
+   "tokens_out": 129,
+   "latency_ms": 3349
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 368,
+   "tokens_out": 181,
+   "latency_ms": 1192
+  }
+ }
+}

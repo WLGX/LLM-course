@@ -1,0 +1,153 @@
+{
+ "id": "test-13",
+ "src": "While the <drLink> structure allows more fine-grained annotations than <rhetoricalLink> structures, the latter possibility remains an option that can be used in situations where fine-grained annotation of rhetorical relations is not considered important.",
+ "ref": "虽然<drLink>支持更细粒度的标注，但在不重视修辞关系细粒度标注的场合，仍可选用<rhetoricalLink>。",
+ "p1": {
+  "out": "虽然<drLink>结构允许比<rhetoricalLink>结构更细粒度的标注，但后者仍是一种可选方案，可在认为修辞关系细粒度标注不重要的情况下使用。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"drLink\", \"translation\": \"drLink\"}, {\"term\": \"structure\", \"translation\": \"结构\"}, {\"term\": \"fine-grained\", \"translation\": \"细粒度\"}, {\"term\": \"annotation\", \"translation\": \"标注\"}, {\"term\": \"rhetoricalLink\", \"translation\": \"rhetoricalLink\"}, {\"term\": \"rhetorical relations\", \"translation\": \"修辞关系\"}, {\"term\": \"option\", \"translation\": \"选项\"}, {\"term\": \"situations\", \"translation\": \"情况\"}], \"numbers\": [], \"negation\": [{\"negation\": \"not\", \"translation\": \"不\"}], \"conditions\": [{\"condition\": \"where fine-grained annotation of rhetorical relations is not considered important\", \"translation\": \"在细粒度修辞关系标注不被认为重要的情况下\"}], \"modals\": [{\"modal\": \"can\", \"translation\": \"可以\"}, {\"modal\": \"allows\", \"translation\": \"允许\"}]}",
+  "out": "虽然 <drLink> 结构允许比 <rhetoricalLink> 结构更细粒度的标注，但后一种可能性仍是一个选项，可以在细粒度修辞关系标注不被认为重要的情况下使用。"
+ },
+ "p3": {
+  "candidates": [
+   "虽然 <drLink> 结构允许比 <rhetoricalLink> 结构更细粒度的标注，但后一种可能性仍是一种可选方案，可在不认为修辞关系细粒度标注重要的情况下使用。",
+   "虽然 <drLink> 结构允许比 <rhetoricalLink> 结构更细粒度的标注，但后一种可能性仍然是一种可选方案，可在不认为修辞关系细粒度标注重要的情况下使用。",
+   "虽然 <drLink> 结构允许比 <rhetoricalLink> 结构更细粒度的标注，但后者仍是一种可选方案，可在不认为修辞关系细粒度标注重要的情况下使用。",
+   "虽然 <drLink> 结构允许比 <rhetoricalLink> 结构更细粒度的标注，但后一种可能性仍是一种可选方案，可在细粒度修辞关系标注被认为不重要的情况下使用。"
+  ],
+  "agg_out": "虽然 <drLink> 结构允许比 <rhetoricalLink> 结构更细粒度的标注，但后者仍是一种可选方案，可在不认为修辞关系细粒度标注重要的情况下使用。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "虽然 <drLink> 结构允许比 <rhetoricalLink> 结构更细粒度的标注，但后一种可能性仍是一种可选方案，可在不认为修辞关系细粒度标注重要的情况下使用。"
+ },
+ "p5": {
+  "queries": [
+   "fine-grained",
+   "annotation",
+   "rhetorical relations",
+   "can",
+   "not considered important"
+  ],
+  "hits": {},
+  "out": "虽然 <drLink> 结构允许比 <rhetoricalLink> 结构更细粒度的标注，但后者仍是一种可选方案，可在不认为修辞关系细粒度标注重要的情况下使用。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"忠实完整，can 译为“可”，语义与约束均正确。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"语义完整，can 译为“可以”，虽略生硬但无错误。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"忠实传达全部关键信息，can 译为“可”，合格。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"语义与约束完整正确，表达通顺。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"与 c1 同义，仅“仍然”略冗，语义无误。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"忠实完整，can 译为“可”，合格。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"被动式“被认为不重要”语义正确，can 译为“可”，合格。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"语义完整，can 译为“可”，合格。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"忠实完整，can 译为“可”，合格。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "忠实完整，can 译为“可”，语义与约束均正确。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "语义完整，can 译为“可以”，虽略生硬但无错误。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "忠实传达全部关键信息，can 译为“可”，合格。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "语义与约束完整正确，表达通顺。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "与 c1 同义，仅“仍然”略冗，语义无误。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "忠实完整，can 译为“可”，合格。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "被动式“被认为不重要”语义正确，can 译为“可”，合格。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "语义完整，can 译为“可”，合格。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "忠实完整，can 译为“可”，合格。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 140,
+   "tokens_out": 39,
+   "latency_ms": 1256,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 512,
+   "tokens_out": 285,
+   "latency_ms": 2500,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 810,
+   "tokens_out": 215,
+   "latency_ms": 5248,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 365,
+   "tokens_out": 78,
+   "latency_ms": 836,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 264,
+   "tokens_out": 68,
+   "latency_ms": 1918,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 675,
+   "tokens_out": 305,
+   "latency_ms": 2013,
+   "retries": 0
+  }
+ }
+}

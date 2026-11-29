@@ -1,0 +1,101 @@
+{
+ "id": "reserve-08",
+ "src": "the various descriptors used, either in the form of formal features and feature values, or directly as objects in a representation that is expressed, for instance, in XML.",
+ "ref": "这些描述项既可表达为形式化特征及特征值，也可直接作为对象出现在以XML等形式表达的表示结构中。",
+ "n_cand": 3,
+ "baseline": {
+  "out": "所使用的各种描述符，无论是采用形式化特征和特征值的形式，还是直接作为表示中的对象（例如以XML表达），均是如此。",
+  "delivered": true
+ },
+ "system": {
+  "candidates": [
+   "所使用的各种描述符，无论是采用形式化特征和特征值的形式，还是直接作为以例如XML表示的表示法中的对象。",
+   "所使用的各种描述符，无论是采用形式化特征和特征值的形式，还是直接作为以例如XML表达的表示中的对象。",
+   "所使用的各种描述符，无论是采用形式化特征和特征值的形式，还是直接作为表示中的对象（例如以XML表达），均应如此。"
+  ],
+  "rule_flags": [
+   [],
+   [],
+   []
+  ],
+  "rule_warnings": [
+   [],
+   [],
+   []
+  ],
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "fail",
+    "issues": [
+     "增译“均应如此”，源句无对应内容",
+     "将“for instance, in XML”的修饰关系改为括号插入，且“表示中的对象”与“例如以XML表达”的修饰关系不够忠实"
+    ]
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "delivered": true,
+  "out": "所使用的各种描述符，无论是采用形式化特征和特征值的形式，还是直接作为以例如XML表示的表示法中的对象。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"base\", \"verdict\": \"pass\", \"reason\": \"完整传达源句两种描述符形式及XML表示方式，语义无缺失，虽结尾“均是如此”略增补但不影响关键约束。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"忠实传达“形式化特征和特征值”与“直接作为XML表示中的对象”两种形式，语义完整，表达略欠通顺但无错误。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"准确传达源句全部关键信息，两种描述符形式及XML表示均完整，语义正确。\"},\n  {\"id\": \"c3\", \"verdict\": \"fail\", \"reason\": \"源句无“应”的强制情态，译文添加“均应如此”引入原文没有的强制意味，属情态误译。\"},\n  {\"id\": \"sys\", \"verdict\": \"pass\", \"reason\": \"与c1相同，完整传达两种描述符形式及XML表示，语义正确，表达略欠通顺但合格。\"}\n]",
+  "parsed": [
+   {
+    "id": "base",
+    "verdict": "pass",
+    "reason": "完整传达源句两种描述符形式及XML表示方式，语义无缺失，虽结尾“均是如此”略增补但不影响关键约束。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "忠实传达“形式化特征和特征值”与“直接作为XML表示中的对象”两种形式，语义完整，表达略欠通顺但无错误。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "准确传达源句全部关键信息，两种描述符形式及XML表示均完整，语义正确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "fail",
+    "reason": "源句无“应”的强制情态，译文添加“均应如此”引入原文没有的强制意味，属情态误译。"
+   },
+   {
+    "id": "sys",
+    "verdict": "pass",
+    "reason": "与c1相同，完整传达两种描述符形式及XML表示，语义正确，表达略欠通顺但合格。"
+   }
+  ]
+ },
+ "cost": {
+  "baseline": {
+   "calls": 1,
+   "tokens_in": 128,
+   "tokens_out": 30,
+   "latency_ms": 810
+  },
+  "system": {
+   "calls": 4,
+   "tokens_in": 601,
+   "tokens_out": 189,
+   "latency_ms": 3930
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 396,
+   "tokens_out": 242,
+   "latency_ms": 1674
+  }
+ }
+}

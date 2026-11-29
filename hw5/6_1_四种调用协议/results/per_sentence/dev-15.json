@@ -1,0 +1,153 @@
+{
+ "id": "dev-15",
+ "src": "Morphosyntactic annotations provide an important layer of linguistic information in a document. This document is based on a metamodel that draws a clear distinction between two levels of description:",
+ "ref": "形态句法标注为文档提供重要的语言信息层。本文件基于一个明确区分以下两个描述层次的元模型：",
+ "p1": {
+  "out": "形态句法标注为文档提供了一层重要的语言信息。本文档基于一个元模型，该模型清晰区分了两个描述层次："
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"Morphosyntactic annotations\", \"translation\": \"形态句法标注\"}, {\"term\": \"linguistic information\", \"translation\": \"语言学信息\"}, {\"term\": \"document\", \"translation\": \"文档\"}, {\"term\": \"metamodel\", \"translation\": \"元模型\"}, {\"term\": \"levels of description\", \"translation\": \"描述层次\"}], \"numbers\": [], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "形态句法标注为文档提供了一层重要的语言学信息。本文档基于一个元模型，该元模型明确区分了两个描述层次："
+ },
+ "p3": {
+  "candidates": [
+   "形态句法标注为文档提供了一层重要的语言信息。本文档基于一个元模型，该元模型清晰区分了两个描述层次：",
+   "形态句法标注为文档提供了一层重要的语言信息。本文档基于一个元模型，该元模型清晰区分了两个描述层次：",
+   "形态句法标注为文档提供了一层重要的语言信息。本文档基于一个元模型，该元模型明确区分了两个描述层次：",
+   "形态句法标注为文档提供了重要的语言信息层。本文档基于一个元模型，该元模型明确区分了两个描述层次："
+  ],
+  "agg_out": "形态句法标注为文档提供了一层重要的语言信息。本文档基于一个元模型，该元模型明确区分了两个描述层次："
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "形态句法标注为文档提供了一层重要的语言信息。本文档基于一个元模型，该元模型清晰区分了两个描述层次："
+ },
+ "p5": {
+  "queries": [
+   "Morphosyntactic annotations",
+   "linguistic information",
+   "metamodel",
+   "levels of description",
+   "draws a clear distinction"
+  ],
+  "hits": {},
+  "out": "形态句法标注为文档提供了一层重要的语言信息。本文档基于一个元模型，该元模型清晰区分了两个描述层次："
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"忠实传达原文信息，术语与语义准确，表达通顺。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"忠实传达原文信息，术语与语义准确，表达通顺。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"忠实传达原文信息，术语与语义准确，表达通顺。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"忠实传达原文信息，术语与语义准确，表达通顺。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"忠实传达原文信息，术语与语义准确，表达通顺。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"忠实传达原文信息，术语与语义准确，表达通顺。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"忠实传达原文信息，术语与语义准确，表达通顺。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"忠实传达原文信息，术语与语义准确，表达通顺。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"忠实传达原文信息，术语与语义准确，表达通顺。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "忠实传达原文信息，术语与语义准确，表达通顺。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "忠实传达原文信息，术语与语义准确，表达通顺。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "忠实传达原文信息，术语与语义准确，表达通顺。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "忠实传达原文信息，术语与语义准确，表达通顺。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "忠实传达原文信息，术语与语义准确，表达通顺。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "忠实传达原文信息，术语与语义准确，表达通顺。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "忠实传达原文信息，术语与语义准确，表达通顺。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "忠实传达原文信息，术语与语义准确，表达通顺。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "忠实传达原文信息，术语与语义准确，表达通顺。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 131,
+   "tokens_out": 27,
+   "latency_ms": 699,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 380,
+   "tokens_out": 146,
+   "latency_ms": 2178,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 704,
+   "tokens_out": 140,
+   "latency_ms": 4836,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 295,
+   "tokens_out": 73,
+   "latency_ms": 925,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 246,
+   "tokens_out": 63,
+   "latency_ms": 2124,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 526,
+   "tokens_out": 308,
+   "latency_ms": 1839,
+   "retries": 0
+  }
+ }
+}

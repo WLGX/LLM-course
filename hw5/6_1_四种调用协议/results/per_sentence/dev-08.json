@@ -1,0 +1,153 @@
+{
+ "id": "dev-08",
+ "src": "A translation of the source language in the <Quote> element can be encoded through the following child element:",
+ "ref": "`<Quote>`元素中源语言内容的翻译，可以通过以下子元素编码：",
+ "p1": {
+  "out": "源语言在<Quote>元素中的译文可通过以下子元素进行编码："
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"translation\", \"suggestion\": \"翻译\"}, {\"term\": \"source language\", \"suggestion\": \"源语言\"}, {\"term\": \"Quote element\", \"suggestion\": \"Quote元素\"}, {\"term\": \"encoded\", \"suggestion\": \"编码\"}, {\"term\": \"child element\", \"suggestion\": \"子元素\"}], \"numbers\": [], \"negation\": [], \"conditions\": [], \"modals\": [{\"modal\": \"can\", \"suggestion\": \"可以\"}]}",
+  "out": "源语言的翻译可以在<Quote>元素中通过以下子元素进行编码："
+ },
+ "p3": {
+  "candidates": [
+   "源语言在<Quote>元素中的译文可通过以下子元素进行编码：",
+   "<Quote> 元素中源语言的译文可通过以下子元素进行编码：",
+   "<Quote> 元素中源语言的译文可通过以下子元素进行编码：",
+   "源语言在<Quote>元素中的译文可通过以下子元素进行编码："
+  ],
+  "agg_out": "<Quote> 元素中源语言的译文可通过以下子元素进行编码："
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "源语言在<Quote>元素中的译文可通过以下子元素进行编码："
+ },
+ "p5": {
+  "queries": [
+   "translation",
+   "source language",
+   "element",
+   "encoded",
+   "can"
+  ],
+  "hits": {},
+  "out": "源语言的译文可在 <Quote> 元素中通过以下子元素进行编码："
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"准确传达源句含义，术语与结构均正确。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"语义完整，虽语序略异但关键约束无误。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"忠实传达源句，术语与情态均正确。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"与参考译文语义一致，无关键信息遗漏。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"准确表达源句含义，术语正确。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"语义完整，无错误或遗漏。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"忠实传达源句，关键约束均保留。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"与源句语义一致，表达通顺。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"语义正确，虽位置略调但不影响忠实度。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "准确传达源句含义，术语与结构均正确。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "语义完整，虽语序略异但关键约束无误。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "忠实传达源句，术语与情态均正确。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "与参考译文语义一致，无关键信息遗漏。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "准确表达源句含义，术语正确。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "语义完整，无错误或遗漏。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "忠实传达源句，关键约束均保留。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "与源句语义一致，表达通顺。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "语义正确，虽位置略调但不影响忠实度。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 116,
+   "tokens_out": 16,
+   "latency_ms": 763,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 354,
+   "tokens_out": 140,
+   "latency_ms": 1725,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 579,
+   "tokens_out": 80,
+   "latency_ms": 4325,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 230,
+   "tokens_out": 73,
+   "latency_ms": 669,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 216,
+   "tokens_out": 39,
+   "latency_ms": 1986,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 394,
+   "tokens_out": 279,
+   "latency_ms": 1839,
+   "retries": 0
+  }
+ }
+}

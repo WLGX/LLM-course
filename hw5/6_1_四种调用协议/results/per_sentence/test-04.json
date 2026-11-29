@@ -1,0 +1,158 @@
+{
+ "id": "test-04",
+ "src": "This document describes an extension to ISO 24613-1 and ISO 24613-2 to support the development of detailed descriptions of common etymological phenomena and/or diachronic information with respect to lexical entries in born-digital and/or retro-digitized lexicons. It provides both a meta-model for such an extension as well as the relevant data categories.",
+ "ref": "本文件描述了对ISO 24613-1和ISO 24613-2的扩展，用于详细描述直接以数字形式编制的辞典和／或经回溯数字化的辞典中词条的常见词源现象及／或历时信息。本文件同时提供这一扩展的元模型和相关数据类别。",
+ "p1": {
+  "out": "本文件描述了对ISO 24613-1和ISO 24613-2的扩展，以支持在原生数字和/或回溯数字化词典中，针对词条详细描述常见的词源现象和/或历时信息的发展。它既提供了此类扩展的元模型，也提供了相关的数据类别。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"extension\", \"translation\": \"扩展\"}, {\"term\": \"ISO 24613-1\", \"translation\": \"ISO 24613-1\"}, {\"term\": \"ISO 24613-2\", \"translation\": \"ISO 24613-2\"}, {\"term\": \"detailed descriptions\", \"translation\": \"详细描述\"}, {\"term\": \"etymological phenomena\", \"translation\": \"词源现象\"}, {\"term\": \"diachronic information\", \"translation\": \"历时信息\"}, {\"term\": \"lexical entries\", \"translation\": \"词条\"}, {\"term\": \"born-digital\", \"translation\": \"原生数字\"}, {\"term\": \"retro-digitized\", \"translation\": \"回溯数字化\"}, {\"term\": \"lexicons\", \"translation\": \"词典\"}, {\"term\": \"meta-model\", \"translation\": \"元模型\"}, {\"term\": \"data categories\", \"translation\": \"数据类别\"}], \"numbers\": [{\"number\": \"24613-1\", \"unit\": \"\"}, {\"number\": \"24613-2\", \"unit\": \"\"}], \"negation\": [], \"conditions\": [], \"modals\": [{\"modal\": \"can (implied by 'support')\", \"translation\": \"可/能够\"}, {\"modal\": \"may (implied by 'and/or')\", \"translation\": \"可/或\"}]}",
+  "out": "本文件描述了ISO 24613-1和ISO 24613-2的一个扩展，以支持针对原生数字和/或回溯数字化词典中的词条，详细描述常见的词源现象和/或历时信息。它为这种扩展提供了元模型以及相关的数据类别。"
+ },
+ "p3": {
+  "candidates": [
+   "本文档描述了对 ISO 24613-1 和 ISO 24613-2 的扩展，以支持针对原生数字和/或回溯数字化词典中的词条，开发关于常见词源现象和/或历时信息的详细描述。它既提供了此类扩展的元模型，也提供了相关的数据类别。",
+   "本文件描述了对ISO 24613-1和ISO 24613-2的扩展，以支持针对原生数字和/或回溯数字化词典中的词条，详细描述共同的词源现象和/或历时信息。它既提供了此类扩展的元模型，也提供了相关的数据类别。",
+   "本文件描述了对ISO 24613-1和ISO 24613-2的扩展，以支持针对原生数字和/或回溯数字化词典中的词条，详细描述常见词源现象和/或历时信息。它既提供了此类扩展的元模型，也提供了相关的数据类别。",
+   "本文档描述了对 ISO 24613-1 和 ISO 24613-2 的扩展，以支持针对原生数字和/或回溯数字化词典中的词条，开发关于常见词源现象和/或历时信息的详细描述。它既提供了此类扩展的元模型，也提供了相关的数据类别。"
+  ],
+  "agg_out": "本文件描述了对ISO 24613-1和ISO 24613-2的扩展，以支持针对原生数字和/或回溯数字化词典中的词条，开发关于常见词源现象和/或历时信息的详细描述。它既提供了此类扩展的元模型，也提供了相关的数据类别。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "fail",
+    "issues": [
+     "漏译“development of detailed descriptions”中的“development”（开发/制定），仅译为“详细描述”，改变了原文动作含义",
+     "将“common etymological phenomena”译为“共同的词源现象”，术语不准确，应为“常见词源现象”"
+    ]
+   },
+   {
+    "id": 3,
+    "verdict": "fail",
+    "issues": [
+     "漏译“development of detailed descriptions”中的“development”（开发/制定），仅译为“详细描述”，改变了原文动作含义"
+    ]
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "本文档描述了对 ISO 24613-1 和 ISO 24613-2 的扩展，以支持针对原生数字和/或回溯数字化词典中的词条，开发关于常见词源现象和/或历时信息的详细描述。它既提供了此类扩展的元模型，也提供了相关的数据类别。"
+ },
+ "p5": {
+  "queries": [
+   "extension",
+   "etymological phenomena",
+   "diachronic information",
+   "lexical entries",
+   "meta-model"
+  ],
+  "hits": {},
+  "out": "本文件描述了对ISO 24613-1和ISO 24613-2的扩展，以支持针对原生数字和/或回溯数字化词典中的词条，详细描述常见的词源现象和/或历时信息。它提供了此类扩展的元模型以及相关的数据类别。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"fail\", \"reason\": \"将“development of detailed descriptions”误译为“详细描述……的发展”，语义错误。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"忠实完整传达源句信息，术语与约束均正确。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"准确传达“支持开发详细描述”之意，语义完整无误。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"与p3一致，语义与约束完全正确。\"},\n  {\"id\": \"c2\", \"verdict\": \"fail\", \"reason\": \"将“common”误译为“共同的”，且丢失“development”的开发含义，语义有偏差。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"语义完整，术语与约束正确，表达通顺。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"与p3一致，忠实完整传达源句。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"与p3一致，语义与约束完全正确。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"语义完整正确，仅“既……也”略简，不影响合格。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "fail",
+    "reason": "将“development of detailed descriptions”误译为“详细描述……的发展”，语义错误。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "忠实完整传达源句信息，术语与约束均正确。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "准确传达“支持开发详细描述”之意，语义完整无误。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "与p3一致，语义与约束完全正确。"
+   },
+   {
+    "id": "c2",
+    "verdict": "fail",
+    "reason": "将“common”误译为“共同的”，且丢失“development”的开发含义，语义有偏差。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "语义完整，术语与约束正确，表达通顺。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "与p3一致，忠实完整传达源句。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "与p3一致，语义与约束完全正确。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "语义完整正确，仅“既……也”略简，不影响合格。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 166,
+   "tokens_out": 64,
+   "latency_ms": 1092,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 644,
+   "tokens_out": 382,
+   "latency_ms": 2278,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 1023,
+   "tokens_out": 320,
+   "latency_ms": 5008,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 474,
+   "tokens_out": 159,
+   "latency_ms": 1386,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 316,
+   "tokens_out": 87,
+   "latency_ms": 1932,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 914,
+   "tokens_out": 309,
+   "latency_ms": 2221,
+   "retries": 0
+  }
+ }
+}

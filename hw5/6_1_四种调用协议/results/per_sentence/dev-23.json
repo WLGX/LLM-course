@@ -1,0 +1,150 @@
+{
+ "id": "dev-23",
+ "src": "co-located with 13th Extended Semantic Web Conference (ESWC 2016)",
+ "ref": "该研讨会与第13届扩展语义网会议（ESWC 2016）同地举行",
+ "p1": {
+  "out": "与第13届扩展语义网会议（ESWC 2016）联合举办"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"co-located with\", \"translation\": \"与...联合举办\"}, {\"term\": \"Extended Semantic Web Conference\", \"translation\": \"扩展语义网会议\"}, {\"term\": \"ESWC\", \"translation\": \"ESWC\"}], \"numbers\": [{\"number\": \"13th\", \"unit\": \"\"}, {\"number\": \"2016\", \"unit\": \"\"}], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "与第13届扩展语义网会议（ESWC 2016）联合举办"
+ },
+ "p3": {
+  "candidates": [
+   "与第13届扩展语义网会议（ESWC 2016）同期举行",
+   "与第13届扩展语义网会议（ESWC 2016）同期举行",
+   "与第13届扩展语义网会议（ESWC 2016）同期举行",
+   "与第13届扩展语义网会议（ESWC 2016）同期举行"
+  ],
+  "agg_out": "与第13届扩展语义网会议（ESWC 2016）同期举行"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "与第13届扩展语义网会议（ESWC 2016）同期举行"
+ },
+ "p5": {
+  "queries": [
+   "co-located",
+   "Extended Semantic Web Conference"
+  ],
+  "hits": {},
+  "out": "与第13届扩展语义网会议（ESWC 2016）联合举办"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"“联合举办”准确传达co-located with的含义，会议名称与届数完整保留。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"“联合举办”准确传达co-located with的含义，会议名称与届数完整保留。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"“同期举行”准确传达co-located with的含义，会议名称与届数完整保留。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"“同期举行”准确传达co-located with的含义，会议名称与届数完整保留。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"“同期举行”准确传达co-located with的含义，会议名称与届数完整保留。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"“同期举行”准确传达co-located with的含义，会议名称与届数完整保留。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"“同期举行”准确传达co-located with的含义，会议名称与届数完整保留。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"“同期举行”准确传达co-located with的含义，会议名称与届数完整保留。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"“联合举办”准确传达co-located with的含义，会议名称与届数完整保留。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "“联合举办”准确传达co-located with的含义，会议名称与届数完整保留。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "“联合举办”准确传达co-located with的含义，会议名称与届数完整保留。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "“同期举行”准确传达co-located with的含义，会议名称与届数完整保留。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "“同期举行”准确传达co-located with的含义，会议名称与届数完整保留。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "“同期举行”准确传达co-located with的含义，会议名称与届数完整保留。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "“同期举行”准确传达co-located with的含义，会议名称与届数完整保留。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "“同期举行”准确传达co-located with的含义，会议名称与届数完整保留。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "“同期举行”准确传达co-located with的含义，会议名称与届数完整保留。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "“联合举办”准确传达co-located with的含义，会议名称与届数完整保留。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 113,
+   "tokens_out": 17,
+   "latency_ms": 536,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 340,
+   "tokens_out": 132,
+   "latency_ms": 2692,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 574,
+   "tokens_out": 85,
+   "latency_ms": 4903,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 237,
+   "tokens_out": 54,
+   "latency_ms": 790,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 210,
+   "tokens_out": 33,
+   "latency_ms": 1801,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 415,
+   "tokens_out": 362,
+   "latency_ms": 2238,
+   "retries": 0
+  }
+ }
+}

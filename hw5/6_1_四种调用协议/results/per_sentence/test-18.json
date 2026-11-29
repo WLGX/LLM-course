@@ -1,0 +1,153 @@
+{
+ "id": "test-18",
+ "src": "Manner is abstract, whereas instrument is concrete. The latter also differentiates instrument from means and method.",
+ "ref": "方式是抽象的，而工具是具体的。工具具有具体性，这一特征也使其区别于手段和方法。",
+ "p1": {
+  "out": "方式（manner）是抽象的，而工具（instrument）是具体的。后者也将工具与手段和方法区分开来。"
+ },
+ "p2": {
+  "constraints": "{\"terms\": [{\"term\": \"manner\", \"translation\": \"方式\"}, {\"term\": \"abstract\", \"translation\": \"抽象的\"}, {\"term\": \"instrument\", \"translation\": \"工具\"}, {\"term\": \"concrete\", \"translation\": \"具体的\"}, {\"term\": \"differentiates\", \"translation\": \"区分\"}, {\"term\": \"means\", \"translation\": \"手段\"}, {\"term\": \"method\", \"translation\": \"方法\"}], \"numbers\": [], \"negation\": [], \"conditions\": [], \"modals\": []}",
+  "out": "方式是抽象的，而工具是具体的。后者还区分了工具与手段和方法。"
+ },
+ "p3": {
+  "candidates": [
+   "方式（Manner）是抽象的，而工具（Instrument）是具体的。后者也将工具与手段和方法区分开来。",
+   "方式（Manner）是抽象的，而工具（Instrument）是具体的。后者（即工具）也将工具与手段（Means）和方法（Method）区分开来。",
+   "方式是抽象的，而工具是具体的。后者也将工具与手段和方法区分开来。",
+   "方式（Manner）是抽象的，而工具（Instrument）是具体的。后者也将工具与手段和方法区分开来。"
+  ],
+  "agg_out": "方式（Manner）是抽象的，而工具（Instrument）是具体的。后者也将工具与手段（Means）和方法（Method）区分开来。"
+ },
+ "p4": {
+  "verdicts": [
+   {
+    "id": 1,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 2,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 3,
+    "verdict": "pass",
+    "issues": []
+   },
+   {
+    "id": 4,
+    "verdict": "pass",
+    "issues": []
+   }
+  ],
+  "selected_idx": 1,
+  "no_pass": false,
+  "out": "方式（Manner）是抽象的，而工具（Instrument）是具体的。后者也将工具与手段和方法区分开来。"
+ },
+ "p5": {
+  "queries": [
+   "Manner",
+   "abstract",
+   "instrument",
+   "concrete",
+   "means"
+  ],
+  "hits": {},
+  "out": "方式（manner）是抽象的，而工具（instrument）是具体的。后者也将工具与手段和方法区分开来。"
+ },
+ "judge": {
+  "raw": "[\n  {\"id\": \"p1\", \"verdict\": \"pass\", \"reason\": \"忠实传达原句语义，术语准确，后者指代清晰。\"},\n  {\"id\": \"p2\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，无关键约束丢失。\"},\n  {\"id\": \"p3\", \"verdict\": \"pass\", \"reason\": \"术语标注准确，语义与原文一致。\"},\n  {\"id\": \"c1\", \"verdict\": \"pass\", \"reason\": \"语义完整，术语准确，表达通顺。\"},\n  {\"id\": \"c2\", \"verdict\": \"pass\", \"reason\": \"语义准确，括注澄清指代，无错误。\"},\n  {\"id\": \"c3\", \"verdict\": \"pass\", \"reason\": \"语义完整准确，虽无术语标注但不影响合格。\"},\n  {\"id\": \"c4\", \"verdict\": \"pass\", \"reason\": \"忠实传达原句，术语与指代均正确。\"},\n  {\"id\": \"p4\", \"verdict\": \"pass\", \"reason\": \"语义准确完整，术语标注正确。\"},\n  {\"id\": \"p5\", \"verdict\": \"pass\", \"reason\": \"语义与原文一致，术语标注准确。\"}\n]",
+  "parsed": [
+   {
+    "id": "p1",
+    "verdict": "pass",
+    "reason": "忠实传达原句语义，术语准确，后者指代清晰。"
+   },
+   {
+    "id": "p2",
+    "verdict": "pass",
+    "reason": "语义完整准确，无关键约束丢失。"
+   },
+   {
+    "id": "p3",
+    "verdict": "pass",
+    "reason": "术语标注准确，语义与原文一致。"
+   },
+   {
+    "id": "c1",
+    "verdict": "pass",
+    "reason": "语义完整，术语准确，表达通顺。"
+   },
+   {
+    "id": "c2",
+    "verdict": "pass",
+    "reason": "语义准确，括注澄清指代，无错误。"
+   },
+   {
+    "id": "c3",
+    "verdict": "pass",
+    "reason": "语义完整准确，虽无术语标注但不影响合格。"
+   },
+   {
+    "id": "c4",
+    "verdict": "pass",
+    "reason": "忠实传达原句，术语与指代均正确。"
+   },
+   {
+    "id": "p4",
+    "verdict": "pass",
+    "reason": "语义准确完整，术语标注正确。"
+   },
+   {
+    "id": "p5",
+    "verdict": "pass",
+    "reason": "语义与原文一致，术语标注准确。"
+   }
+  ]
+ },
+ "cost": {
+  "p1": {
+   "calls": 1,
+   "tokens_in": 116,
+   "tokens_out": 25,
+   "latency_ms": 947,
+   "retries": 0
+  },
+  "p2": {
+   "calls": 2,
+   "tokens_in": 362,
+   "tokens_out": 149,
+   "latency_ms": 1989,
+   "retries": 0
+  },
+  "p3": {
+   "calls": 5,
+   "tokens_in": 620,
+   "tokens_out": 135,
+   "latency_ms": 6161,
+   "retries": 0
+  },
+  "p4": {
+   "calls": 1,
+   "tokens_in": 271,
+   "tokens_out": 78,
+   "latency_ms": 1312,
+   "retries": 0
+  },
+  "p5": {
+   "calls": 2,
+   "tokens_in": 216,
+   "tokens_out": 47,
+   "latency_ms": 2483,
+   "retries": 0
+  },
+  "judge": {
+   "calls": 1,
+   "tokens_in": 483,
+   "tokens_out": 277,
+   "latency_ms": 1968,
+   "retries": 0
+  }
+ }
+}

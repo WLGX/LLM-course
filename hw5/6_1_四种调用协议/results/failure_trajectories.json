@@ -1,0 +1,126 @@
+{
+ "p2_regression_vs_p1": [
+  {
+   "id": "test-05",
+   "reason": "should误译为“应”，丢失了“宜”的推荐性情态。",
+   "src": "Citations of web-accessible digital language resources should be accompanied by a PID that resolves either to a URI for the resource itself or to a me"
+  },
+  {
+   "id": "test-06",
+   "reason": "将类型名 GlobalNotationType 意译为“全局记法类型”，丢失了标识符原文。",
+   "src": "— GlobalNotationType, a simple type enumerating the set of notations used across all lexicons;"
+  },
+  {
+   "id": "test-08",
+   "reason": "将should误译为“应”，丢失了“宜”的推荐情态。",
+   "src": "Where applicable, the camel case form should be used in utilizing the features as a value for the attribute type in declaring the process of an Etymol"
+  },
+  {
+   "id": "test-17",
+   "reason": "“划分”语义偏离divide（拆分）之意，不够忠实。",
+   "src": "7.2.3 BSG Rule 1.3: Divide a compound sentence that does not share subjects and predicates."
+  }
+ ],
+ "p5_fixes": [
+  {
+   "id": "test-04",
+   "p1_reason": "将“development of detailed descriptions”误译为“详细描述……的发展”，语义错误。",
+   "queries": [
+    "extension",
+    "etymological phenomena",
+    "diachronic information",
+    "lexical entries",
+    "meta-model"
+   ],
+   "hits": []
+  },
+  {
+   "id": "test-09",
+   "p1_reason": "漏译“concise（简洁）”，且“同行”不如“交流对象”准确，但主要问题是关键修饰语缺失。",
+   "queries": [
+    "should",
+    "plain",
+    "concise",
+    "understandable",
+    "counterparts"
+   ],
+   "hits": [
+    "should",
+    "should not"
+   ]
+  }
+ ],
+ "p5_regressions": [
+  {
+   "id": "test-08",
+   "reason": "将“作为属性类型的值”错误前置修饰驼峰式形式，改变了原文的用途关系。",
+   "src": "Where applicable, the camel case form should be used in utilizing the features as a value for the attribute type in decl"
+  },
+  {
+   "id": "test-11",
+   "reason": "误将Definition与Category拆为“定义类别”，改变了源句结构。",
+   "src": "Definition Category of dialogue acts by which the sender discusses or reports on his processing of previous dialogue con"
+  }
+ ],
+ "verifier_false_accept": [
+  {
+   "id": "test-00",
+   "cand": 1,
+   "issues": [],
+   "judge_reason": "shall 的强制意味丢失，译成“应用于”而非“应使用”。"
+  },
+  {
+   "id": "test-00",
+   "cand": 2,
+   "issues": [],
+   "judge_reason": "shall 的强制意味丢失，译成“应用于”而非“应使用”。"
+  },
+  {
+   "id": "test-00",
+   "cand": 3,
+   "issues": [],
+   "judge_reason": "shall 的强制意味丢失，译成“应用于”而非“应使用”。"
+  },
+  {
+   "id": "test-00",
+   "cand": 4,
+   "issues": [],
+   "judge_reason": "shall 的强制意味丢失，译成“应用于”而非“应使用”。"
+  },
+  {
+   "id": "test-08",
+   "cand": 3,
+   "issues": [],
+   "judge_reason": "语序重组导致“作为属性类型的值”修饰对象错位，语义关系失真。"
+  },
+  {
+   "id": "test-16",
+   "cand": 3,
+   "issues": [],
+   "judge_reason": "将URI描述为“包含相关语言命名空间的部分”，添加了源句没有的“部分”限定，改变了构成关系。"
+  }
+ ],
+ "verifier_false_reject": [
+  {
+   "id": "test-02",
+   "cand": 1,
+   "issues": [
+    "phone 误译为“音素”（应为“音位/语音”），且“历史音系学过程中”结构不忠实，漏译 by which 关系"
+   ]
+  },
+  {
+   "id": "test-04",
+   "cand": 3,
+   "issues": [
+    "漏译“development of detailed descriptions”中的“development”（开发/制定），仅译为“详细描述”，改变了原文动作含义"
+   ]
+  }
+ ],
+ "selection_miss_p3": [
+  {
+   "id": "test-19",
+   "reason": "目标文字体系误标为（3.26），源文字体系也标（3.26），编号归属错误。"
+  }
+ ],
+ "p4_miss": []
+}
