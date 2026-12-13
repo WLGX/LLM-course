@@ -1,0 +1,32 @@
+{
+  "docs": 100,
+  "avg_doc_len": 977.0,
+  "whole": {
+    "chunks_per_doc": 1.0,
+    "hit1": 1.0,
+    "answer_coverage": 1.0,
+    "answer_density": 0.1779,
+    "f1_cover_density": 0.2942
+  },
+  "fixed300": {
+    "chunks_per_doc": 3.76,
+    "hit1": 1.0,
+    "answer_coverage": 0.8688,
+    "answer_density": 0.3765,
+    "f1_cover_density": 0.5253
+  },
+  "fixed300_ov50": {
+    "chunks_per_doc": 4.26,
+    "hit1": 1.0,
+    "answer_coverage": 0.7878,
+    "answer_density": 0.3414,
+    "f1_cover_density": 0.4763
+  },
+  "sent300": {
+    "chunks_per_doc": 3.9,
+    "hit1": 1.0,
+    "answer_coverage": 0.8415,
+    "answer_density": 0.4045,
+    "f1_cover_density": 0.5453
+  }
+}

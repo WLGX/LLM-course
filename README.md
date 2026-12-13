@@ -10,11 +10,12 @@
   - `data/`：清洗后的 train/valid/test 语料（人民日报 1998 01–06，含 clean_stats/count_times），可直接计数训练
   - `results/`：评测 JSON（ppl/ranking/generation/kenlm_train）与 5 张附图
 - `hw2/` — **L2 可选编程作业**：Gensim 表示学习 + FastText 文本分类（第 137 张）与 word2vec 实现对比（第 171 张）
-  - `L2作业报告.md`：完整实验报告（数据清洗、7 组词向量训练对比、2/4/6/12 类版次分类、论文与 Gensim 源码对照）
+  - `L2作业报告.md`：完整实验报告（数据清洗、7 组词向量训练对比、2/4/6/12 类版次分类、论文与 Gensim 源码对照、改进轮三个新颖见解实验）
   - `4_1_hf/`：预备学习——Hugging Face NLP Course 第 5 节（Datasets）、第 6 节（Tokenizers）练习脚本与输出，含从零训练的 BPE/WordPiece/Unigram 分词器
-  - `4_2/`：语料清洗、词向量训练、文本分类实验的脚本、数据与结果（含训练日志与评测 JSON）
+  - `4_2/`：语料清洗、词向量训练、文本分类实验的脚本、数据与结果（含训练日志与评测 JSON）；改进轮新增 `train_ft_char.py`（min_n=1 字符级子词变体）+ `probe_subword.py`（子词粒度与字形探针）+ `新颖见解_子词粒度与字形探针.md`
   - `4_3/`：word2vec 实现对比——GitHub 检索对比表、原版 C（WSL 编译）/ PyTorch SGNS / NumPy 玩具三方同语料同参数运行与统一评测、教程阅读笔记（`4_3报告.md`）
-  - `4_4_思考题/`：L2 part1 两道思考题答案与配套实验——`P48_文本分段.md`（分段方法调研 + 英文歧义/pySBD 演示 + 人民日报分句统计 + 玩具分段模型）、`P147_影视剧embedding.md`（item2vec 合成观影序列实验 + 冷启动演示）
+  - `4_4_思考题/`：L2 part1 两道思考题答案与配套实验——`P48_文本分段.md`（分段方法调研 + 英文歧义/pySBD 演示 + 人民日报分句统计 + 玩具分段模型 + 改进轮 RAG 分块检索实测）、`P147_影视剧embedding.md`（item2vec 合成观影序列实验 + 冷启动演示）
+  - `4_5_P13/`：P13 思考题——NLP 基础任务与语法纠错的完整作答（`P13_思考题.md`），含改进轮实测：合成错误注入 + deepseek-chat 纠错实验（`scripts/gec_demo.py`，结果在 `results/`），提出"修复率 + 假阳性率 + 残留差异率"三指标评价协议
 
 - `hw3/` — **BERT 古文断句标点 + 设计下一代 BERT**（L2 part2 第 68、90–91 张）
   - `4_4/4_4报告.md`：完整实验报告（人民日报 9801 字级标点标注、bert-base-chinese 微调、长文 batch 解码实测与朴素滑窗对照、窗口长度归因诊断、古文句读定性演示）
@@ -89,6 +90,23 @@ python movie_embedding_demo.py   # 合成观影序列 → gensim word2vec（item
 ```
 
 运行日志与统计已入库于 `hw2/4_4_思考题/results/`，两个演示实验均可独立复现（电影实验为合成数据玩具，已在文中明确标注）。
+
+### 改进轮新颖见解实验（三个均可复现）
+
+```bash
+# ① 中文 FastText 子词粒度探针（4_2）
+cd hw2/4_2
+python train_ft_char.py     # 训练 min_n=1/max_n=3 字符级子词变体（模型较大未入库）
+python probe_subword.py     # 探针 1 同字共现 / 探针 2 声旁义符，结果写 results/probe_subword.json
+
+# ② RAG 分块检索实测（4_4 思考题延伸；需课程群分享的原始语料，置于仓库根目录 ../1998-上半年-带音(1)/）
+cd ../4_4_思考题/scripts
+python rag_chunk_demo.py    # 四种切块策略 × TF-IDF top-1 检索，结果写 ../results/rag_chunk_demo.json
+
+# ③ GEC 纠错实测（4_5_P13；需在仓库根目录 .env 配置 DEEPSEEK_API_KEY，不随仓库分发）
+cd ../../4_5_P13/scripts
+PYTHONIOENCODING=utf-8 python gec_demo.py   # 合成错误注入 + deepseek-chat 实测，结果写 ../results/gec_demo.json
+```
 
 ## 环境
 
