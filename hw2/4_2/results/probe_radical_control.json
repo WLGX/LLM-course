@@ -1,0 +1,173 @@
+{
+  "w2v_sg_d100": {
+    "global_random": 0.2916,
+    "groups": {
+      "rad_water": {
+        "intra": 0.4181,
+        "words_used": [
+          "江",
+          "河",
+          "湖",
+          "海",
+          "泊",
+          "涛"
+        ],
+        "count_range": "10-4066",
+        "count_matched_random": 0.3319
+      },
+      "sem_weather": {
+        "intra": 0.6272,
+        "words_used": [
+          "风",
+          "雨",
+          "雪",
+          "阴",
+          "晴",
+          "冷"
+        ],
+        "count_range": "36-582",
+        "count_matched_random": 0.3074
+      },
+      "radctrl_wood": {
+        "intra": 0.3086,
+        "words_used": [
+          "机",
+          "材",
+          "板",
+          "格",
+          "树",
+          "林"
+        ],
+        "count_range": "10-915",
+        "count_matched_random": 0.3524
+      },
+      "phon_qing": {
+        "intra": 0.3242,
+        "words_used": [
+          "清",
+          "情",
+          "请",
+          "晴",
+          "精",
+          "静"
+        ],
+        "count_range": "55-1201",
+        "count_matched_random": 0.2924
+      }
+    }
+  },
+  "ft_sg_d100": {
+    "global_random": 0.2726,
+    "groups": {
+      "rad_water": {
+        "intra": 0.3991,
+        "words_used": [
+          "江",
+          "河",
+          "湖",
+          "海",
+          "泊",
+          "涛"
+        ],
+        "count_range": "10-4066",
+        "count_matched_random": 0.323
+      },
+      "sem_weather": {
+        "intra": 0.5845,
+        "words_used": [
+          "风",
+          "雨",
+          "雪",
+          "阴",
+          "晴",
+          "冷"
+        ],
+        "count_range": "36-582",
+        "count_matched_random": 0.2663
+      },
+      "radctrl_wood": {
+        "intra": 0.2583,
+        "words_used": [
+          "机",
+          "材",
+          "板",
+          "格",
+          "树",
+          "林"
+        ],
+        "count_range": "10-915",
+        "count_matched_random": 0.3022
+      },
+      "phon_qing": {
+        "intra": 0.2785,
+        "words_used": [
+          "清",
+          "情",
+          "请",
+          "晴",
+          "精",
+          "静"
+        ],
+        "count_range": "55-1201",
+        "count_matched_random": 0.2286
+      }
+    }
+  },
+  "ft_char_d100": {
+    "global_random": 0.2973,
+    "groups": {
+      "rad_water": {
+        "intra": 0.447,
+        "words_used": [
+          "江",
+          "河",
+          "湖",
+          "海",
+          "泊",
+          "涛"
+        ],
+        "count_range": "10-4066",
+        "count_matched_random": 0.3349
+      },
+      "sem_weather": {
+        "intra": 0.6288,
+        "words_used": [
+          "风",
+          "雨",
+          "雪",
+          "阴",
+          "晴",
+          "冷"
+        ],
+        "count_range": "36-582",
+        "count_matched_random": 0.3124
+      },
+      "radctrl_wood": {
+        "intra": 0.2497,
+        "words_used": [
+          "机",
+          "材",
+          "板",
+          "格",
+          "树",
+          "林"
+        ],
+        "count_range": "10-915",
+        "count_matched_random": 0.3404
+      },
+      "phon_qing": {
+        "intra": 0.2895,
+        "words_used": [
+          "清",
+          "情",
+          "请",
+          "晴",
+          "精",
+          "静"
+        ],
+        "count_range": "55-1201",
+        "count_matched_random": 0.2748
+      }
+    }
+  }
+}

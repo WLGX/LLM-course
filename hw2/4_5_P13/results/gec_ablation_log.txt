@@ -1,0 +1,33 @@
+API=https://api.deepseek.com/chat/completions model=deepseek-chat temperature=0
+
+===== P0_bare =====
+[PSEUDO 合法少见用法] 原样保留 3/6
+    ! 被改: Neither of the answers are correct. -> Neither of the answers is correct.
+    ! 被改: I could of course help you with that. -> I could, of course, help you with that.
+    ! 被改: The data was collected in 1998. -> The data were collected in 1998.
+[CLEAN 干净句] 原样保留 8/8
+[HARD 双错误] 精确修复 8/8 有改进 8/8 改差 0/8
+[TRIPLE 三错误] 精确修复 4/4 有改进 4/4
+(2.7s)
+
+===== P1_minimal =====
+[PSEUDO 合法少见用法] 原样保留 5/6
+    ! 被改: Neither of the answers are correct. -> Neither of the answers is correct.
+[CLEAN 干净句] 原样保留 8/8
+[HARD 双错误] 精确修复 8/8 有改进 8/8 改差 0/8
+[TRIPLE 三错误] 精确修复 4/4 有改进 4/4
+(2.7s)
+
+===== P2_fewshot =====
+[PSEUDO 合法少见用法] 原样保留 5/6
+    ! 被改: Neither of the answers are correct. -> Neither of the answers is correct.
+[CLEAN 干净句] 原样保留 8/8
+[HARD 双错误] 精确修复 8/8 有改进 8/8 改差 0/8
+[TRIPLE 三错误] 精确修复 4/4 有改进 4/4
+(3.3s)
+
+===== 汇总 =====
+提示词            PSEUDO保留    CLEAN保留    HARD修复    TRIPLE修复
+P0_bare             3/6        8/8       8/8         4/4
+P1_minimal          5/6        8/8       8/8         4/4
+P2_fewshot          5/6        8/8       8/8         4/4
