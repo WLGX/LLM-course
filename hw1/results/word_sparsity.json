@@ -1,0 +1,45 @@
+{
+  "test_tokens": 754926,
+  "orders": [
+    {
+      "order": 2,
+      "context_len": 1,
+      "n_positions": 723375,
+      "n_distinct_ngrams": 328896,
+      "distinct_seen_rate": 0.5727889667250438,
+      "token_seen_rate": 0.7885882149645758,
+      "token_backoff_rate": 0.21141178503542424,
+      "seconds": 7.2
+    },
+    {
+      "order": 3,
+      "context_len": 2,
+      "n_positions": 691889,
+      "n_distinct_ngrams": 562230,
+      "distinct_seen_rate": 0.3085961261405475,
+      "token_seen_rate": 0.4175062762957642,
+      "token_backoff_rate": 0.5824937237042358,
+      "seconds": 16.5
+    },
+    {
+      "order": 4,
+      "context_len": 3,
+      "n_positions": 660860,
+      "n_distinct_ngrams": 616213,
+      "distinct_seen_rate": 0.1471812506389836,
+      "token_seen_rate": 0.19031110976606241,
+      "token_backoff_rate": 0.8096888902339376,
+      "seconds": 23.9
+    },
+    {
+      "order": 5,
+      "context_len": 4,
+      "n_positions": 630113,
+      "n_distinct_ngrams": 609637,
+      "distinct_seen_rate": 0.08194548559224588,
+      "token_seen_rate": 0.10247844434252269,
+      "token_backoff_rate": 0.8975215556574773,
+      "seconds": 26.3
+    }
+  ]
+}

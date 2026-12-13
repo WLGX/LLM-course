@@ -1,0 +1,127 @@
+{
+  "config": {
+    "max_order": 4,
+    "candidate_set": "valid ∪ test OOV word types (types only)",
+    "n_candidate_types": 15445,
+    "valid_oov_types": 7826,
+    "test_oov_types": 8101,
+    "char_context": "BOS x4 (word-initial)",
+    "note": "OOV 身份比特按封闭候选集 C 归一：identity = bits_BOS(w) + log2 Z_C"
+  },
+  "test": {
+    "n_tokens": 754926,
+    "n_oov": 10447,
+    "oov_rate": 0.01383844244336531,
+    "n_sentences": 31551
+  },
+  "log2Z": 8.967470717563742,
+  "kn": {
+    "ppl": 250.80288730501104,
+    "total_bits": 6268544.260925117,
+    "N": 786477
+  },
+  "identity_bits_total": 543760.5339647727,
+  "identity_bits_mean_per_oov": 52.049443281781635,
+  "identity_bits_per_token": 0.6913877125011573,
+  "spell_bos_bits_total": 450077.36737838155,
+  "hybrid": {
+    "ppl": 405.00554754993703,
+    "total_bits": 6812304.79488989,
+    "ppl_inflation_vs_kn": 1.6148360646956756
+  },
+  "spell_bos_full_ppl": 372.9091454016661,
+  "prefix_spell_estimate_ppl": 301.47530762814506,
+  "top_oov_types": [
+    {
+      "word": "良君",
+      "freq": 25,
+      "bos_bits": 38.62,
+      "identity_total_bits": 1189.8
+    },
+    {
+      "word": "明才",
+      "freq": 21,
+      "bos_bits": 27.67,
+      "identity_total_bits": 769.4
+    },
+    {
+      "word": "金金",
+      "freq": 20,
+      "bos_bits": 36.16,
+      "identity_total_bits": 902.5
+    },
+    {
+      "word": "刘桥",
+      "freq": 19,
+      "bos_bits": 47.07,
+      "identity_total_bits": 1064.6
+    },
+    {
+      "word": "吕老",
+      "freq": 18,
+      "bos_bits": 42.85,
+      "identity_total_bits": 932.8
+    },
+    {
+      "word": "大围山",
+      "freq": 17,
+      "bos_bits": 54.63,
+      "identity_total_bits": 1081.1
+    },
+    {
+      "word": "艾伦",
+      "freq": 15,
+      "bos_bits": 27.58,
+      "identity_total_bits": 548.2
+    },
+    {
+      "word": "延声",
+      "freq": 15,
+      "bos_bits": 39.22,
+      "identity_total_bits": 722.8
+    },
+    {
+      "word": "华工",
+      "freq": 15,
+      "bos_bits": 36.36,
+      "identity_total_bits": 679.9
+    },
+    {
+      "word": "伏佑",
+      "freq": 14,
+      "bos_bits": 34.78,
+      "identity_total_bits": 612.4
+    },
+    {
+      "word": "施罗德",
+      "freq": 14,
+      "bos_bits": 32.52,
+      "identity_total_bits": 580.8
+    },
+    {
+      "word": "萨军",
+      "freq": 13,
+      "bos_bits": 34.83,
+      "identity_total_bits": 569.4
+    },
+    {
+      "word": "黑石礁",
+      "freq": 13,
+      "bos_bits": 46.91,
+      "identity_total_bits": 726.3
+    },
+    {
+      "word": "剑昌",
+      "freq": 12,
+      "bos_bits": 36.37,
+      "identity_total_bits": 544.0
+    },
+    {
+      "word": "可赛",
+      "freq": 12,
+      "bos_bits": 41.96,
+      "identity_total_bits": 611.2
+    }
+  ],
+  "seconds": 11.9
+}

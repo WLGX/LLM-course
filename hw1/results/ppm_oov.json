@@ -1,0 +1,136 @@
+{
+  "n_tokens": 754926,
+  "n_sentences": 31551,
+  "n_oov": 10447,
+  "oov_rate": 0.01383844244336531,
+  "oov_word_bits_total": 233397.09044468202,
+  "oov_char_bits_total": 442195.6335708443,
+  "hidden_bits_total": 208798.5431261623,
+  "hidden_bits_per_token": 0.2654858859523702,
+  "ppl_inflation_if_added": 1.2020408172634376,
+  "mean_word_bits": 22.341063505760697,
+  "mean_char_bits": 42.327523075604894,
+  "examples": [
+    {
+      "word": "世中",
+      "word_bits": 22.47,
+      "char_bits": 40.82,
+      "delta": 18.35
+    },
+    {
+      "word": "炳禧",
+      "word_bits": 21.08,
+      "char_bits": 33.84,
+      "delta": 12.76
+    },
+    {
+      "word": "沃纳·福诺斯",
+      "word_bits": 22.07,
+      "char_bits": 68.82,
+      "delta": 46.75
+    },
+    {
+      "word": "福诺斯",
+      "word_bits": 20.66,
+      "char_bits": 42.19,
+      "delta": 21.53
+    },
+    {
+      "word": "晚婚",
+      "word_bits": 24.27,
+      "char_bits": 27.8,
+      "delta": 3.53
+    },
+    {
+      "word": "夸祖鲁—纳塔尔省",
+      "word_bits": 22.01,
+      "char_bits": 95.5,
+      "delta": 73.49
+    },
+    {
+      "word": "恩古巴尼",
+      "word_bits": 21.65,
+      "char_bits": 47.97,
+      "delta": 26.32
+    },
+    {
+      "word": "夸—纳省",
+      "word_bits": 24.01,
+      "char_bits": 70.55,
+      "delta": 46.54
+    },
+    {
+      "word": "祖马",
+      "word_bits": 22.03,
+      "char_bits": 42.85,
+      "delta": 20.81
+    },
+    {
+      "word": "恩古巴尼",
+      "word_bits": 20.66,
+      "char_bits": 52.7,
+      "delta": 32.04
+    },
+    {
+      "word": "夸—纳省",
+      "word_bits": 20.66,
+      "char_bits": 85.49,
+      "delta": 64.83
+    },
+    {
+      "word": "德班港",
+      "word_bits": 21.97,
+      "char_bits": 44.75,
+      "delta": 22.78
+    },
+    {
+      "word": "恩古巴尼",
+      "word_bits": 20.66,
+      "char_bits": 52.7,
+      "delta": 32.04
+    },
+    {
+      "word": "夸—纳省",
+      "word_bits": 22.6,
+      "char_bits": 75.19,
+      "delta": 52.59
+    },
+    {
+      "word": "夸—纳省",
+      "word_bits": 26.3,
+      "char_bits": 73.02,
+      "delta": 46.72
+    },
+    {
+      "word": "祖鲁王国",
+      "word_bits": 22.35,
+      "char_bits": 49.83,
+      "delta": 27.49
+    },
+    {
+      "word": "夸—纳省",
+      "word_bits": 22.0,
+      "char_bits": 73.36,
+      "delta": 51.36
+    },
+    {
+      "word": "贵省",
+      "word_bits": 20.66,
+      "char_bits": 37.63,
+      "delta": 16.96
+    },
+    {
+      "word": "德班港",
+      "word_bits": 23.66,
+      "char_bits": 39.59,
+      "delta": 15.93
+    },
+    {
+      "word": "夸—纳省",
+      "word_bits": 20.66,
+      "char_bits": 85.49,
+      "delta": 64.83
+    }
+  ],
+  "seconds": 19.8
+}

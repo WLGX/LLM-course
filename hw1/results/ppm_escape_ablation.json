@@ -1,0 +1,43 @@
+{
+  "config": {
+    "max_order": 4,
+    "base": "order-0 uniform 1/V, no exclusion",
+    "methods": {
+      "A": "P(s)=c/(N+1), esc=1/(N+1) (Cleary & Witten 1984)",
+      "C": "P(s)=c/(N+D), esc=D/(N+D) (Witten-Bell)",
+      "D": "P(s)=(2c-1)/(2N), esc=D/(2N) (PPMd, Howard 1993)",
+      "X": "esc=n1/N, n1=0 或 n1=N 时回退 C (Witten & Bell 1991, XC)"
+    }
+  },
+  "results": {
+    "A": {
+      "n_scored": 1986595,
+      "bits": 8885621.51920234,
+      "bits_per_char": 4.47278963211039,
+      "ppl_char": 22.20464547760046,
+      "seconds": 25.1
+    },
+    "C": {
+      "n_scored": 1986595,
+      "bits": 7338107.36064978,
+      "bits_per_char": 3.693811451579099,
+      "ppl_char": 12.940410257678215,
+      "seconds": 24.7
+    },
+    "D": {
+      "n_scored": 1986595,
+      "bits": 7425867.440837923,
+      "bits_per_char": 3.737987582188581,
+      "ppl_char": 13.342781854431916,
+      "seconds": 25.0
+    },
+    "X": {
+      "n_scored": 1986595,
+      "bits": 7402036.276997703,
+      "bits_per_char": 3.7259915971789432,
+      "ppl_char": 13.232296824787687,
+      "seconds": 31.6
+    }
+  },
+  "total_seconds": 117.1
+}

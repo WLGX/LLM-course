@@ -1,0 +1,71 @@
+{
+  "config": {
+    "max_order": 4,
+    "base": 6000,
+    "alphabet": 5574,
+    "method": "PPM Method C (Witten-Bell escape)"
+  },
+  "train": {
+    "positions": 16281956,
+    "sentences": 242550,
+    "seconds": 38.2
+  },
+  "test": {
+    "scored_symbols": 1986595,
+    "chars_no_space": 1231669,
+    "chars_incl_space": 1955044
+  },
+  "ppm": {
+    "n_scored": 1986595,
+    "bits": 7338107.36064978,
+    "bits_per_char": 3.693811451579099,
+    "ppl_char": 12.940410257678215,
+    "resolved": {
+      "4": 1535726,
+      "3": 241474,
+      "2": 147984,
+      "1": 52642,
+      "0": 8769
+    },
+    "resolved_nonspace": {
+      "4": 894202,
+      "3": 156776,
+      "2": 126874,
+      "1": 45214,
+      "0": 8603
+    },
+    "n_nonspace_scored": 1231669,
+    "resolved_nonspace_pct": {
+      "4": 0.7260083675078288,
+      "3": 0.1272874449222965,
+      "2": 0.10300981838464718,
+      "1": 0.036709538033351495,
+      "0": 0.006984831151876031
+    },
+    "escape_at": {
+      "4": 450869,
+      "3": 209395,
+      "2": 61411,
+      "1": 8769
+    },
+    "unseen_symbol": 8769,
+    "bits_nonspace": 7015062.501657666,
+    "n_nonspace": 1231669,
+    "bits_per_nonspace_char": 5.695574461691953,
+    "bits_space": 291469.16681061714,
+    "n_space": 723375,
+    "bits_eos": 31575.692182003535,
+    "n_eos": 31551,
+    "eval_seconds": 27.1
+  },
+  "word_5gram_kenlm": {
+    "ppl": 250.80288730501104,
+    "bits_per_token": 7.970410146673224,
+    "n_tokens_with_eos": 786477,
+    "total_bits": 6268544.260925117
+  },
+  "sample": {
+    "prompt": "在阳光明媚的五月，我们学校胜利召开了",
+    "continuation": " 一 系列 措施 ， 使 我 感到 十分 关心 下岗 职工 基本 方针 。"
+  }
+}
