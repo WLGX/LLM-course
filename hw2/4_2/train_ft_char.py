@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-4.2 补充实验（改进轮）：训练中文"字符级子词" FastText 变体 ft_char_d100。
+4.2 补充实验：训练中文"字符级子词" FastText 变体 ft_char_d100。
 动机：gensim FastText 默认 min_n=3 / max_n=6，而中文词多为 1–2 个汉字，
 长度不足 min_n 的词没有子词 n-gram（仅含词本身），子词机制在中文本上退化为词袋。
 本脚本训练 min_n=1 / max_n=3 的变体（含单字与双字 bigram），用于
