@@ -1,0 +1,26 @@
+文档 3,132，类别 12，分布 {'01': 315, '02': 466, '03': 337, '04': 447, '05': 261, '06': 299, '07': 216, '08': 157, '09': 157, '10': 172, '11': 171, '12': 134}
+
+== 2 类：版次 ['01', '04'] ==
+  meanVec     LogReg    acc=0.7190 macroF1=0.7025
+  meanVec     LinearSVC acc=0.7124 macroF1=0.7079
+  FastTextClf native     acc=0.6078 macroF1=0.6029 (训练 8s)
+
+== 4 类：版次 ['01', '02', '03', '04'] ==
+  meanVec     LogReg    acc=0.5719 macroF1=0.5625
+  meanVec     LinearSVC acc=0.5719 macroF1=0.5643
+  FastTextClf native     acc=0.4760 macroF1=0.4515 (训练 16s)
+
+== 6 类：版次 ['01', '02', '03', '04', '05', '06'] ==
+  meanVec     LogReg    acc=0.5435 macroF1=0.5433
+  meanVec     LinearSVC acc=0.5459 macroF1=0.5449
+  FastTextClf native     acc=0.4776 macroF1=0.4508 (训练 22s)
+
+== 12 类：版次 ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12'] ==
+  meanVec     LogReg    acc=0.4641 macroF1=0.4385
+  meanVec     LinearSVC acc=0.4482 macroF1=0.4149
+  FastTextClf native     acc=0.3876 macroF1=0.3396 (训练 37s)
+
+== 12 类混淆分析（meanVec + LogReg）==
+混淆前 6 对（真实版次→预测版次，次数）: [('01→04', 16), ('01→02', 13), ('09→02', 11), ('04→02', 10), ('03→07', 10), ('03→06', 10)]
+
+分类结果已写入 results/classify_eval.json
