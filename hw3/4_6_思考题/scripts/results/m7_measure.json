@@ -1,0 +1,130 @@
+{
+ "torch": "2.15.0+cu132",
+ "cuda": "13.2",
+ "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+ "kv_measure": {
+  "lecture_case": {
+   "L": 32,
+   "B": 1,
+   "s": 8192,
+   "h_kv": 8,
+   "d_h": 128,
+   "n_tensors": 64,
+   "theory_bytes": 1073741824,
+   "measured_allocated_bytes": 1073741824,
+   "diff_bytes": 0,
+   "per_tensor_bytes": 16777216,
+   "measured_MiB": 1024.0,
+   "theory_MiB": 1024.0
+  },
+  "batch2_control": {
+   "L": 32,
+   "B": 2,
+   "s": 8192,
+   "h_kv": 8,
+   "d_h": 128,
+   "n_tensors": 64,
+   "theory_bytes": 2147483648,
+   "measured_allocated_bytes": 2147483648,
+   "diff_bytes": 0,
+   "per_tensor_bytes": 33554432,
+   "measured_MiB": 2048.0,
+   "theory_MiB": 2048.0
+  },
+  "mqa_control": {
+   "L": 32,
+   "B": 1,
+   "s": 8192,
+   "h_kv": 1,
+   "d_h": 128,
+   "n_tensors": 64,
+   "theory_bytes": 134217728,
+   "measured_allocated_bytes": 134217728,
+   "diff_bytes": 0,
+   "per_tensor_bytes": 2097152,
+   "measured_MiB": 128.0,
+   "theory_MiB": 128.0
+  },
+  "mqa_batch2_control": {
+   "L": 32,
+   "B": 2,
+   "s": 8192,
+   "h_kv": 1,
+   "d_h": 128,
+   "n_tensors": 64,
+   "theory_bytes": 268435456,
+   "measured_allocated_bytes": 268435456,
+   "diff_bytes": 0,
+   "per_tensor_bytes": 4194304,
+   "measured_MiB": 256.0,
+   "theory_MiB": 256.0
+  }
+ },
+ "context_overhead": {
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "total_MiB": 4095.6,
+  "allocated_at_idle_bytes": 0,
+  "reserved_at_idle_bytes": 0,
+  "reserved_minus_allocated_MiB": 0.0,
+  "driver_free_MiB": 3302.25,
+  "driver_used_MiB": 793.312,
+  "note": "driver_used 是驱动视角的全部占用（CUDA 上下文 + 运行库 + 本机为笔记本共享显存、含桌面合成器），torch 分配器账上为 0 —— 讲义'临时空间与运行库'在本机的实测值；注意空载时 torch 的 memory_reserved/allocated 均为 0，但驱动已占用 driver_used MiB"
+ },
+ "allocator_rounding": [
+  {
+   "requested_bytes": 1,
+   "allocated_delta_bytes": 512,
+   "overhead_bytes": 511
+  },
+  {
+   "requested_bytes": 511,
+   "allocated_delta_bytes": 512,
+   "overhead_bytes": 1
+  },
+  {
+   "requested_bytes": 512,
+   "allocated_delta_bytes": 512,
+   "overhead_bytes": 0
+  },
+  {
+   "requested_bytes": 513,
+   "allocated_delta_bytes": 1024,
+   "overhead_bytes": 511
+  },
+  {
+   "requested_bytes": 4096,
+   "allocated_delta_bytes": 4096,
+   "overhead_bytes": 0
+  },
+  {
+   "requested_bytes": 8192,
+   "allocated_delta_bytes": 8192,
+   "overhead_bytes": 0
+  },
+  {
+   "requested_bytes": 1000003,
+   "allocated_delta_bytes": 1000448,
+   "overhead_bytes": 445
+  }
+ ],
+ "weight_bytes_real_model": {
+  "model_dir": "/mnt/e/LLM-course/hw3/4_6_思考题/scripts/../../4_4/models/punct_best",
+  "disk_bytes": 406765348,
+  "sum_numel_x_elem_size": 406742060,
+  "n_tensors": 199,
+  "by_dtype_bytes": {
+   "torch.float32": 406742060
+  },
+  "params_total": 101685515,
+  "note": "文件字节≈各张量数据之和+JSON头；账本规则'权重字节=参数量×每参数字节'在真实 fp32/BF16 权重上逐字节成立（对齐余量除外）"
+ },
+ "ledger_vs_measured": {
+  "ledger_main_term_GB": 15.073741824,
+  "vram_budget_GB": 16.0,
+  "ledger_headroom_GB": 0.926258,
+  "measured_idle_driver_used_MiB": 793.312,
+  "note": "本机为 4GB 卡，driver_used 为本机实测值（含上下文/运行库/共享桌面），不可直接当作 16GB 卡的精确值；但'正余量(0.926GB)在计入上下文/运行库/激活后可能被消耗'这一讲义判断与本机实测的方向一致：空载即占用 793.3 MiB，占 4GB 总显存的 19.4%。",
+  "batch2_ledger_GB": 16.147484,
+  "mqa_batch2_ledger_GB": 14.268435
+ }
+}

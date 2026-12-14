@@ -1,0 +1,16 @@
+{
+ "train_seconds": 3087.8138048648834,
+ "steps": 6400,
+ "trained_steps_this_run": 6400,
+ "samples_per_sec": 8.290655336687378,
+ "chars_seen": 10240000,
+ "device": "cuda",
+ "gpu_max_mem_MB": 2581.9,
+ "train_rows": 25600,
+ "epochs": 1,
+ "batch": 4,
+ "lr": 3e-05,
+ "max_chars": 400,
+ "data_dir": "/mnt/e/LLM-course/hw3/4_4/data_block400",
+ "note": "v1 预算 5000步×16×128=10.24M 字；本实验 6400步×4×400=10.24M 字（同字面预算）"
+}

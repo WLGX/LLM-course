@@ -6,3 +6,10 @@ hw3/4_4/models/
 hw3/4_4/data/*.jsonl
 !hw3/4_4/data/sample.jsonl
 hw3/**/run_*.log
+*.log
+# 本机环境与数据产物（不提交）
+.venv-hw3/
+.hf-cache/
+hw3/4_4/data_article/
+hw3/4_4/data_block400/
+1998-上半年-带音(1)/
