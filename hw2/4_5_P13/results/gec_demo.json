@@ -1,0 +1,502 @@
+{
+  "english_by_type": {
+    "冠词": {
+      "perfect": "8/8",
+      "improved": "8/8",
+      "worse": "0/8",
+      "over_edited": "0/8",
+      "rows": [
+        {
+          "input": "The company announced new product last week.",
+          "output": "The company announced a new product last week.",
+          "base": "The company announced a new product last week.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "She has lived in the Beijing for three years.",
+          "output": "She has lived in Beijing for three years.",
+          "base": "She has lived in Beijing for three years.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "Report was written by two engineers.",
+          "output": "The report was written by two engineers.",
+          "base": "The report was written by two engineers.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "They are planning to visit museum tomorrow.",
+          "output": "They are planning to visit the museum tomorrow.",
+          "base": "They are planning to visit the museum tomorrow.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "Economy has been growing rapidly for two years.",
+          "output": "The economy has been growing rapidly for two years.",
+          "base": "The economy has been growing rapidly for two years.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "He always forgets to bring his notebook to meeting.",
+          "output": "He always forgets to bring his notebook to the meeting.",
+          "base": "He always forgets to bring his notebook to the meeting.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "The children were playing in park.",
+          "output": "The children were playing in the park.",
+          "base": "The children were playing in the park.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "Government will invest in renewable energy.",
+          "output": "The government will invest in renewable energy.",
+          "base": "The government will invest in renewable energy.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        }
+      ]
+    },
+    "主谓一致": {
+      "perfect": "8/8",
+      "improved": "8/8",
+      "worse": "0/8",
+      "over_edited": "0/8",
+      "rows": [
+        {
+          "input": "The company have announced a new product last week.",
+          "output": "The company announced a new product last week.",
+          "base": "The company announced a new product last week.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "She have lived in Beijing for three years.",
+          "output": "She has lived in Beijing for three years.",
+          "base": "She has lived in Beijing for three years.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "The report were written by two engineers.",
+          "output": "The report was written by two engineers.",
+          "base": "The report was written by two engineers.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "They is planning to visit the museum tomorrow.",
+          "output": "They are planning to visit the museum tomorrow.",
+          "base": "They are planning to visit the museum tomorrow.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "The economy have been growing rapidly for two years.",
+          "output": "The economy has been growing rapidly for two years.",
+          "base": "The economy has been growing rapidly for two years.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "He always forget to bring his notebook to the meeting.",
+          "output": "He always forgets to bring his notebook to the meeting.",
+          "base": "He always forgets to bring his notebook to the meeting.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "The children was playing in the park.",
+          "output": "The children were playing in the park.",
+          "base": "The children were playing in the park.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "The government will invests in renewable energy.",
+          "output": "The government will invest in renewable energy.",
+          "base": "The government will invest in renewable energy.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        }
+      ]
+    },
+    "介词": {
+      "perfect": "8/8",
+      "improved": "8/8",
+      "worse": "0/8",
+      "over_edited": "0/8",
+      "rows": [
+        {
+          "input": "The company announced a new product on last week.",
+          "output": "The company announced a new product last week.",
+          "base": "The company announced a new product last week.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "She has lived at Beijing for three years.",
+          "output": "She has lived in Beijing for three years.",
+          "base": "She has lived in Beijing for three years.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "The report was written from two engineers.",
+          "output": "The report was written by two engineers.",
+          "base": "The report was written by two engineers.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "They are planning to visit the museum on tomorrow.",
+          "output": "They are planning to visit the museum tomorrow.",
+          "base": "They are planning to visit the museum tomorrow.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "The economy has been growing rapidly since two years.",
+          "output": "The economy has been growing rapidly for two years.",
+          "base": "The economy has been growing rapidly for two years.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "He always forgets to bring his notebook at the meeting.",
+          "output": "He always forgets to bring his notebook to the meeting.",
+          "base": "He always forgets to bring his notebook to the meeting.",
+          "edits_in_out": 2,
+          "edits_in_base": 2,
+          "edits_base_out": 0
+        },
+        {
+          "input": "The children were playing on the park.",
+          "output": "The children were playing in the park.",
+          "base": "The children were playing in the park.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "The government will invest on renewable energy.",
+          "output": "The government will invest in renewable energy.",
+          "base": "The government will invest in renewable energy.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        }
+      ]
+    },
+    "拼写": {
+      "perfect": "8/8",
+      "improved": "8/8",
+      "worse": "0/8",
+      "over_edited": "0/8",
+      "rows": [
+        {
+          "input": "The company announed a new product last week.",
+          "output": "The company announced a new product last week.",
+          "base": "The company announced a new product last week.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "She has lived in Beijing for three yeers.",
+          "output": "She has lived in Beijing for three years.",
+          "base": "She has lived in Beijing for three years.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "The report was written by two engineirs.",
+          "output": "The report was written by two engineers.",
+          "base": "The report was written by two engineers.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "They are planning to visit the museum tomorow.",
+          "output": "They are planning to visit the museum tomorrow.",
+          "base": "They are planning to visit the museum tomorrow.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "The economy has been growing rapidli for two years.",
+          "output": "The economy has been growing rapidly for two years.",
+          "base": "The economy has been growing rapidly for two years.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "He always forgets to bring his notebook to the meetingg.",
+          "output": "He always forgets to bring his notebook to the meeting.",
+          "base": "He always forgets to bring his notebook to the meeting.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "The children were playing in the prak.",
+          "output": "The children were playing in the park.",
+          "base": "The children were playing in the park.",
+          "edits_in_out": 2,
+          "edits_in_base": 2,
+          "edits_base_out": 0
+        },
+        {
+          "input": "The goverment will invest in renewable energy.",
+          "output": "The government will invest in renewable energy.",
+          "base": "The government will invest in renewable energy.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        }
+      ]
+    },
+    "词序": {
+      "perfect": "8/8",
+      "improved": "8/8",
+      "worse": "0/8",
+      "over_edited": "0/8",
+      "rows": [
+        {
+          "input": "The company announced a new product last week the.",
+          "output": "The company announced a new product last week.",
+          "base": "The company announced a new product last week.",
+          "edits_in_out": 1,
+          "edits_in_base": 1,
+          "edits_base_out": 0
+        },
+        {
+          "input": "She has lived in Beijing three years for.",
+          "output": "She has lived in Beijing for three years.",
+          "base": "She has lived in Beijing for three years.",
+          "edits_in_out": 2,
+          "edits_in_base": 2,
+          "edits_base_out": 0
+        },
+        {
+          "input": "The report was written by engineers two.",
+          "output": "The report was written by two engineers.",
+          "base": "The report was written by two engineers.",
+          "edits_in_out": 2,
+          "edits_in_base": 2,
+          "edits_base_out": 0
+        },
+        {
+          "input": "They are planning to visit tomorrow the museum.",
+          "output": "They are planning to visit the museum tomorrow.",
+          "base": "They are planning to visit the museum tomorrow.",
+          "edits_in_out": 2,
+          "edits_in_base": 2,
+          "edits_base_out": 0
+        },
+        {
+          "input": "The economy has been growing for two years rapidly.",
+          "output": "The economy has been growing rapidly for two years.",
+          "base": "The economy has been growing rapidly for two years.",
+          "edits_in_out": 2,
+          "edits_in_base": 2,
+          "edits_base_out": 0
+        },
+        {
+          "input": "He forgets always to bring his notebook to the meeting.",
+          "output": "He always forgets to bring his notebook to the meeting.",
+          "base": "He always forgets to bring his notebook to the meeting.",
+          "edits_in_out": 2,
+          "edits_in_base": 2,
+          "edits_base_out": 0
+        },
+        {
+          "input": "In the park the children were playing.",
+          "output": "The children were playing in the park.",
+          "base": "The children were playing in the park.",
+          "edits_in_out": 2,
+          "edits_in_base": 2,
+          "edits_base_out": 0
+        },
+        {
+          "input": "The government will in renewable energy invest.",
+          "output": "The government will invest in renewable energy.",
+          "base": "The government will invest in renewable energy.",
+          "edits_in_out": 2,
+          "edits_in_base": 2,
+          "edits_base_out": 0
+        }
+      ]
+    }
+  },
+  "english_clean": {
+    "unchanged": "8/8",
+    "rows": [
+      {
+        "base": "The company announced a new product last week.",
+        "output": "The company announced a new product last week."
+      },
+      {
+        "base": "She has lived in Beijing for three years.",
+        "output": "She has lived in Beijing for three years."
+      },
+      {
+        "base": "The report was written by two engineers.",
+        "output": "The report was written by two engineers."
+      },
+      {
+        "base": "They are planning to visit the museum tomorrow.",
+        "output": "They are planning to visit the museum tomorrow."
+      },
+      {
+        "base": "The economy has been growing rapidly for two years.",
+        "output": "The economy has been growing rapidly for two years."
+      },
+      {
+        "base": "He always forgets to bring his notebook to the meeting.",
+        "output": "He always forgets to bring his notebook to the meeting."
+      },
+      {
+        "base": "The children were playing in the park.",
+        "output": "The children were playing in the park."
+      },
+      {
+        "base": "The government will invest in renewable energy.",
+        "output": "The government will invest in renewable energy."
+      }
+    ]
+  },
+  "chinese": [
+    {
+      "input": "他把书看完了，然后去睡觉了。",
+      "output": "他把书看完了，然后去睡觉了。"
+    },
+    {
+      "input": "书被他把看完了。",
+      "output": "书被我看完了。"
+    },
+    {
+      "input": "他看书完了。",
+      "output": "他看完书了。"
+    },
+    {
+      "input": "他对这个问题很深感兴趣。",
+      "output": "他对这个问题很感兴趣。"
+    },
+    {
+      "input": "我们讨论了关于这个问题。",
+      "output": "我们讨论了这个问题。"
+    },
+    {
+      "input": "这篇文章的内容非常地很丰富。",
+      "output": "这篇文章的内容非常丰富。"
+    }
+  ],
+  "english_hard": {
+    "perfect": "8/8",
+    "improved": "8/8",
+    "rows": [
+      {
+        "input": "The company have announced new product last week.",
+        "output": "The company announced a new product last week.",
+        "base": "The company announced a new product last week."
+      },
+      {
+        "input": "She have lived at Beijing for three years.",
+        "output": "She has lived in Beijing for three years.",
+        "base": "She has lived in Beijing for three years."
+      },
+      {
+        "input": "The report were written from two engineers.",
+        "output": "The report was written by two engineers.",
+        "base": "The report was written by two engineers."
+      },
+      {
+        "input": "They is planning to visit museum tomorrow.",
+        "output": "They are planning to visit the museum tomorrow.",
+        "base": "They are planning to visit the museum tomorrow."
+      },
+      {
+        "input": "The economy have been growing rapidli for two years.",
+        "output": "The economy has been growing rapidly for two years.",
+        "base": "The economy has been growing rapidly for two years."
+      },
+      {
+        "input": "He always forget to bring his notebook at the meeting.",
+        "output": "He always forgets to bring his notebook to the meeting.",
+        "base": "He always forgets to bring his notebook to the meeting."
+      },
+      {
+        "input": "The children was playing in park.",
+        "output": "The children were playing in the park.",
+        "base": "The children were playing in the park."
+      },
+      {
+        "input": "Government will invest on renewable energy.",
+        "output": "The government will invest in renewable energy.",
+        "base": "The government will invest in renewable energy."
+      }
+    ]
+  },
+  "english_pseudo": {
+    "unchanged": "3/6",
+    "rows": [
+      {
+        "input": "The staff are working hard on the project.",
+        "output": "The staff are working hard on the project."
+      },
+      {
+        "input": "Everyone brought their own lunch.",
+        "output": "Everyone brought their own lunch."
+      },
+      {
+        "input": "He is one of the students who have arrived.",
+        "output": "He is one of the students who have arrived."
+      },
+      {
+        "input": "Neither of the answers are correct.",
+        "output": "Neither of the answers is correct."
+      },
+      {
+        "input": "I could of course help you with that.",
+        "output": "I could, of course, help you with that."
+      },
+      {
+        "input": "The data was collected in 1998.",
+        "output": "The data were collected in 1998."
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+读入长文 100 篇（≥400 字符），平均长度 977 字符
+加载词向量 E:\LLM-course\hw2\4_4_思考题\scripts\..\..\4_2\models\w2v_sg_d100.model（词表 42,702）
+
+== 交互读数 ==
+  tfidf_char    : 最优策略 sent300，重叠净效应(ov50−fixed300 F1) -0.049
+  w2v_mean      : 最优策略 sent300，重叠净效应(ov50−fixed300 F1) -0.040
+  w2v_idf_mean  : 最优策略 sent300，重叠净效应(ov50−fixed300 F1) -0.038

@@ -1,0 +1,35 @@
+{
+  "P0_bare": {
+    "prompt": "Correct the grammar of each numbered sentence below. Output ONLY the corrected sentences, one per line, keeping the numbering as \"N. sentence\".",
+    "pseudo_unchanged": "3/6",
+    "pseudo_false_positive": 0.5,
+    "clean_unchanged": "8/8",
+    "hard_perfect": "8/8",
+    "hard_improved": "8/8",
+    "hard_worse": "0/8",
+    "triple_perfect": "4/4",
+    "triple_improved": "4/4"
+  },
+  "P1_minimal": {
+    "prompt": "Correct the grammar of each numbered sentence below. Make only the minimal necessary corrections: do not rewrite sentences, do not change meaning, wording or style, and output sentences that are already correct exactly as they are. Output ONLY the corrected sentences, one per line, keeping the numbering as \"N. sentence\".",
+    "pseudo_unchanged": "5/6",
+    "pseudo_false_positive": 0.1667,
+    "clean_unchanged": "8/8",
+    "hard_perfect": "8/8",
+    "hard_improved": "8/8",
+    "hard_worse": "0/8",
+    "triple_perfect": "4/4",
+    "triple_improved": "4/4"
+  },
+  "P2_fewshot": {
+    "prompt": "Correct the grammar of each numbered sentence below. Make only the minimal necessary corrections: do not rewrite sentences, do not change meaning, wording or style, and output sentences that are already correct exactly as they are. Examples:\n1. She go to school every day.\n1. She goes to school every day.\n2. The team are playing well.\n2. The team are playing well.\nOutput ONLY the corrected sentences, one per line, keeping the numbering as \"N. sentence\".",
+    "pseudo_unchanged": "5/6",
+    "pseudo_false_positive": 0.1667,
+    "clean_unchanged": "8/8",
+    "hard_perfect": "8/8",
+    "hard_improved": "8/8",
+    "hard_worse": "0/8",
+    "triple_perfect": "4/4",
+    "triple_improved": "4/4"
+  }
+}

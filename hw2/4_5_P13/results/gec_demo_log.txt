@@ -1,0 +1,19 @@
+API=https://api.deepseek.com/chat/completions model=deepseek-chat temperature=0
+[冠词] 精确修复 8/8  改进 8/8  改差 0/8  与基准仍有差异(过度修改) 0/8  (0.6s)
+[主谓一致] 精确修复 8/8  改进 8/8  改差 0/8  与基准仍有差异(过度修改) 0/8  (1.0s)
+[介词] 精确修复 8/8  改进 8/8  改差 0/8  与基准仍有差异(过度修改) 0/8  (0.8s)
+[拼写] 精确修复 8/8  改进 8/8  改差 0/8  与基准仍有差异(过度修改) 0/8  (0.8s)
+[词序] 精确修复 8/8  改进 8/8  改差 0/8  与基准仍有差异(过度修改) 0/8  (0.5s)
+[干净句对照] 原样返回 8/8 (0.5s)
+[双错误句] 精确修复 8/8  有改进 8/8 (0.5s)
+[合法少见用法] 原样保留 3/6 (1.0s)
+    ! 被改: Neither of the answers are correct. -> Neither of the answers is correct.
+    ! 被改: I could of course help you with that. -> I could, of course, help you with that.
+    ! 被改: The data was collected in 1998. -> The data were collected in 1998.
+[中文对照] (0.7s)
+    他把书看完了，然后去睡觉了。  ->  他把书看完了，然后去睡觉了。
+    书被他把看完了。  ->  书被我看完了。
+    他看书完了。  ->  他看完书了。
+    他对这个问题很深感兴趣。  ->  他对这个问题很感兴趣。
+    我们讨论了关于这个问题。  ->  我们讨论了这个问题。
+    这篇文章的内容非常地很丰富。  ->  这篇文章的内容非常丰富。

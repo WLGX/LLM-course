@@ -10,11 +10,12 @@
   - `data/`：清洗后的 train/valid/test 语料（人民日报 1998 01–06，含 clean_stats/count_times），可直接计数训练
   - `results/`：评测 JSON（ppl/ranking/generation/kenlm_train）与 5 张附图
 - `hw2/` — **L2 可选编程作业**：Gensim 表示学习 + FastText 文本分类（第 137 张）与 word2vec 实现对比（第 171 张）
-  - `L2作业报告.md`：完整实验报告（数据清洗、7 组词向量训练对比、2/4/6/12 类版次分类、论文与 Gensim 源码对照）
+  - `L2作业报告.md`：完整实验报告（数据清洗、7 组词向量训练对比、2/4/6/12 类版次分类、论文与 Gensim 源码对照、三个补充实验与四个后续验证实验）
   - `4_1_hf/`：预备学习——Hugging Face NLP Course 第 5 节（Datasets）、第 6 节（Tokenizers）练习脚本与输出，含从零训练的 BPE/WordPiece/Unigram 分词器
-  - `4_2/`：语料清洗、词向量训练、文本分类实验的脚本、数据与结果（含训练日志与评测 JSON）
+  - `4_2/`：语料清洗、词向量训练、文本分类实验的脚本、数据与结果（含训练日志与评测 JSON）；补充实验 `train_ft_char.py`（min_n=1 字符级子词变体）+ `probe_subword.py`（子词粒度与字形探针）+ `子词粒度与字形探针.md`、`probe_radical_control.py`（义符归因 2×2 对照）+ `diachronic_vectors.py`（1 月 vs 6 月历时词向量）
   - `4_3/`：word2vec 实现对比——GitHub 检索对比表、原版 C（WSL 编译）/ PyTorch SGNS / NumPy 玩具三方同语料同参数运行与统一评测、教程阅读笔记（`4_3报告.md`）
-  - `4_4_思考题/`：L2 part1 两道思考题答案与配套实验——`P48_文本分段.md`（分段方法调研 + 英文歧义/pySBD 演示 + 人民日报分句统计 + 玩具分段模型）、`P147_影视剧embedding.md`（item2vec 合成观影序列实验 + 冷启动演示）
+  - `4_4_思考题/`：L2 part1 两道思考题答案与配套实验——`P48_文本分段.md`（分段方法调研 + 英文歧义/pySBD 演示 + 人民日报分句统计 + 玩具分段模型 + RAG 分块检索实测 + 检索方法×分块交互）、`P147_影视剧embedding.md`（item2vec 合成观影序列实验 + 冷启动演示）
+  - `4_5_P13/`：P13 思考题——NLP 基础任务与语法纠错的完整作答（`P13_思考题.md`），含实测：合成错误注入 + deepseek-chat 纠错实验（`scripts/gec_demo.py`，结果在 `results/`），提出"修复率 + 假阳性率 + 残留差异率"三指标评价协议，并用提示词消融（`scripts/gec_prompt_ablation.py`）验证最小编辑约束可把假阳性从 3/6 压到 1/6 且不伤修复率
 
 - `hw3/` — **BERT 古文断句标点 + 设计下一代 BERT**（L2 part2 第 68、90–91 张）
   - `4_4/4_4报告.md`：完整实验报告（人民日报 9801 字级标点标注、bert-base-chinese 微调、长文 batch 解码实测与朴素滑窗对照、窗口长度归因诊断、古文句读定性演示）
@@ -89,6 +90,29 @@ python movie_embedding_demo.py   # 合成观影序列 → gensim word2vec（item
 ```
 
 运行日志与统计已入库于 `hw2/4_4_思考题/results/`，两个演示实验均可独立复现（电影实验为合成数据玩具，已在文中明确标注）。
+
+### 补充实验（全部可复现）
+
+```bash
+# ① 中文 FastText 子词粒度探针（4_2）
+cd hw2/4_2
+python train_ft_char.py     # 训练 min_n=1/max_n=3 字符级子词变体（模型较大未入库）
+python probe_subword.py     # 探针 1 同字共现 / 探针 2 声旁义符，结果写 results/probe_subword.json
+
+# ② 义符归因 2×2 对照 + 历时词向量（需先训练 ① 与 4_2 主实验的 w2v_sg_d100）
+python probe_radical_control.py   # 语义组/义符组/木部组/声旁组 + 词频匹配基线
+python diachronic_vectors.py      # 1 月 vs 6 月各 2 种子，世界杯语义漂移（需课程群原始语料）
+
+# ③ RAG 分块检索实测与检索方法交互（4_4 思考题延伸；需课程群分享的原始语料，置于仓库根目录 ../1998-上半年-带音(1)/）
+cd ../4_4_思考题/scripts
+python rag_chunk_demo.py                # 四种切块策略 × TF-IDF top-1 检索
+python rag_retrieval_interaction.py     # 三种检索器（TF-IDF/词向量均值/IDF 加权）× 四策略
+
+# ④ GEC 纠错实测与提示词消融（4_5_P13；需在仓库根目录 .env 配置 DEEPSEEK_API_KEY，不随仓库分发）
+cd ../../4_5_P13/scripts
+PYTHONIOENCODING=utf-8 python gec_demo.py                # 合成错误注入 + deepseek-chat 实测
+PYTHONIOENCODING=utf-8 python gec_prompt_ablation.py     # 最小编辑约束提示词消融（12 次调用）
+```
 
 ## 环境
 
