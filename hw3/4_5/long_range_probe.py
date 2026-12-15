@@ -22,6 +22,10 @@
   预期 LOCAL16/LOCAL32 的准确率在各自可达半径外坍塌到随机水平，
   LOCAL-G32 与 BASE 全程保持 —— 直接验证"每 3 层 1 全局层"的设计取舍。
 
+探针两阶段（§5 失败与修正记录）：
+  ① frozen —— 冻结编码器 + 线性 2 类头（首版设计，实测全注意力也≈随机，作基线保留）；
+  ② FT —— 解冻编码器（MLM 头除外）联合微调（修正，lr 3e-4/1e-3，微批 32×8 累积）。
+
 用法：python long_range_probe.py
 输出：results/long_range_probe.json（支持断点续跑）
 """
@@ -188,6 +192,41 @@ def train_probe(model, ids, labels, dists, device):
     return head
 
 
+def train_probe_ft(model, ids, labels, dists, device):
+    """修正版：解冻编码器（MLM 头除外）与 2 类头联合微调，仍只在短距离上训练。
+
+    冻结版失败的原因：1200 步 MLM 不会自发把句首提示词的信息路由到句末填充字
+    的表示里（MLM 只教预测本位置的字），冻结特征中没有长程证据可分离——全注意力
+    变体同样贴随机水平。探针任务自身的梯度才能教模型"布线"：全注意力/含全局层
+    一跳可达，全局部只能窗口内逐层接力——这正是要测的信息可达半径本身。
+    微批 32 × 8 累积（等效 batch 256，同 token 预算）。"""
+    model.train()
+    head = nn.Linear(D, 2).to(device)
+    enc = [p for n, p in model.named_parameters() if not n.startswith("head.")]
+    opt = torch.optim.AdamW([
+        {"params": enc, "lr": 3e-4, "weight_decay": 0.01},
+        {"params": head.parameters(), "lr": 1e-3, "weight_decay": 0.01},
+    ])
+    ids_t = torch.tensor(ids, device=device)
+    pos = torch.tensor(dists, device=device)
+    labs = torch.tensor(labels, device=device)
+    n = ids.shape[0]
+    rng = np.random.RandomState(7)
+    MICRO, ACCUM = 32, 8
+    for step in range(PROBE_STEPS):
+        for _ in range(ACCUM):
+            idx = rng.randint(n, size=MICRO)
+            h = model(ids_t[idx])
+            feat = h[torch.arange(MICRO, device=device), pos[idx]]
+            loss = F.cross_entropy(head(feat), labs[idx]) / ACCUM
+            loss.backward()
+        torch.nn.utils.clip_grad_norm_(enc + list(head.parameters()), 1.0)
+        opt.step()
+        opt.zero_grad()
+    model.eval()
+    return head
+
+
 @torch.no_grad()
 def test_probe(model, head, vocab, pool, device, rng):
     """逐距离准确率。"""
@@ -210,39 +249,56 @@ def run_variant(name, wins, vocab, pool, mlm_data, device, rng):
     torch.cuda.empty_cache()
     model = ProbeBert(len(vocab), D, N_HEAD, wins).to(device)
     opt = torch.optim.AdamW(model.parameters(), lr=1e-3, weight_decay=0.01)
-    t0 = time.time()
+    ckpt_path = os.path.join(OUT_RES, f"ckpt_{name}.pt")
     log = []
-    for step in range(PRETRAIN_STEPS):
-        acc_loss = 0.0
-        for _ in range(PRETRAIN_ACCUM):
-            ids, labs = mlm_data.batch(PRETRAIN_MICRO, rng)
-            logits = model.head(model(torch.tensor(ids, device=device)))
-            loss = F.cross_entropy(logits.view(-1, len(vocab)),
-                                   torch.tensor(labs, device=device).view(-1),
-                                   ignore_index=-100) / PRETRAIN_ACCUM
-            loss.backward()
-            acc_loss += float(loss) * PRETRAIN_ACCUM
-        torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
-        opt.step()
-        opt.zero_grad()
-        if step % 200 == 0 or step == PRETRAIN_STEPS - 1:
-            log.append({"step": step, "train_loss": round(acc_loss, 3)})
-            print(f"  [{name}] step {step}/{PRETRAIN_STEPS} loss {acc_loss:.3f} "
-                  f"({time.time()-t0:.0f}s)", flush=True)
-    pretrain_sec = round(time.time() - t0, 1)
+    if os.path.exists(ckpt_path):
+        model.load_state_dict(torch.load(ckpt_path, map_location=device))
+        pretrain_sec = 0
+        print(f"  [{name}] reuse ckpt {ckpt_path}", flush=True)
+    else:
+        t0 = time.time()
+        for step in range(PRETRAIN_STEPS):
+            acc_loss = 0.0
+            for _ in range(PRETRAIN_ACCUM):
+                ids, labs = mlm_data.batch(PRETRAIN_MICRO, rng)
+                logits = model.head(model(torch.tensor(ids, device=device)))
+                loss = F.cross_entropy(logits.view(-1, len(vocab)),
+                                       torch.tensor(labs, device=device).view(-1),
+                                       ignore_index=-100) / PRETRAIN_ACCUM
+                loss.backward()
+                acc_loss += float(loss) * PRETRAIN_ACCUM
+            torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
+            opt.step()
+            opt.zero_grad()
+            if step % 200 == 0 or step == PRETRAIN_STEPS - 1:
+                log.append({"step": step, "train_loss": round(acc_loss, 3)})
+                print(f"  [{name}] step {step}/{PRETRAIN_STEPS} loss {acc_loss:.3f} "
+                      f"({time.time()-t0:.0f}s)", flush=True)
+        pretrain_sec = round(time.time() - t0, 1)
+        torch.save(model.state_dict(), ckpt_path)
 
     t0 = time.time()
     ids, dists, labels = make_samples(vocab, pool, np.random.RandomState(3),
                                       PROBE_TRAIN_N, *TRAIN_DIST)
     head = train_probe(model, ids, labels, dists, device)
     curve = test_probe(model, head, vocab, pool, device, np.random.RandomState(4))
+    probe_sec = round(time.time() - t0, 1)
+
+    t0 = time.time()
+    head_ft = train_probe_ft(model, ids, labels, dists, device)
+    curve_ft = test_probe(model, head_ft, vocab, pool, device, np.random.RandomState(4))
+    ft_sec = round(time.time() - t0, 1)
+
     reach_theory = SEQ if any(w is None for w in wins) else N_LAYER * max(wins)
     rec = {"name": name, "local_wins": wins, "params": count_params(model),
            "pretrain_steps": PRETRAIN_STEPS, "pretrain_sec": pretrain_sec,
            "train_loss_log": log, "reach_theory": reach_theory,
            "acc_by_dist": curve, "acc_at_64": curve.get(64), "acc_at_248": curve.get(248),
-           "probe_sec": round(time.time() - t0, 1)}
-    print(f"  [{name}] {json.dumps(curve, ensure_ascii=False)}", flush=True)
+           "probe_sec": probe_sec,
+           "ft_acc_by_dist": curve_ft, "ft_acc_at_64": curve_ft.get(64),
+           "ft_acc_at_248": curve_ft.get(248), "ft_sec": ft_sec}
+    print(f"  [{name}] frozen {json.dumps(curve, ensure_ascii=False)}", flush=True)
+    print(f"  [{name}] FT     {json.dumps(curve_ft, ensure_ascii=False)}", flush=True)
     return rec
 
 
@@ -269,8 +325,8 @@ def main():
             out = json.load(f)
         print("resume: already have", list(out), flush=True)
     for name, wins in variants.items():
-        if name in out:
-            print(f"=== {name} === (skip, in checkpoint)", flush=True)
+        if name in out and out[name].get("ft_acc_by_dist") is not None:
+            print(f"=== {name} === (skip, done)", flush=True)
             continue
         print(f"=== {name} ===", flush=True)
         out[name] = run_variant(name, wins, vocab, pool, mlm_data, device,
