@@ -1,0 +1,43 @@
+{
+ "vocab": 5583,
+ "n_params": 6018048,
+ "n_emb": 1429248,
+ "n_linear": 4588800,
+ "D": 256,
+ "L": 4,
+ "H": 8,
+ "hd": 32,
+ "rows": [
+  {
+   "seq": 128,
+   "batch": 32,
+   "tokens": 4096,
+   "measured_flops": 118877061120,
+   "formula_6ND": 147899547648,
+   "formula_linear_plus_attn": 119216799744,
+   "attn_share_of_measured": 0.0542,
+   "measured_over_6ND": 0.8038,
+   "measured_over_linear_plus_attn": 0.9972
+  },
+  {
+   "seq": 256,
+   "batch": 32,
+   "tokens": 8192,
+   "measured_flops": 250639024128,
+   "formula_6ND": 295799095296,
+   "formula_linear_plus_attn": 251318501376,
+   "attn_share_of_measured": 0.1028,
+   "measured_over_6ND": 0.8473,
+   "measured_over_linear_plus_attn": 0.9973
+  }
+ ],
+ "extrap_7B": {
+  "assumption": "Q 头数 H=32（账本未给出，取 d=4096/hd=128 的典型值）",
+  "N": 7000000000.0,
+  "L": 32,
+  "H": 32,
+  "hd": 128,
+  "s": 8192,
+  "attn_share_per_token": 0.3068
+ }
+}
